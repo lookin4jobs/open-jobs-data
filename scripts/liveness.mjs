@@ -33,6 +33,12 @@
 //   blocked            bot protection or CAPTCHA, or HTTP 401/403/429
 //   robots_disallowed  robots.txt asks automated agents not to load this path
 //   robots_unavailable robots.txt could not be read, so the page was not loaded
+//   retitled           same posting URL, no closed wording, but the page now
+//                      carries a different job title (JSON-LD JobPosting title
+//                      or the page's h1). The script writes the new title into
+//                      data/liveness-targets.json (added 11/2026), so the next
+//                      run reads it as live; the morning check updates the
+//                      role record and re-screens the posting.
 //   unclear            rendered, but neither the title nor closed wording found
 //   error              navigation failed (timeout, DNS, TLS)
 //
@@ -291,13 +297,18 @@ async function loadPage(browser, t, want) {
     const text = await pageText(page);
     const html = await page.content();
     const ld = await page.$$eval('script[type="application/ld+json"]', els => els.map(e => e.textContent)).catch(() => []);
-    return { close, read: { status, finalUrl, pageTitle, text, html, ld } };
+    const h1 = clip(await page.$$eval('h1', els => els.map(e => e.innerText).find(t => t && t.trim()) || '').catch(() => ''), 120);
+    return { close, read: { status, finalUrl, pageTitle, text, html, ld, h1 } };
   } catch (err) {
     return { close, failed: { outcome: 'error', evidence: clip(`${err.name}: ${err.message}`, 160) } };
   }
 }
 
-function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, retried }) {
+// A heading that reads like a page or board name, not a job title.
+const GENERIC_HEADING = /^(?:careers?|jobs?|job search|search jobs|open (?:roles|positions)|current openings|join us|page not found|not found|error|oops)\b/i;
+const ERROR_HEADING = /page you (?:are|were) looking for|doesn.?t exist|does not exist|no longer|not found|something went wrong|unavailable|expired/i;
+
+function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, h1, retried }) {
   const jsonLd = jobPostingFrom(ld);
   const out = { ...base, finalUrl, httpStatus: status, pageTitle, jsonLd, ...(retried ? { retried } : {}) };
   // captureText targets keep the page text so the posting can be screened
@@ -340,6 +351,12 @@ function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, 
   }
   const landedElsewhere = new URL(finalUrl).host !== u.host || new URL(finalUrl).pathname !== u.pathname;
   if (landedElsewhere) return { ...out, outcome: 'redirected', evidence: clip(`landed on ${finalUrl}`) };
+  // Same URL, no closed wording, a job title on the page that is not the one
+  // on file: the employer retitled the posting (11/2026).
+  const heading = (jsonLd && jsonLd.title) || h1;
+  if (heading && heading.length >= 6 && !GENERIC_HEADING.test(heading) && !ERROR_HEADING.test(heading) && norm(heading) !== want && norm(text).includes(norm(heading))) {
+    return { ...out, outcome: 'retitled', newTitle: heading, evidence: clip(`page title now "${heading}"`) };
+  }
   return { ...out, outcome: 'unclear', evidence: clip(`title not found; page starts: ${text.slice(0, 120)}`) };
 }
 
@@ -477,6 +494,25 @@ async function main() {
       const deny = Object.entries(r.verdicts || {}).flatMap(([p, v]) => Object.entries(v).filter(([, x]) => !x.allowed).map(([ag]) => `${ag} ${p}`));
       console.log(`robots ${r.host} | HTTP ${r.status ?? '-'} | ${deny.length ? 'disallows: ' + deny.join(', ') : 'allows all listed'}${r.error ? ' | ' + r.error : ''}`);
       await sleep(1000);
+    }
+  }
+  // Retitled postings: carry the page's new title into the targets file so
+  // the next run reads them live. The old title is kept in "why".
+  const retitled = report.results.filter(r => r.outcome === 'retitled' && r.newTitle);
+  if (retitled.length && !report.error) {
+    try {
+      const file = JSON.parse(await readFile(TARGETS, 'utf8'));
+      const day = started.toISOString().slice(0, 10);
+      for (const r of retitled) {
+        const t = (file.targets || []).find(x => x.id === r.id);
+        if (!t || t.title === r.newTitle) continue;
+        t.why = `${t.why || ''} | ${day}: retitled from "${t.title}" by the liveness check`.replace(/^ \| /, '');
+        t.title = r.newTitle;
+      }
+      await writeFile(TARGETS, JSON.stringify(file, null, 2) + '\n');
+      report.retitled = retitled.map(r => ({ id: r.id, from: r.title, to: r.newTitle }));
+    } catch (err) {
+      report.retitleError = clip(err.message, 160);
     }
   }
   report.counts = report.results.reduce((c, r) => ({ ...c, [r.outcome]: (c[r.outcome] || 0) + 1 }), {});
