@@ -210,14 +210,6 @@
       "captureText": true
     },
     {
-      "id": "gh-5291153007",
-      "company": "Clarity Innovations",
-      "title": "Principal Platform Engineer",
-      "url": "https://boards.greenhouse.io/clarityinnovates/jobs/5291153007",
-      "why": "needs_check since 11/26; Greenhouse API client_error with no status",
-      "captureText": true
-    },
-    {
       "id": "gh-5002189101",
       "company": "Nscale",
       "title": "Principal Observability Platform Engineer",
@@ -250,14 +242,6 @@
       "captureText": true
     },
     {
-      "id": "x-remote-com-engineering-team-leader-remote-build",
-      "company": "Remote.com",
-      "title": "Engineering Team Leader",
-      "url": "https://apply.remote.com/jobs/52f838fe-3590-42ae-b426-870521b1d912",
-      "why": "new needs_check 11/27; apply.remote.com renders only in a browser, capture scope and region",
-      "captureText": true
-    },
-    {
       "id": "ashby-d150af34-b735-4ad0-8bc2-34af0267f4c7",
       "company": "vCluster Labs",
       "title": "Demo Platform Engineer",
@@ -271,22 +255,6 @@
       "title": "Senior Site Reliability Engineer",
       "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4549",
       "why": "new needs_check 11/29; Oracle Recruiting page renders only in a browser",
-      "captureText": true
-    },
-    {
-      "id": "icims-empowerai-9808",
-      "company": "Empower AI",
-      "title": "Site Reliability Engineer",
-      "url": "https://careers-empowerai.icims.com/jobs/9808/site-reliability-engineer/job",
-      "why": "new needs_check 11/29; iCIMS client_error to the fetch tool, capture requirements and any clearance or citizenship line",
-      "captureText": true
-    },
-    {
-      "id": "x-suncore-digital-senior-site-reliability-engineer",
-      "company": "SunCore Digital",
-      "title": "Senior Site Reliability Engineer",
-      "url": "https://jobs.dover.com/suncoredigital/fe173e80-70f6-498d-b32e-f4834d19ccf9",
-      "why": "new needs_check 11/29; Dover page is a JavaScript shell",
       "captureText": true
     },
     {
@@ -362,13 +330,6 @@
       "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
       "why": "DTCC posts on Oracle Recruiting Cloud, which the feed cannot read and which renders only in a browser",
       "linkPattern": "ebxr\\.fa\\.us2\\.oraclecloud\\.com/hcmUI/CandidateExperience/en/sites/CX_1/job/\\d+"
-    },
-    {
-      "id": "board-aditude-ashby",
-      "company": "Aditude",
-      "url": "https://jobs.ashbyhq.com/aditude",
-      "linkPattern": "jobs\\.ashbyhq\\.com/aditude/[0-9a-f-]{36}",
-      "why": "11/30: the Ashby posting API answers not-found for aditude since 11/22 while aditude.com/careers still links this board and Built In shows new remote roles; read the board in a browser before deciding to drop Aditude from companies.json"
     }
   ],
   "robotsAudit": [
