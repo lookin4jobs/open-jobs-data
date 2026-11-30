@@ -321,6 +321,13 @@ function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, 
   const closed = CLOSED_PATTERNS.map(r => text.match(r)).find(Boolean);
   if (closed) return { ...out, outcome: 'closed_text', evidence: clip(closed[0]) };
 
+  // A redirect to the job board with an error flag (Greenhouse ?error=true,
+  // Workable ?not_found=true) means the posting itself is gone, even when the
+  // board lists another req with the same title (11/2026).
+  if (/[?&](?:error|not_found)=true\b/i.test(finalUrl) && new URL(finalUrl).pathname !== u.pathname) {
+    return { ...out, outcome: 'redirected', evidence: clip(`landed on ${finalUrl}`) };
+  }
+
   if (CHALLENGE_HTML.some(r => r.test(html)) && !norm(text).includes(want)) {
     return { ...out, outcome: 'blocked', evidence: clip(`HTTP ${status} ${pageTitle} ${text.slice(0, 120)}`) };
   }

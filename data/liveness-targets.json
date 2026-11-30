@@ -1,6 +1,6 @@
 {
   "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only.",
-  "updated": "2026-11-26",
+  "updated": "2026-11-30",
   "targets": [
     {
       "id": "calib-icims-navitus-6474",
@@ -23,35 +23,6 @@
       "title": "Staff Software Engineer, Image Build & Release",
       "url": "https://jobs.ashbyhq.com/horizon3ai/e04b17c7-95f1-4c98-891b-e4e4b236aaf3",
       "why": "Ashby page whose description loads only in a browser",
-      "captureText": true
-    },
-    {
-      "id": "lever-5bf3233d-a162-47b2-8d85-d3650b176c6e",
-      "company": "Metabase",
-      "title": "Engineering Manager",
-      "url": "https://jobs.lever.co/metabase/5bf3233d-a162-47b2-8d85-d3650b176c6e",
-      "why": "closure re-test sample 10/28: open role the job feed reports live, read in a browser to confirm the feed is not stale"
-    },
-    {
-      "id": "gh-4676649",
-      "company": "Canonical",
-      "title": "Cloud Engineering Manager",
-      "url": "https://job-boards.greenhouse.io/canonical/jobs/4676649",
-      "why": "closure re-test sample 10/28: open role the job feed reports live, read in a browser to confirm the feed is not stale"
-    },
-    {
-      "id": "ashby-b9119961-806c-40d9-a38f-b9df69ecf684",
-      "company": "Sardine",
-      "title": "Support Engineering Manager",
-      "url": "https://jobs.ashbyhq.com/sardine/b9119961-806c-40d9-a38f-b9df69ecf684",
-      "why": "closure re-test sample 10/28: open role the job feed reports live, read in a browser to confirm the feed is not stale | 11/06: title corrected from Support Engineering Lead to the current page title (the old title made the Ashby page read blocked)"
-    },
-    {
-      "id": "ashby-880c222b-faa8-4e86-8fe9-989b5cd2bd46",
-      "company": "Harvey",
-      "title": "Senior Infrastructure Engineer",
-      "url": "https://jobs.ashbyhq.com/harvey/880c222b-faa8-4e86-8fe9-989b5cd2bd46",
-      "why": "Ashby body renders only in a browser; requirements unread",
       "captureText": true
     },
     {
@@ -87,19 +58,11 @@
       "captureText": true
     },
     {
-      "id": "ashby-6b2709a0-ee6b-481a-b72c-87a669acd055",
-      "company": "ClickHouse",
-      "title": "Senior Site Reliability Engineer (US-Remote)",
-      "url": "https://jobs.ashbyhq.com/clickhouse/6b2709a0-ee6b-481a-b72c-87a669acd055",
-      "why": "Ashby body renders only in a browser; requirements unread (earlier versions required production ClickHouse experience)",
-      "captureText": true
-    },
-    {
       "id": "ashby-a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
       "company": "Render",
-      "title": "Cloud - Bare Metal Infrastructure Engineer",
+      "title": "Software Engineer, Cloud Infrastructure",
       "url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-      "why": "Ashby body renders only in a browser; requirements read only from the feed record",
+      "why": "Ashby body renders only in a browser; requirements read only from the feed record | 11/30: title updated to the current page title (the old Bare Metal title made the page read blocked)",
       "captureText": true
     },
     {
@@ -151,27 +114,11 @@
       "captureText": true
     },
     {
-      "id": "ashby-1d14340c-c9bd-4754-80f4-5c83980cd413",
-      "company": "Runpod",
-      "title": "Site Reliability Engineer",
-      "url": "https://jobs.ashbyhq.com/runpod/1d14340c-c9bd-4754-80f4-5c83980cd413",
-      "why": "Ashby body renders only in a browser; confirm requirements for a new IC Tier 1",
-      "captureText": true
-    },
-    {
       "id": "gh-8936789002",
       "company": "Honor",
       "title": "Staff Platform Engineer - Infra + DevOps",
       "url": "https://boards.greenhouse.io/honor/jobs/8936789002",
       "why": "boards-api rate-limited (429) on every try; confirm live",
-      "captureText": true
-    },
-    {
-      "id": "ashby-21ed0b81-f2e7-47cf-8f8b-74d2fd2790c1",
-      "company": "1Password",
-      "title": "Senior Manager, Infrastructure Security",
-      "url": "https://jobs.ashbyhq.com/1password/21ed0b81-f2e7-47cf-8f8b-74d2fd2790c1",
-      "why": "Ashby serves only metadata to the fetch tool; capture requirements and pay",
       "captureText": true
     },
     {
@@ -217,17 +164,17 @@
     {
       "id": "rippling-3aff98f3-abd4-498b-9faf-d0afbde6520b",
       "company": "Upserve",
-      "title": "Senior Site Reliability Engineer",
+      "title": "Senior Site Reliability Expert",
       "url": "https://ats.rippling.com/upserve-careers/jobs/3aff98f3-abd4-498b-9faf-d0afbde6520b",
-      "why": "needs_check since 11/23; Rippling page not read, requirements from an aggregator only",
+      "why": "needs_check since 11/23; Rippling page not read, requirements from an aggregator only | 11/30: title updated to the retitled page heading",
       "captureText": true
     },
     {
       "id": "x-akamai-senior-site-reliability-engineer-4552",
       "company": "Akamai",
-      "title": "Senior Site Reliability Engineer",
+      "title": "Senior II Site Reliability Engineer",
       "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4552",
-      "why": "needs_check since 11/21; Oracle Recruiting page renders only in a browser (uncalibrated route)",
+      "why": "needs_check since 11/21; Oracle Recruiting page renders only in a browser (uncalibrated route) | 11/30: title updated to the retitled page heading",
       "captureText": true
     },
     {
@@ -255,14 +202,6 @@
       "captureText": true
     },
     {
-      "id": "wd-fortna-r9655",
-      "company": "FORTNA",
-      "title": "Manager, Software Sustainability (R9655)",
-      "url": "https://mhs.wd1.myworkdayjobs.com/careers/job/remote-united-states/manager--software-sustainability_r9655",
-      "why": "needs_check since 11/24; Workday cxs client_error and the feed's Workday reads are rate limited, so the browser page is the liveness check",
-      "captureText": true
-    },
-    {
       "id": "wd-modmed-modernizing-m-r5143",
       "company": "ModMed",
       "title": "Staff Cloud Engineer, ML Ops (R5143)",
@@ -279,22 +218,6 @@
       "captureText": true
     },
     {
-      "id": "x-murmuration-manager-software-engineering",
-      "company": "Murmuration",
-      "title": "Manager, Software Engineering",
-      "url": "https://apply.workable.com/murmuration/j/95CB314289",
-      "why": "needs_check since 11/26; Workable API client_error, requirements unread",
-      "captureText": true
-    },
-    {
-      "id": "gh-4509147009",
-      "company": "NinjaOne",
-      "title": "Engineering Manager, DevOps",
-      "url": "https://boards.greenhouse.io/ninjaone/jobs/4509147009",
-      "why": "new needs_check 11/26; Greenhouse API rate limited, state list (Missouri) unread",
-      "captureText": true
-    },
-    {
       "id": "gh-5002189101",
       "company": "Nscale",
       "title": "Principal Observability Platform Engineer",
@@ -303,19 +226,83 @@
       "captureText": true
     },
     {
-      "id": "wd-cdw-r26-00002670",
-      "company": "CDW",
-      "title": "Manager, Engineering, Managed Services - AIX, Unix & Linux (R26_00002670)",
-      "url": "https://cdw.wd5.myworkdayjobs.com/careers/job/remote--usa/manager--engineering--managed-services---aix--unix---linux_r26_00002670",
-      "why": "needs_check since 11/25; Workday cxs client_error",
-      "captureText": true
-    },
-    {
       "id": "ashby-7b5c041d-f92b-45c7-88d4-5b3e6a3de5db",
       "company": "Thyme Care",
       "title": "Senior Platform Engineer",
       "url": "https://jobs.ashbyhq.com/thyme-care/7b5c041d-f92b-45c7-88d4-5b3e6a3de5db",
       "why": "new 11/26; Ashby serves only the title, requirements and state limits read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "x-oracle-senior-site-reliability-engineer-351358",
+      "company": "Oracle",
+      "title": "Senior Site Reliability Engineer",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
+      "why": "new needs_check 11/28; Oracle serves only metadata to the fetch tool, capture location, pay and requirements",
+      "captureText": true
+    },
+    {
+      "id": "x-oracle-principal-site-reliability-engineer-350843",
+      "company": "Oracle",
+      "title": "Principal Site Reliability Engineer",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
+      "why": "new needs_check 11/28; Oracle Health CareAware SRE, capture location, pay, requirements and any federal condition",
+      "captureText": true
+    },
+    {
+      "id": "x-remote-com-engineering-team-leader-remote-build",
+      "company": "Remote.com",
+      "title": "Engineering Team Leader",
+      "url": "https://apply.remote.com/jobs/52f838fe-3590-42ae-b426-870521b1d912",
+      "why": "new needs_check 11/27; apply.remote.com renders only in a browser, capture scope and region",
+      "captureText": true
+    },
+    {
+      "id": "ashby-d150af34-b735-4ad0-8bc2-34af0267f4c7",
+      "company": "vCluster Labs",
+      "title": "Demo Platform Engineer",
+      "url": "https://jobs.ashbyhq.com/vclusterlabs/d150af34-b735-4ad0-8bc2-34af0267f4c7",
+      "why": "new 11/26; Ashby serves only the title, capture requirements and level",
+      "captureText": true
+    },
+    {
+      "id": "x-akamai-senior-site-reliability-engineer-4549",
+      "company": "Akamai",
+      "title": "Senior Site Reliability Engineer",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4549",
+      "why": "new needs_check 11/29; Oracle Recruiting page renders only in a browser",
+      "captureText": true
+    },
+    {
+      "id": "icims-empowerai-9808",
+      "company": "Empower AI",
+      "title": "Site Reliability Engineer",
+      "url": "https://careers-empowerai.icims.com/jobs/9808/site-reliability-engineer/job",
+      "why": "new needs_check 11/29; iCIMS client_error to the fetch tool, capture requirements and any clearance or citizenship line",
+      "captureText": true
+    },
+    {
+      "id": "x-suncore-digital-senior-site-reliability-engineer",
+      "company": "SunCore Digital",
+      "title": "Senior Site Reliability Engineer",
+      "url": "https://jobs.dover.com/suncoredigital/fe173e80-70f6-498d-b32e-f4834d19ccf9",
+      "why": "new needs_check 11/29; Dover page is a JavaScript shell",
+      "captureText": true
+    },
+    {
+      "id": "wd-crowdstrike-r30811",
+      "company": "CrowdStrike",
+      "title": "Experienced Platform Engineer",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811",
+      "why": "new 11/29; only location is USA - Remote, CA, capture the location list to settle Missouri",
+      "captureText": true
+    },
+    {
+      "id": "wd-cvs-health-r0951945",
+      "company": "CVS Health",
+      "title": "Senior Manager - Release Engineering",
+      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Senior-Manager---Release-Engineering_R0951945",
+      "why": "needs_check 11/30; cxs client_error and endDate 11/30, the page is the closure check",
       "captureText": true
     }
   ],
@@ -375,6 +362,13 @@
       "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
       "why": "DTCC posts on Oracle Recruiting Cloud, which the feed cannot read and which renders only in a browser",
       "linkPattern": "ebxr\\.fa\\.us2\\.oraclecloud\\.com/hcmUI/CandidateExperience/en/sites/CX_1/job/\\d+"
+    },
+    {
+      "id": "board-aditude-ashby",
+      "company": "Aditude",
+      "url": "https://jobs.ashbyhq.com/aditude",
+      "linkPattern": "jobs\\.ashbyhq\\.com/aditude/[0-9a-f-]{36}",
+      "why": "11/30: the Ashby posting API answers not-found for aditude since 11/22 while aditude.com/careers still links this board and Built In shows new remote roles; read the board in a browser before deciding to drop Aditude from companies.json"
     }
   ],
   "robotsAudit": [
