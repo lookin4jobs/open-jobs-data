@@ -1,6 +1,6 @@
 {
   "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-04",
   "targets": [
     {
       "id": "calib-icims-navitus-6474",
@@ -15,14 +15,6 @@
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
       "why": "Oracle posting found on the Oracle board; renders only in a browser",
-      "captureText": true
-    },
-    {
-      "id": "ashby-e04b17c7-95f1-4c98-891b-e4e4b236aaf3",
-      "company": "Horizon3.ai",
-      "title": "Staff Software Engineer, Image Build & Release",
-      "url": "https://jobs.ashbyhq.com/horizon3ai/e04b17c7-95f1-4c98-891b-e4e4b236aaf3",
-      "why": "Ashby page whose description loads only in a browser",
       "captureText": true
     },
     {
@@ -122,14 +114,6 @@
       "captureText": true
     },
     {
-      "id": "x-servicenow-744000160985589",
-      "company": "ServiceNow",
-      "title": "Senior Staff DevOps Engineer - Flow",
-      "url": "https://jobs.smartrecruiters.com/ServiceNow/744000160985589",
-      "why": "work setup (Waltham listed, persona Flexible or Remote) unclear; capture location text",
-      "captureText": true
-    },
-    {
       "id": "ashby-39e42a38-1cbf-40c7-b373-717b4cdddbac",
       "company": "ClickHouse (Langfuse)",
       "title": "Langfuse - Senior Cloud Infra Engineer",
@@ -210,22 +194,6 @@
       "captureText": true
     },
     {
-      "id": "gh-5002189101",
-      "company": "Nscale",
-      "title": "Principal Observability Platform Engineer",
-      "url": "https://boards.greenhouse.io/nscaleoperationsukltd/jobs/5002189101",
-      "why": "new needs_check 11/26; Greenhouse API rate limited, requirements read only from an aggregator",
-      "captureText": true
-    },
-    {
-      "id": "ashby-7b5c041d-f92b-45c7-88d4-5b3e6a3de5db",
-      "company": "Thyme Care",
-      "title": "Senior Platform Engineer",
-      "url": "https://jobs.ashbyhq.com/thyme-care/7b5c041d-f92b-45c7-88d4-5b3e6a3de5db",
-      "why": "new 11/26; Ashby serves only the title, requirements and state limits read from an aggregator",
-      "captureText": true
-    },
-    {
       "id": "x-oracle-senior-site-reliability-engineer-351358",
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
@@ -239,14 +207,6 @@
       "title": "Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
       "why": "new needs_check 11/28; Oracle Health CareAware SRE, capture location, pay, requirements and any federal condition",
-      "captureText": true
-    },
-    {
-      "id": "ashby-d150af34-b735-4ad0-8bc2-34af0267f4c7",
-      "company": "vCluster Labs",
-      "title": "Demo Platform Engineer",
-      "url": "https://jobs.ashbyhq.com/vclusterlabs/d150af34-b735-4ad0-8bc2-34af0267f4c7",
-      "why": "new 11/26; Ashby serves only the title, capture requirements and level",
       "captureText": true
     },
     {
@@ -271,6 +231,42 @@
       "title": "Senior Manager - Release Engineering",
       "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Senior-Manager---Release-Engineering_R0951945",
       "why": "needs_check 11/30; cxs client_error and endDate 11/30, the page is the closure check",
+      "captureText": true
+    },
+    {
+      "id": "wd-humana-r-435201",
+      "company": "Humana",
+      "title": "Lead Kubernetes Architect (AKS and GKE)",
+      "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Lead-Kubernetes-Architect--AKS-and-GKE-_R-435201",
+      "why": "needs_check since 12/02, Workday cxs client_error three days running, endDate 12/02 passed"
+    },
+    {
+      "id": "wd-crowdstrike-r30375",
+      "company": "CrowdStrike",
+      "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
+      "why": "rate limited on every daily read since 12/02, closes 12/16"
+    },
+    {
+      "id": "wd-crowdstrike-r29897",
+      "company": "CrowdStrike",
+      "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
+      "why": "rate limited on every daily read since 12/02"
+    },
+    {
+      "id": "wd-empower-r0063413",
+      "company": "Empower",
+      "title": "Lead Site Reliability Engineer",
+      "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Lead-Site-Reliability-Engineer_R0063413",
+      "why": "needs_check since 12/04, past its 12/03 end date, cxs rate limited then client_error"
+    },
+    {
+      "id": "wd-mckesson-jr0158272",
+      "company": "McKesson",
+      "title": "Platform Engineering Manager",
+      "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
+      "why": "new 12/04, remoteType Hybrid against a USA, Remote location, capture the work setup text",
       "captureText": true
     }
   ],

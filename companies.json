@@ -150,11 +150,6 @@
     "slug": "zscaler"
   },
   {
-    "name": "Udemy",
-    "platform": "greenhouse",
-    "slug": "udemy"
-  },
-  {
     "name": "Peloton",
     "platform": "greenhouse",
     "slug": "peloton"
@@ -201,7 +196,7 @@
   },
   {
     "name": "Webflow",
-    "platform": "greenhouse",
+    "platform": "ashby",
     "slug": "webflow"
   },
   {
@@ -1066,7 +1061,7 @@
   },
   {
     "name": "Aha!",
-    "platform": "greenhouse",
+    "platform": "workable",
     "slug": "aha"
   },
   {
@@ -1181,7 +1176,7 @@
   },
   {
     "name": "ManyChat",
-    "platform": "greenhouse",
+    "platform": "ashby",
     "slug": "manychat"
   },
   {
@@ -1206,7 +1201,7 @@
   },
   {
     "name": "Mercari",
-    "platform": "greenhouse",
+    "platform": "workable",
     "slug": "mercari"
   },
   {
@@ -1345,11 +1340,6 @@
     "slug": "synthesia"
   },
   {
-    "name": "Cursor (Anysphere)",
-    "platform": "ashby",
-    "slug": "cursor"
-  },
-  {
     "name": "Replit",
     "platform": "ashby",
     "slug": "replit"
@@ -1471,8 +1461,8 @@
   },
   {
     "name": "Orb",
-    "platform": "ashby",
-    "slug": "orb"
+    "platform": "greenhouse",
+    "slug": "withorb"
   },
   {
     "name": "LangChain",
