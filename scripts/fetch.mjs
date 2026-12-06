@@ -295,7 +295,47 @@ async function workdaySitemapJobs(company, origin, site, searches, reqOpts) {
   return { jobs: [...jobs.values()], source: 'sitemap' };
 }
 
+// Generic sitemap route (12/2026). Some employers move to a careers site with
+// no public job API (ServiceNow moved to Avature in 12/2026) but publish a
+// standard sitemap.xml that robots.txt offers to every reader. One request a
+// night reads every job URL. The company's "sitemap" block names the sitemap
+// URL and a pattern for job paths whose first group is the job id and second
+// the title slug. Titles come from the slug and no location is known, so
+// these jobs carry locations [] and isRemote null (details.mjs reads the
+// posting page for jobs whose title fits the search).
+async function sitemapJobs(company) {
+  const { url, jobPattern } = company.sitemap ?? {};
+  if (!url || !jobPattern) return { jobs: [], notFound: true, status: 'bad-config' };
+  const r = await fetchWithRetryText(url, { headers: { Accept: 'application/xml,text/xml,*/*' } });
+  if (r.notFound) return { jobs: [], notFound: true, status: r.status };
+  const xml = r.text;
+  if (typeof xml !== 'string' || !/<urlset/i.test(xml)) throw new Error('sitemap unreadable');
+  const re = new RegExp(jobPattern);
+  const jobs = new Map();
+  for (const m of xml.matchAll(/<url>([\s\S]*?)<\/url>/gi)) {
+    const loc = (m[1].match(/<loc>\s*([^<\s]+)\s*<\/loc>/i) || [])[1];
+    if (!loc) continue;
+    const href = loc.replace(/&amp;/g, '&');
+    const hit = new URL(href).pathname.match(re);
+    if (!hit || jobs.has(hit[1])) continue;
+    const lastmod = (m[1].match(/<lastmod>\s*([^<\s]+)\s*<\/lastmod>/i) || [])[1] ?? null;
+    jobs.set(hit[1], baseJob({
+      company: company.name,
+      platform: 'sitemap',
+      jobId: hit[1],
+      title: slugWords(hit[2] || ''),
+      applyUrl: href,
+      postedAt: lastmod,
+    }));
+  }
+  return { jobs: [...jobs.values()] };
+}
+
 const platforms = {
+  async sitemap(company) {
+    return sitemapJobs(company);
+  },
+
   async greenhouse(company) {
     const slug = company.slug;
     const url = `https://boards-api.greenhouse.io/v1/boards/${encodeURIComponent(slug)}/jobs?content=false`;

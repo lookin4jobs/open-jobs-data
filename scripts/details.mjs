@@ -98,6 +98,20 @@ async function getJson(url, headers = {}, retry403 = false) {
   return { status };
 }
 
+async function getText(url) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, Accept: 'text/html,*/*' }, signal: controller.signal });
+    const text = res.ok ? await res.text() : null;
+    return { status: res.status, data: text };
+  } catch (err) {
+    return { status: `error: ${err.message}` };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
 // ---------------------------------------------------------------------------
 // Text helpers
 // ---------------------------------------------------------------------------
@@ -240,6 +254,31 @@ const readers = {
     const p = data?.offers?.find((x) => String(x.id) === job.jobId);
     if (!p) return { detailStatus: data ? 'not in board' : `http ${status}` };
     return { description: [plain(p.description), plain(p.requirements)].filter(Boolean).join('\n'), locationDetail: (p.locations ?? []).map((l) => l.name).filter(Boolean), workplaceType: p.remote ? 'Remote' : p.hybrid ? 'Hybrid' : null };
+  },
+  // Generic sitemap jobs (12/2026): read the posting page itself. JSON-LD
+  // JobPosting is used when the page has it, else the page text.
+  async sitemap(job) {
+    const { data: html, status } = await getText(job.applyUrl);
+    if (typeof html !== 'string') return { detailStatus: `http ${status}` };
+    const out = { locationDetail: [] };
+    for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+      let d;
+      try { d = JSON.parse(m[1]); } catch { continue; }
+      const post = [d, ...(Array.isArray(d) ? d : []), ...(d['@graph'] ?? [])].find((x) => x && x['@type'] === 'JobPosting');
+      if (!post) continue;
+      out.description = plain(post.description);
+      const locs = [].concat(post.jobLocation ?? []).map((l) => [l.address?.addressLocality, l.address?.addressRegion, l.address?.addressCountry?.name ?? l.address?.addressCountry].filter(Boolean).join(', '));
+      out.locationDetail = locs.filter(Boolean);
+      if (post.jobLocationType) out.workplaceType = post.jobLocationType === 'TELECOMMUTE' ? 'Remote' : post.jobLocationType;
+      break;
+    }
+    if (!out.description) {
+      const body = html.replace(/<script[\s\S]*?<\/script>/gi, ' ').replace(/<style[\s\S]*?<\/style>/gi, ' ');
+      out.description = plain(body);
+      const persona = out.description.match(/\b(Remote|Flexible|Required in Office)\b/);
+      if (persona) out.workplaceType = persona[1];
+    }
+    return out;
   },
   async rippling(job, co) {
     const { data, status } = await getJson(`https://ats.rippling.com/api/v2/board/${encodeURIComponent(co.slug)}/jobs/${encodeURIComponent(job.jobId)}`);

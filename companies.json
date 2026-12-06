@@ -2774,8 +2774,12 @@
   },
   {
     "name": "ServiceNow",
-    "platform": "smartrecruiters",
-    "slug": "ServiceNow",
+    "platform": "sitemap",
+    "slug": "servicenow",
+    "sitemap": {
+      "url": "https://careers.servicenow.com/sitemap.xml",
+      "jobPattern": "^/jobs/(jbr\\d+|\\d{12,})/([^/]+)/?$"
+    },
     "searchTexts": [
       "engineering manager",
       "software development manager",
