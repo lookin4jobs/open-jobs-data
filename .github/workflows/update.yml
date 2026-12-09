@@ -11,6 +11,12 @@ on:
     # the first scheduled run of each UTC day refresh the data; later ones skip.
     - cron: '23 2 * * *'
     - cron: '23 5 * * *'
+    # 12/2026: GitHub now starts these 10 to 13 hours late, so the first run of
+    # the UTC day landed at 13:27 and 15:09 UTC (after the 7am CT check). Two
+    # evening slots land overnight instead. The gate still lets only the first
+    # scheduled run of each UTC day refresh.
+    - cron: '23 17 * * *'
+    - cron: '23 20 * * *'
   workflow_dispatch:
     inputs:
       liveness_only:
