@@ -333,6 +333,12 @@
       "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
       "linkPattern": "rec\\.pro\\.ukg\\.net/ARC1037ARCHT/JobBoard/[0-9a-f-]+/OpportunityDetail\\?opportunityId=[0-9a-f-]+",
       "why": "Overland Park employer where Kevin has a friend (Kevin 12/09). UKG Pro board renders only in a browser, and the feed has no UKG platform"
+    },
+    {
+      "id": "board-startland-kc",
+      "company": "Startland News Kansas City Jobs Board (many KC employers)",
+      "url": "https://startlandnews.com/jobs/",
+      "why": "Kansas City tech and startup job board, the local word-of-mouth substitute for Reddit, which the fetch tools refuse (Kevin 12/09). Listings render only with JavaScript. No linkPattern yet: calibrate from sampleLinks after the first night"
     }
   ],
   "robotsAudit": [
