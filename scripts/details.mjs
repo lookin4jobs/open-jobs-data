@@ -349,13 +349,29 @@ async function main() {
   let next = 0;
   // Workday tenants share infrastructure, so their reads go one at a time.
   let workdayChain = Promise.resolve();
+  // Sitemap employers' own careers pages (12/2026): one read at a time, a
+  // pause between reads, and no more reads of that host this run once one is
+  // refused (ServiceNow answered 4 parallel reads, then HTTP 403). The rest
+  // are read on later nights.
+  let sitemapChain = Promise.resolve();
+  const sitemapRefused = new Set();
+  const SITEMAP_GAP_MS = 4000;
   async function readOne(rec) {
     const co = byName.get(rec.company);
     const reader = co && readers[rec.platform];
     if (!reader) return { ...rec, detailStatus: 'no reader for this platform' };
     try {
       const run = () => reader(rec, co);
-      const detail = rec.platform === 'workday' ? await (workdayChain = workdayChain.then(run, run)) : await run();
+      const host = rec.platform === 'sitemap' ? (() => { try { return new URL(rec.applyUrl).host; } catch { return ''; } })() : '';
+      const runSitemap = async () => {
+        if (sitemapRefused.has(host)) return { detailStatus: 'skipped: host refused a read earlier this run' };
+        await sleep(SITEMAP_GAP_MS);
+        const d = await run();
+        if (/^http (403|429)/.test(d.detailStatus || '')) sitemapRefused.add(host);
+        return d;
+      };
+      const detail = rec.platform === 'workday' ? await (workdayChain = workdayChain.then(run, run))
+        : rec.platform === 'sitemap' ? await (sitemapChain = sitemapChain.then(runSitemap, runSitemap)) : await run();
       const text = detail.description || '';
       const pay = detail.pay ?? null;
       const textPay = payFromText(text);
