@@ -1,451 +1,451 @@
 {
- "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only.",
- "updated": "2026-12-09",
- "targets": [
-  {
-   "id": "calib-icims-navitus-6474",
-   "company": "Navitus Health Solutions",
-   "title": "Manager, Platform Engineering and FinOps",
-   "url": "https://careers-navitus.icims.com/jobs/6474/manager,-platform-engineering-and-finops/job",
-   "why": "standing control: a known-closed iCIMS req. Read as gone (HTTP 410) on 10/23. If it ever reads live, distrust that night's results"
-  },
-  {
-   "id": "x-oracle-senior-site-reliability-engineer-337734",
-   "company": "Oracle",
-   "title": "Senior Site Reliability Engineer",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
-   "why": "Oracle posting found on the Oracle board; renders only in a browser",
-   "captureText": true
-  },
-  {
-   "id": "wd-nvidia-jr2028678-1",
-   "company": "Nvidia",
-   "title": "Senior Manager, AI and HPC Cluster Engineering Enablement",
-   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--AI-and-HPC-Cluster-Engineering-Enablement_JR2028678-1",
-   "why": "locations unnamed ('6 Locations'); need the page text to settle remote",
-   "captureText": true
-  },
-  {
-   "id": "rippling-bd802924-69c3-41bd-98e7-f698f41dc4c8",
-   "company": "ai2io",
-   "title": "Manager, Software Engineering, Engineering Tools",
-   "url": "https://ats.rippling.com/ai2io/jobs/bd802924-69c3-41bd-98e7-f698f41dc4c8",
-   "why": "Rippling API dropped its status field on 11/01, so the browser page is the liveness check",
-   "captureText": true
-  },
-  {
-   "id": "rippling-dd088c7a-21b5-4510-905f-ad13c90e207f",
-   "company": "Taivo",
-   "title": "Senior Site Reliability Engineer",
-   "url": "https://ats.rippling.com/mergeco/jobs/dd088c7a-21b5-4510-905f-ad13c90e207f",
-   "why": "Rippling API dropped its status field on 11/01, so the browser page is the liveness check",
-   "captureText": true
-  },
-  {
-   "id": "calib-rippling-shippo-008fe5e9",
-   "company": "Shippo",
-   "title": "closed Rippling req (control)",
-   "url": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
-   "why": "calibration control for the Rippling browser route: a req already marked closed on the record. It should read gone",
-   "captureText": true
-  },
-  {
-   "id": "ashby-a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-   "company": "Render",
-   "title": "Software Engineer, Cloud Infrastructure",
-   "url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-   "why": "Ashby body renders only in a browser; requirements read only from the feed record | 11/30: title updated to the current page title (the old Bare Metal title made the page read blocked)",
-   "captureText": true
-  },
-  {
-   "id": "ashby-f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
-   "company": "1Password",
-   "title": "Engineering Manager, Infrastructure (Device Trust)",
-   "url": "https://jobs.ashbyhq.com/1password/f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
-   "why": "Ashby body renders only in a browser; pay and the full requirement list are unread",
-   "captureText": true
-  },
-  {
-   "id": "ashby-057e613a-e6fa-4445-a6c6-132ddd091c65",
-   "company": "Quilter",
-   "title": "Senior/Staff Platform Engineer, Enterprise Deployments",
-   "url": "https://jobs.ashbyhq.com/quilter/057e613a-e6fa-4445-a6c6-132ddd091c65",
-   "why": "Ashby body renders only in a browser; pay and the full requirement list are unread",
-   "captureText": true
-  },
-  {
-   "id": "ashby-079c71cc-2203-46da-97d2-e39a6e9eb8c9",
-   "company": "Horizon3.ai",
-   "title": "Senior/Staff Platform Engineer",
-   "url": "https://jobs.ashbyhq.com/horizon3ai/079c71cc-2203-46da-97d2-e39a6e9eb8c9",
-   "why": "Ashby body renders only in a browser; remote eligibility versus the Chicago office is unread",
-   "captureText": true
-  },
-  {
-   "id": "gh-8188432",
-   "company": "Code for America",
-   "title": "Engineering Manager",
-   "url": "https://boards.greenhouse.io/codeforamerica/jobs/8188432",
-   "why": "needs_check since 11/09 after Greenhouse boards-api 429s; not in the job feed",
-   "captureText": true
-  },
-  {
-   "id": "workable-FE8E2BAA25",
-   "company": "Murmuration",
-   "title": "Senior Manager, Software Engineering",
-   "url": "https://apply.workable.com/murmuration/j/FE8E2BAA25",
-   "why": "needs_check since 11/09; the req was retitled from Senior Engineering Manager, so the 11/09 rerun read blocked on the stale title; requirements text still needed",
-   "captureText": true
-  },
-  {
-   "id": "x-priority-technology-holdings-manager-engineering",
-   "company": "Priority Technology Holdings",
-   "title": "Manager, Engineering",
-   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
-   "why": "ADP portal renders only in a browser; requirements and scope unread",
-   "captureText": true
-  },
-  {
-   "id": "gh-8936789002",
-   "company": "Honor",
-   "title": "Staff Platform Engineer - Infra + DevOps",
-   "url": "https://boards.greenhouse.io/honor/jobs/8936789002",
-   "why": "boards-api rate-limited (429) on every try; confirm live",
-   "captureText": true
-  },
-  {
-   "id": "ashby-39e42a38-1cbf-40c7-b373-717b4cdddbac",
-   "company": "ClickHouse (Langfuse)",
-   "title": "Langfuse - Senior Cloud Infra Engineer",
-   "url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
-   "why": "Ashby serves only the title tag; capture the location line (New York vs remote US)",
-   "captureText": true
-  },
-  {
-   "id": "x-hard-rock-digital-senior-manager-devops",
-   "company": "Hard Rock Digital",
-   "title": "Senior Manager - DevOps",
-   "url": "https://hardrockdigital.recruitee.com/o/senior-manager-devops-1",
-   "why": "11/18: Recruitee single-offer API client_error; need liveness and whether remote is Florida only",
-   "captureText": true
-  },
-  {
-   "id": "x-akamai-senior-site-reliability-engineer-4552",
-   "company": "Akamai",
-   "title": "Senior II Site Reliability Engineer",
-   "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4552",
-   "why": "needs_check since 11/21; Oracle Recruiting page renders only in a browser (uncalibrated route) | 11/30: title updated to the retitled page heading",
-   "captureText": true
-  },
-  {
-   "id": "wd-modmed-modernizing-m-r5143",
-   "company": "ModMed",
-   "title": "Staff Cloud Engineer, ML Ops",
-   "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
-   "why": "new 11/24; remoteType Remote US but location Boca Raton, capture the work setup text | 2026-12-01: retitled from \"Staff Cloud Engineer, ML Ops (R5143)\" by the liveness check",
-   "captureText": true
-  },
-  {
-   "id": "x-oracle-senior-site-reliability-engineer-351358",
-   "company": "Oracle",
-   "title": "Senior Site Reliability Engineer",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
-   "why": "new needs_check 11/28; Oracle serves only metadata to the fetch tool, capture location, pay and requirements",
-   "captureText": true
-  },
-  {
-   "id": "x-oracle-principal-site-reliability-engineer-350843",
-   "company": "Oracle",
-   "title": "Principal Site Reliability Engineer",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
-   "why": "new needs_check 11/28; Oracle Health CareAware SRE, capture location, pay, requirements and any federal condition",
-   "captureText": true
-  },
-  {
-   "id": "x-akamai-senior-site-reliability-engineer-4549",
-   "company": "Akamai",
-   "title": "Senior Site Reliability Engineer",
-   "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4549",
-   "why": "new needs_check 11/29; Oracle Recruiting page renders only in a browser",
-   "captureText": true
-  },
-  {
-   "id": "wd-crowdstrike-r30811",
-   "company": "CrowdStrike",
-   "title": "Experienced Platform Engineer",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811",
-   "why": "new 11/29; only location is USA - Remote, CA, capture the location list to settle Missouri",
-   "captureText": true
-  },
-  {
-   "id": "wd-cvs-health-r0951945",
-   "company": "CVS Health",
-   "title": "Senior Manager - Release Engineering",
-   "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Senior-Manager---Release-Engineering_R0951945",
-   "why": "needs_check 11/30; cxs client_error and endDate 11/30, the page is the closure check",
-   "captureText": true
-  },
-  {
-   "id": "wd-humana-r-435201",
-   "company": "Humana",
-   "title": "Lead Kubernetes Architect (AKS and GKE)",
-   "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Lead-Kubernetes-Architect--AKS-and-GKE-_R-435201",
-   "why": "needs_check since 12/02, Workday cxs client_error three days running, endDate 12/02 passed"
-  },
-  {
-   "id": "wd-crowdstrike-r30375",
-   "company": "CrowdStrike",
-   "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
-   "why": "rate limited on every daily read since 12/02, closes 12/16"
-  },
-  {
-   "id": "wd-crowdstrike-r29897",
-   "company": "CrowdStrike",
-   "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
-   "why": "rate limited on every daily read since 12/02"
-  },
-  {
-   "id": "wd-empower-r0063413",
-   "company": "Empower",
-   "title": "Lead Site Reliability Engineer",
-   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Lead-Site-Reliability-Engineer_R0063413",
-   "why": "needs_check since 12/04, past its 12/03 end date, cxs rate limited then client_error"
-  },
-  {
-   "id": "wd-mckesson-jr0158272",
-   "company": "McKesson",
-   "title": "Platform Engineering Manager",
-   "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
-   "why": "new 12/04, remoteType Hybrid against a USA, Remote location, capture the work setup text",
-   "captureText": true
-  },
-  {
-   "id": "wd-alkami-jr-000959-1",
-   "company": "Alkami Technology",
-   "title": "Staff AI Platform Engineer",
-   "url": "https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/staff-ai-platform-engineer_jr-000959-1",
-   "why": "new 12/09: IC T2 #9, the Workday cxs read has failed four runs while Workday rate limits the feed and the fetch tool",
-   "captureText": true
-  },
-  {
-   "id": "x-data2-senior-platform-engineer-devsecops",
-   "company": "data2 (Data Squared)",
-   "title": "Senior Platform Engineer, DevSecOps",
-   "url": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
-   "why": "new 12/09: Zoho Recruit page returns metadata only to the fetch tool, requirements read from an aggregator",
-   "captureText": true
-  },
-  {
-   "id": "x-akamai-engineering-manager-linux-performance-4590",
-   "company": "Akamai",
-   "title": "Engineering Manager - Linux Performance",
-   "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4590",
-   "why": "new 12/09: Oracle Recruiting page renders only in a browser, requirements read from an aggregator",
-   "captureText": true
-  },
-  {
-   "id": "ashby-b1aa864a-a3fe-4be2-af44-42d671f6c755",
-   "company": "Astra",
-   "title": "Senior Platform Engineer",
-   "url": "https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755",
-   "why": "new 12/09: Ashby body renders only in a browser, requirements read from an aggregator",
-   "captureText": true
-  },
-  {
-   "id": "ashby-11b85b41-4b54-4dbf-9f49-52e33693616a",
-   "company": "harrison.ai",
-   "title": "Site Reliability Engineer - Teleradiology",
-   "url": "https://jobs.ashbyhq.com/harrison.ai/11b85b41-4b54-4dbf-9f49-52e33693616a",
-   "why": "new 12/09: Ashby body renders only in a browser, requirements and pay read from an aggregator",
-   "captureText": true
-  },
-  {
-   "id": "ashby-f393eb53-f695-4b43-964e-312df52d9deb",
-   "company": "OpenLoop Health",
-   "title": "Staff Site Reliability Engineer (DBRE), AWS & Databases",
-   "url": "https://jobs.ashbyhq.com/openloophealth/f393eb53-f695-4b43-964e-312df52d9deb",
-   "why": "new 12/09: Ashby body renders only in a browser, requirements read from an aggregator",
-   "captureText": true
-  }
- ],
- "boards": [
-  {
-   "id": "board-burnsmcd-it",
-   "company": "Burns & McDonnell",
-   "url": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
-   "linkPattern": "burnsmcd\\.jobs/[^?#]+/[0-9A-F]{32}/job/?$",
-   "why": "Kansas City employer; its .jobs site lists jobs only in a browser (robots.txt allows all but feeds)"
-  },
-  {
-   "id": "board-burnsmcd-programming",
-   "company": "Burns & McDonnell",
-   "url": "https://burnsmcd.jobs/job-function/programming/jobs/",
-   "linkPattern": "burnsmcd\\.jobs/[^?#]+/[0-9A-F]{32}/job/?$",
-   "why": "second IT-side function page on the same site"
-  },
-  {
-   "id": "board-hntb-it",
-   "company": "HNTB",
-   "url": "https://hntb.jobs/job-category/information-technology-group/jobs/",
-   "linkPattern": "hntb\\.jobs/[^?#]+/[0-9A-F]{32}/job/?$",
-   "why": "Kansas City engineering firm (construction watch); .jobs site lists jobs only in a browser"
-  },
-  {
-   "id": "board-oracle-sre",
-   "company": "Oracle (incl. Oracle Health, Kansas City)",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
-   "why": "Oracle's career site renders only in a browser; Kevin's former employer, big KC presence (Oracle Health)",
-   "linkPattern": "careers\\.oracle\\.com/en/sites/jobsearch/job/\\d+"
-  },
-  {
-   "id": "board-oracle-em",
-   "company": "Oracle (incl. Oracle Health, Kansas City)",
-   "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
-   "why": "Oracle software development manager roles near Kansas City",
-   "linkPattern": "careers\\.oracle\\.com/en/sites/jobsearch/job/\\d+"
-  },
-  {
-   "id": "board-dell-sre",
-   "company": "Dell Technologies",
-   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
-   "why": "Dell moved its jobs to Oracle Recruiting Cloud, which the feed cannot read and which renders only in a browser",
-   "linkPattern": "enterpriseplatform\\.dell\\.com/hcmUI/CandidateExperience/en/sites/careers/job/\\d+"
-  },
-  {
-   "id": "board-dell-em",
-   "company": "Dell Technologies",
-   "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
-   "why": "Dell engineering manager roles on Oracle Recruiting Cloud",
-   "linkPattern": "enterpriseplatform\\.dell\\.com/hcmUI/CandidateExperience/en/sites/careers/job/\\d+"
-  },
-  {
-   "id": "board-dtcc-sre",
-   "company": "DTCC",
-   "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
-   "why": "DTCC posts on Oracle Recruiting Cloud, which the feed cannot read and which renders only in a browser",
-   "linkPattern": "ebxr\\.fa\\.us2\\.oraclecloud\\.com/hcmUI/CandidateExperience/en/sites/CX_1/job/\\d+"
-  },
-  {
-   "id": "board-archer",
-   "company": "Archer (GRC software, formerly RSA Archer)",
-   "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
-   "linkPattern": "rec\\.pro\\.ukg\\.net/ARC1037ARCHT/JobBoard/[0-9a-f-]+/OpportunityDetail\\?opportunityId=[0-9a-f-]+",
-   "why": "Overland Park employer where Kevin has a friend (Kevin 12/09). UKG Pro board renders only in a browser, and the feed has no UKG platform"
-  }
- ],
- "robotsAudit": [
-  {
-   "host": "https://careers.jacobs.com",
-   "paths": [
-    "/",
-    "/job/19771462/",
-    "/api/jobs?keywords=devops"
-   ],
-   "why": "fetch tool reported robots_disallowed on 10/24"
-  },
-  {
-   "host": "https://careers-hrblock.icims.com",
-   "paths": [
-    "/jobs/search?ss=1&searchKeyword=engineer&in_iframe=1",
-    "/jobs/1/job"
-   ],
-   "why": "fetch tool reported robots_disallowed on 10/24"
-  },
-  {
-   "host": "https://careers.hrblock.com",
-   "paths": [
-    "/",
-    "/careers-home/jobs",
-    "/api/jobs?keywords=devops"
-   ],
-   "why": "H&R Block careers site; refused the browser check with HTTP 403 on 10/23"
-  },
-  {
-   "host": "https://careers.garmin.com",
-   "paths": [
-    "/",
-    "/api/jobs?keywords=devops",
-    "/jobs/20147"
-   ],
-   "why": "refused the browser check with HTTP 403 on 10/23"
-  },
-  {
-   "host": "https://www.garmin.com",
-   "paths": [
-    "/en-US/careers/"
-   ],
-   "why": "Garmin's careers page since careers.garmin.com redirects there"
-  },
-  {
-   "host": "https://api.smartrecruiters.com",
-   "paths": [
-    "/v1/companies/abbvie/postings/1"
-   ],
-   "why": "fetch tool reported robots_disallowed on 10/24 (job pages still read)"
-  },
-  {
-   "host": "https://jobs.smartrecruiters.com",
-   "paths": [
-    "/abbvie/1"
-   ],
-   "why": "comparison: SmartRecruiters job pages"
-  },
-  {
-   "host": "https://boards-api.eu.greenhouse.io",
-   "paths": [
-    "/v1/boards/airship/jobs"
-   ],
-   "why": "fetch tool reported robots_disallowed on 10/24"
-  },
-  {
-   "host": "https://boards-api.greenhouse.io",
-   "paths": [
-    "/v1/boards/arine/jobs"
-   ],
-   "why": "comparison: the US Greenhouse API"
-  },
-  {
-   "host": "https://apply.workable.com",
-   "paths": [
-    "/api/v1/widget/accounts/pennmutual",
-    "/pennmutual/"
-   ],
-   "why": "fetch tool reported robots_disallowed on 10/25"
-  },
-  {
-   "host": "https://www.indeed.com",
-   "paths": [
-    "/jobs?q=x",
-    "/viewjob?jk=1"
-   ],
-   "why": "job pages refused the fetch tool from 10/22 to 10/24"
-  },
-  {
-   "host": "https://hiring.cafe",
-   "paths": [
-    "/",
-    "/jobs",
-    "/recently-posted-jobs",
-    "/?searchState=x"
-   ],
-   "why": "listed as blocked by robots.txt in the daily check; re-check"
-  },
-  {
-   "host": "https://www.linkedin.com",
-   "paths": [
-    "/jobs/view/1",
-    "/jobs/search"
-   ],
-   "why": "listed as blocked by robots.txt in the daily check; re-check"
-  },
-  {
-   "host": "https://careers-libertymutual.icims.com",
-   "paths": [
-    "/jobs/search?ss=1&searchKeyword=devops&in_iframe=1"
-   ],
-   "why": "comparison: an iCIMS site that reads"
-  }
- ]
+  "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only.",
+  "updated": "2026-12-09",
+  "targets": [
+    {
+      "id": "calib-icims-navitus-6474",
+      "company": "Navitus Health Solutions",
+      "title": "Manager, Platform Engineering and FinOps",
+      "url": "https://careers-navitus.icims.com/jobs/6474/manager,-platform-engineering-and-finops/job",
+      "why": "standing control: a known-closed iCIMS req. Read as gone (HTTP 410) on 10/23. If it ever reads live, distrust that night's results"
+    },
+    {
+      "id": "x-oracle-senior-site-reliability-engineer-337734",
+      "company": "Oracle",
+      "title": "Senior Site Reliability Engineer",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
+      "why": "Oracle posting found on the Oracle board; renders only in a browser",
+      "captureText": true
+    },
+    {
+      "id": "wd-nvidia-jr2028678-1",
+      "company": "Nvidia",
+      "title": "Senior Manager, AI and HPC Cluster Engineering Enablement",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--AI-and-HPC-Cluster-Engineering-Enablement_JR2028678-1",
+      "why": "locations unnamed ('6 Locations'); need the page text to settle remote",
+      "captureText": true
+    },
+    {
+      "id": "rippling-bd802924-69c3-41bd-98e7-f698f41dc4c8",
+      "company": "ai2io",
+      "title": "Manager, Software Engineering, Engineering Tools",
+      "url": "https://ats.rippling.com/ai2io/jobs/bd802924-69c3-41bd-98e7-f698f41dc4c8",
+      "why": "Rippling API dropped its status field on 11/01, so the browser page is the liveness check",
+      "captureText": true
+    },
+    {
+      "id": "rippling-dd088c7a-21b5-4510-905f-ad13c90e207f",
+      "company": "Taivo",
+      "title": "Senior Site Reliability Engineer",
+      "url": "https://ats.rippling.com/mergeco/jobs/dd088c7a-21b5-4510-905f-ad13c90e207f",
+      "why": "Rippling API dropped its status field on 11/01, so the browser page is the liveness check",
+      "captureText": true
+    },
+    {
+      "id": "calib-rippling-shippo-008fe5e9",
+      "company": "Shippo",
+      "title": "closed Rippling req (control)",
+      "url": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
+      "why": "calibration control for the Rippling browser route: a req already marked closed on the record. It should read gone",
+      "captureText": true
+    },
+    {
+      "id": "ashby-a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
+      "company": "Render",
+      "title": "Software Engineer, Cloud Infrastructure",
+      "url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
+      "why": "Ashby body renders only in a browser; requirements read only from the feed record | 11/30: title updated to the current page title (the old Bare Metal title made the page read blocked)",
+      "captureText": true
+    },
+    {
+      "id": "ashby-f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
+      "company": "1Password",
+      "title": "Engineering Manager, Infrastructure (Device Trust)",
+      "url": "https://jobs.ashbyhq.com/1password/f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
+      "why": "Ashby body renders only in a browser; pay and the full requirement list are unread",
+      "captureText": true
+    },
+    {
+      "id": "ashby-057e613a-e6fa-4445-a6c6-132ddd091c65",
+      "company": "Quilter",
+      "title": "Senior/Staff Platform Engineer, Enterprise Deployments",
+      "url": "https://jobs.ashbyhq.com/quilter/057e613a-e6fa-4445-a6c6-132ddd091c65",
+      "why": "Ashby body renders only in a browser; pay and the full requirement list are unread",
+      "captureText": true
+    },
+    {
+      "id": "ashby-079c71cc-2203-46da-97d2-e39a6e9eb8c9",
+      "company": "Horizon3.ai",
+      "title": "Senior/Staff Platform Engineer",
+      "url": "https://jobs.ashbyhq.com/horizon3ai/079c71cc-2203-46da-97d2-e39a6e9eb8c9",
+      "why": "Ashby body renders only in a browser; remote eligibility versus the Chicago office is unread",
+      "captureText": true
+    },
+    {
+      "id": "gh-8188432",
+      "company": "Code for America",
+      "title": "Engineering Manager",
+      "url": "https://boards.greenhouse.io/codeforamerica/jobs/8188432",
+      "why": "needs_check since 11/09 after Greenhouse boards-api 429s; not in the job feed",
+      "captureText": true
+    },
+    {
+      "id": "workable-FE8E2BAA25",
+      "company": "Murmuration",
+      "title": "Senior Manager, Software Engineering",
+      "url": "https://apply.workable.com/murmuration/j/FE8E2BAA25",
+      "why": "needs_check since 11/09; the req was retitled from Senior Engineering Manager, so the 11/09 rerun read blocked on the stale title; requirements text still needed",
+      "captureText": true
+    },
+    {
+      "id": "x-priority-technology-holdings-manager-engineering",
+      "company": "Priority Technology Holdings",
+      "title": "Manager, Engineering",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
+      "why": "ADP portal renders only in a browser; requirements and scope unread",
+      "captureText": true
+    },
+    {
+      "id": "gh-8936789002",
+      "company": "Honor",
+      "title": "Staff Platform Engineer - Infra + DevOps",
+      "url": "https://boards.greenhouse.io/honor/jobs/8936789002",
+      "why": "boards-api rate-limited (429) on every try; confirm live",
+      "captureText": true
+    },
+    {
+      "id": "ashby-39e42a38-1cbf-40c7-b373-717b4cdddbac",
+      "company": "ClickHouse (Langfuse)",
+      "title": "Langfuse - Senior Cloud Infra Engineer",
+      "url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
+      "why": "Ashby serves only the title tag; capture the location line (New York vs remote US)",
+      "captureText": true
+    },
+    {
+      "id": "x-hard-rock-digital-senior-manager-devops",
+      "company": "Hard Rock Digital",
+      "title": "Senior Manager - DevOps",
+      "url": "https://hardrockdigital.recruitee.com/o/senior-manager-devops-1",
+      "why": "11/18: Recruitee single-offer API client_error; need liveness and whether remote is Florida only",
+      "captureText": true
+    },
+    {
+      "id": "x-akamai-senior-site-reliability-engineer-4552",
+      "company": "Akamai",
+      "title": "Senior II Site Reliability Engineer",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4552",
+      "why": "needs_check since 11/21; Oracle Recruiting page renders only in a browser (uncalibrated route) | 11/30: title updated to the retitled page heading",
+      "captureText": true
+    },
+    {
+      "id": "wd-modmed-modernizing-m-r5143",
+      "company": "ModMed",
+      "title": "Staff Cloud Engineer, ML Ops",
+      "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
+      "why": "new 11/24; remoteType Remote US but location Boca Raton, capture the work setup text | 2026-12-01: retitled from \"Staff Cloud Engineer, ML Ops (R5143)\" by the liveness check",
+      "captureText": true
+    },
+    {
+      "id": "x-oracle-senior-site-reliability-engineer-351358",
+      "company": "Oracle",
+      "title": "Senior Site Reliability Engineer",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
+      "why": "new needs_check 11/28; Oracle serves only metadata to the fetch tool, capture location, pay and requirements",
+      "captureText": true
+    },
+    {
+      "id": "x-oracle-principal-site-reliability-engineer-350843",
+      "company": "Oracle",
+      "title": "Principal Site Reliability Engineer",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
+      "why": "new needs_check 11/28; Oracle Health CareAware SRE, capture location, pay, requirements and any federal condition",
+      "captureText": true
+    },
+    {
+      "id": "x-akamai-senior-site-reliability-engineer-4549",
+      "company": "Akamai",
+      "title": "Senior Site Reliability Engineer",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4549",
+      "why": "new needs_check 11/29; Oracle Recruiting page renders only in a browser",
+      "captureText": true
+    },
+    {
+      "id": "wd-crowdstrike-r30811",
+      "company": "CrowdStrike",
+      "title": "Experienced Platform Engineer",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811",
+      "why": "new 11/29; only location is USA - Remote, CA, capture the location list to settle Missouri",
+      "captureText": true
+    },
+    {
+      "id": "wd-cvs-health-r0951945",
+      "company": "CVS Health",
+      "title": "Senior Manager - Release Engineering",
+      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Senior-Manager---Release-Engineering_R0951945",
+      "why": "needs_check 11/30; cxs client_error and endDate 11/30, the page is the closure check",
+      "captureText": true
+    },
+    {
+      "id": "wd-humana-r-435201",
+      "company": "Humana",
+      "title": "Lead Kubernetes Architect (AKS and GKE)",
+      "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Lead-Kubernetes-Architect--AKS-and-GKE-_R-435201",
+      "why": "needs_check since 12/02, Workday cxs client_error three days running, endDate 12/02 passed"
+    },
+    {
+      "id": "wd-crowdstrike-r30375",
+      "company": "CrowdStrike",
+      "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
+      "why": "rate limited on every daily read since 12/02, closes 12/16"
+    },
+    {
+      "id": "wd-crowdstrike-r29897",
+      "company": "CrowdStrike",
+      "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
+      "why": "rate limited on every daily read since 12/02"
+    },
+    {
+      "id": "wd-empower-r0063413",
+      "company": "Empower",
+      "title": "Lead Site Reliability Engineer",
+      "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Lead-Site-Reliability-Engineer_R0063413",
+      "why": "needs_check since 12/04, past its 12/03 end date, cxs rate limited then client_error"
+    },
+    {
+      "id": "wd-mckesson-jr0158272",
+      "company": "McKesson",
+      "title": "Platform Engineering Manager",
+      "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
+      "why": "new 12/04, remoteType Hybrid against a USA, Remote location, capture the work setup text",
+      "captureText": true
+    },
+    {
+      "id": "wd-alkami-jr-000959-1",
+      "company": "Alkami Technology",
+      "title": "Staff AI Platform Engineer",
+      "url": "https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/staff-ai-platform-engineer_jr-000959-1",
+      "why": "new 12/09: IC T2 #9, the Workday cxs read has failed four runs while Workday rate limits the feed and the fetch tool",
+      "captureText": true
+    },
+    {
+      "id": "x-data2-senior-platform-engineer-devsecops",
+      "company": "data2 (Data Squared)",
+      "title": "Senior Platform Engineer, DevSecOps",
+      "url": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
+      "why": "new 12/09: Zoho Recruit page returns metadata only to the fetch tool, requirements read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "x-akamai-engineering-manager-linux-performance-4590",
+      "company": "Akamai",
+      "title": "Engineering Manager - Linux Performance",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4590",
+      "why": "new 12/09: Oracle Recruiting page renders only in a browser, requirements read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "ashby-b1aa864a-a3fe-4be2-af44-42d671f6c755",
+      "company": "Astra",
+      "title": "Senior Platform Engineer",
+      "url": "https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755",
+      "why": "new 12/09: Ashby body renders only in a browser, requirements read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "ashby-11b85b41-4b54-4dbf-9f49-52e33693616a",
+      "company": "harrison.ai",
+      "title": "Site Reliability Engineer - Teleradiology",
+      "url": "https://jobs.ashbyhq.com/harrison.ai/11b85b41-4b54-4dbf-9f49-52e33693616a",
+      "why": "new 12/09: Ashby body renders only in a browser, requirements and pay read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "ashby-f393eb53-f695-4b43-964e-312df52d9deb",
+      "company": "OpenLoop Health",
+      "title": "Staff Site Reliability Engineer (DBRE), AWS & Databases",
+      "url": "https://jobs.ashbyhq.com/openloophealth/f393eb53-f695-4b43-964e-312df52d9deb",
+      "why": "new 12/09: Ashby body renders only in a browser, requirements read from an aggregator",
+      "captureText": true
+    }
+  ],
+  "boards": [
+    {
+      "id": "board-burnsmcd-it",
+      "company": "Burns & McDonnell",
+      "url": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
+      "linkPattern": "burnsmcd\\.jobs/[^?#]+/[0-9A-F]{32}/job/?$",
+      "why": "Kansas City employer; its .jobs site lists jobs only in a browser (robots.txt allows all but feeds)"
+    },
+    {
+      "id": "board-burnsmcd-programming",
+      "company": "Burns & McDonnell",
+      "url": "https://burnsmcd.jobs/job-function/programming/jobs/",
+      "linkPattern": "burnsmcd\\.jobs/[^?#]+/[0-9A-F]{32}/job/?$",
+      "why": "second IT-side function page on the same site"
+    },
+    {
+      "id": "board-hntb-it",
+      "company": "HNTB",
+      "url": "https://hntb.jobs/job-category/information-technology-group/jobs/",
+      "linkPattern": "hntb\\.jobs/[^?#]+/[0-9A-F]{32}/job/?$",
+      "why": "Kansas City engineering firm (construction watch); .jobs site lists jobs only in a browser"
+    },
+    {
+      "id": "board-oracle-sre",
+      "company": "Oracle (incl. Oracle Health, Kansas City)",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
+      "why": "Oracle's career site renders only in a browser; Kevin's former employer, big KC presence (Oracle Health)",
+      "linkPattern": "careers\\.oracle\\.com/en/sites/jobsearch/job/\\d+"
+    },
+    {
+      "id": "board-oracle-em",
+      "company": "Oracle (incl. Oracle Health, Kansas City)",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
+      "why": "Oracle software development manager roles near Kansas City",
+      "linkPattern": "careers\\.oracle\\.com/en/sites/jobsearch/job/\\d+"
+    },
+    {
+      "id": "board-dell-sre",
+      "company": "Dell Technologies",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
+      "why": "Dell moved its jobs to Oracle Recruiting Cloud, which the feed cannot read and which renders only in a browser",
+      "linkPattern": "enterpriseplatform\\.dell\\.com/hcmUI/CandidateExperience/en/sites/careers/job/\\d+"
+    },
+    {
+      "id": "board-dell-em",
+      "company": "Dell Technologies",
+      "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
+      "why": "Dell engineering manager roles on Oracle Recruiting Cloud",
+      "linkPattern": "enterpriseplatform\\.dell\\.com/hcmUI/CandidateExperience/en/sites/careers/job/\\d+"
+    },
+    {
+      "id": "board-dtcc-sre",
+      "company": "DTCC",
+      "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
+      "why": "DTCC posts on Oracle Recruiting Cloud, which the feed cannot read and which renders only in a browser",
+      "linkPattern": "ebxr\\.fa\\.us2\\.oraclecloud\\.com/hcmUI/CandidateExperience/en/sites/CX_1/job/\\d+"
+    },
+    {
+      "id": "board-archer",
+      "company": "Archer (GRC software, formerly RSA Archer)",
+      "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
+      "linkPattern": "rec\\.pro\\.ukg\\.net/ARC1037ARCHT/JobBoard/[0-9a-f-]+/OpportunityDetail\\?opportunityId=[0-9a-f-]+",
+      "why": "Overland Park employer where Kevin has a friend (Kevin 12/09). UKG Pro board renders only in a browser, and the feed has no UKG platform"
+    }
+  ],
+  "robotsAudit": [
+    {
+      "host": "https://careers.jacobs.com",
+      "paths": [
+        "/",
+        "/job/19771462/",
+        "/api/jobs?keywords=devops"
+      ],
+      "why": "fetch tool reported robots_disallowed on 10/24"
+    },
+    {
+      "host": "https://careers-hrblock.icims.com",
+      "paths": [
+        "/jobs/search?ss=1&searchKeyword=engineer&in_iframe=1",
+        "/jobs/1/job"
+      ],
+      "why": "fetch tool reported robots_disallowed on 10/24"
+    },
+    {
+      "host": "https://careers.hrblock.com",
+      "paths": [
+        "/",
+        "/careers-home/jobs",
+        "/api/jobs?keywords=devops"
+      ],
+      "why": "H&R Block careers site; refused the browser check with HTTP 403 on 10/23"
+    },
+    {
+      "host": "https://careers.garmin.com",
+      "paths": [
+        "/",
+        "/api/jobs?keywords=devops",
+        "/jobs/20147"
+      ],
+      "why": "refused the browser check with HTTP 403 on 10/23"
+    },
+    {
+      "host": "https://www.garmin.com",
+      "paths": [
+        "/en-US/careers/"
+      ],
+      "why": "Garmin's careers page since careers.garmin.com redirects there"
+    },
+    {
+      "host": "https://api.smartrecruiters.com",
+      "paths": [
+        "/v1/companies/abbvie/postings/1"
+      ],
+      "why": "fetch tool reported robots_disallowed on 10/24 (job pages still read)"
+    },
+    {
+      "host": "https://jobs.smartrecruiters.com",
+      "paths": [
+        "/abbvie/1"
+      ],
+      "why": "comparison: SmartRecruiters job pages"
+    },
+    {
+      "host": "https://boards-api.eu.greenhouse.io",
+      "paths": [
+        "/v1/boards/airship/jobs"
+      ],
+      "why": "fetch tool reported robots_disallowed on 10/24"
+    },
+    {
+      "host": "https://boards-api.greenhouse.io",
+      "paths": [
+        "/v1/boards/arine/jobs"
+      ],
+      "why": "comparison: the US Greenhouse API"
+    },
+    {
+      "host": "https://apply.workable.com",
+      "paths": [
+        "/api/v1/widget/accounts/pennmutual",
+        "/pennmutual/"
+      ],
+      "why": "fetch tool reported robots_disallowed on 10/25"
+    },
+    {
+      "host": "https://www.indeed.com",
+      "paths": [
+        "/jobs?q=x",
+        "/viewjob?jk=1"
+      ],
+      "why": "job pages refused the fetch tool from 10/22 to 10/24"
+    },
+    {
+      "host": "https://hiring.cafe",
+      "paths": [
+        "/",
+        "/jobs",
+        "/recently-posted-jobs",
+        "/?searchState=x"
+      ],
+      "why": "listed as blocked by robots.txt in the daily check; re-check"
+    },
+    {
+      "host": "https://www.linkedin.com",
+      "paths": [
+        "/jobs/view/1",
+        "/jobs/search"
+      ],
+      "why": "listed as blocked by robots.txt in the daily check; re-check"
+    },
+    {
+      "host": "https://careers-libertymutual.icims.com",
+      "paths": [
+        "/jobs/search?ss=1&searchKeyword=devops&in_iframe=1"
+      ],
+      "why": "comparison: an iCIMS site that reads"
+    }
+  ]
 }
