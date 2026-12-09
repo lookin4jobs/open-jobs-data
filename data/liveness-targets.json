@@ -1,6 +1,6 @@
 {
   "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-09",
   "targets": [
     {
       "id": "calib-icims-navitus-6474",
@@ -267,6 +267,54 @@
       "title": "Platform Engineering Manager",
       "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
       "why": "new 12/04, remoteType Hybrid against a USA, Remote location, capture the work setup text",
+      "captureText": true
+    },
+    {
+      "id": "wd-alkami-jr-000959-1",
+      "company": "Alkami Technology",
+      "title": "Staff AI Platform Engineer",
+      "url": "https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/staff-ai-platform-engineer_jr-000959-1",
+      "why": "new 12/09: IC T2 #9, the Workday cxs read has failed four runs while Workday rate limits the feed and the fetch tool",
+      "captureText": true
+    },
+    {
+      "id": "x-data2-senior-platform-engineer-devsecops",
+      "company": "data2 (Data Squared)",
+      "title": "Senior Platform Engineer, DevSecOps",
+      "url": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
+      "why": "new 12/09: Zoho Recruit page returns metadata only to the fetch tool, requirements read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "x-akamai-engineering-manager-linux-performance-4590",
+      "company": "Akamai",
+      "title": "Engineering Manager - Linux Performance",
+      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4590",
+      "why": "new 12/09: Oracle Recruiting page renders only in a browser, requirements read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "ashby-b1aa864a-a3fe-4be2-af44-42d671f6c755",
+      "company": "Astra",
+      "title": "Senior Platform Engineer",
+      "url": "https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755",
+      "why": "new 12/09: Ashby body renders only in a browser, requirements read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "ashby-11b85b41-4b54-4dbf-9f49-52e33693616a",
+      "company": "harrison.ai",
+      "title": "Site Reliability Engineer - Teleradiology",
+      "url": "https://jobs.ashbyhq.com/harrison.ai/11b85b41-4b54-4dbf-9f49-52e33693616a",
+      "why": "new 12/09: Ashby body renders only in a browser, requirements and pay read from an aggregator",
+      "captureText": true
+    },
+    {
+      "id": "ashby-f393eb53-f695-4b43-964e-312df52d9deb",
+      "company": "OpenLoop Health",
+      "title": "Staff Site Reliability Engineer (DBRE), AWS & Databases",
+      "url": "https://jobs.ashbyhq.com/openloophealth/f393eb53-f695-4b43-964e-312df52d9deb",
+      "why": "new 12/09: Ashby body renders only in a browser, requirements read from an aggregator",
       "captureText": true
     }
   ],
