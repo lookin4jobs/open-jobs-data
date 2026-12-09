@@ -312,9 +312,11 @@ async function sitemapJobs(company) {
   if (typeof xml !== 'string' || !/<urlset/i.test(xml)) throw new Error('sitemap unreadable');
   const re = new RegExp(jobPattern);
   const jobs = new Map();
-  for (const m of xml.matchAll(/<url>([\s\S]*?)<\/url>/gi)) {
-    const loc = (m[1].match(/<loc>\s*([^<\s]+)\s*<\/loc>/i) || [])[1];
+  let urlCount = 0;
+  for (const m of xml.matchAll(/<url\b[^>]*>([\s\S]*?)<\/url>/gi)) {
+    const loc = (m[1].match(/<loc>\s*(?:<!\[CDATA\[)?\s*([^<\s\]]+)\s*(?:\]\]>)?\s*<\/loc>/i) || [])[1];
     if (!loc) continue;
+    urlCount++;
     const href = loc.replace(/&amp;/g, '&');
     const hit = new URL(href).pathname.match(re);
     if (!hit || jobs.has(hit[1])) continue;
@@ -328,6 +330,10 @@ async function sitemapJobs(company) {
       postedAt: lastmod,
     }));
   }
+  // A sitemap full of URLs with no job match means the site changed its paths.
+  // Report an error rather than ok with 0 jobs, so the gone diff does not
+  // list every job of this company as closed.
+  if (urlCount > 0 && jobs.size === 0) throw new Error(`sitemap has ${urlCount} URLs but none match jobPattern`);
   return { jobs: [...jobs.values()] };
 }
 

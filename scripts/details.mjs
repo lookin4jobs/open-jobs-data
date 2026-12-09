@@ -264,7 +264,9 @@ const readers = {
     for (const m of html.matchAll(/<script[^>]+application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
       let d;
       try { d = JSON.parse(m[1]); } catch { continue; }
-      const post = [d, ...(Array.isArray(d) ? d : []), ...(d['@graph'] ?? [])].find((x) => x && x['@type'] === 'JobPosting');
+      if (!d || typeof d !== 'object') continue;
+      const isPosting = (x) => x && [].concat(x['@type'] ?? []).includes('JobPosting');
+      const post = [d, ...(Array.isArray(d) ? d : []), ...[].concat(d['@graph'] ?? [])].find(isPosting);
       if (!post) continue;
       out.description = plain(post.description);
       const locs = [].concat(post.jobLocation ?? []).map((l) => [l.address?.addressLocality, l.address?.addressRegion, l.address?.addressCountry?.name ?? l.address?.addressCountry].filter(Boolean).join(', '));
