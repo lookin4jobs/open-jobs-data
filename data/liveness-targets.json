@@ -338,7 +338,15 @@
       "id": "board-startland-kc",
       "company": "Startland News Kansas City Jobs Board (many KC employers)",
       "url": "https://startlandnews.com/jobs/",
-      "why": "Kansas City tech and startup job board, the local word-of-mouth substitute for Reddit, which the fetch tools refuse (Kevin 12/09). Listings render only with JavaScript. No linkPattern yet: calibrate from sampleLinks after the first night"
+      "why": "Kansas City tech and startup job board, the local word-of-mouth substitute for Reddit, which the fetch tools refuse (Kevin 12/09). Listings render only with JavaScript. linkPattern set 12/10 from the first night's sampleLinks (?post_type=job_listing&p=<id>)",
+      "linkPattern": "startlandnews\\.com/\\?post_type=job_listing&p=\\d+"
+    },
+    {
+      "id": "board-abnormal",
+      "company": "Abnormal AI (formerly Abnormal Security)",
+      "url": "https://abnormal.ai/careers/open-roles",
+      "linkPattern": "abnormal\\.ai/careers/jobs/\\d+",
+      "why": "Abnormal's Greenhouse board is not public (every board token probed not-found 12/10), and its own open-roles page lists jobs only with JavaScript. robots.txt allows /careers (Kevin 12/10)"
     }
   ],
   "robotsAudit": [
