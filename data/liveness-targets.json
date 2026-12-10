@@ -345,7 +345,7 @@
       "id": "board-abnormal",
       "company": "Abnormal AI (formerly Abnormal Security)",
       "url": "https://abnormal.ai/careers/open-roles",
-      "linkPattern": "abnormal\\.ai/careers/jobs/\\d+",
+      "linkPattern": "abnormal\\.ai/careers/jobs/[0-9a-f-]{8,}",
       "why": "Abnormal's Greenhouse board is not public (every board token probed not-found 12/10), and its own open-roles page lists jobs only with JavaScript. robots.txt allows /careers (Kevin 12/10)"
     }
   ],
