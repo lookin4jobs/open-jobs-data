@@ -522,6 +522,7 @@ const platforms = {
     const searches = Array.isArray(company.searchTexts) && company.searchTexts.length ? company.searchTexts : [''];
     const byId = new Map();
     let anyFound = false;
+    let capped = false;
     for (const q of searches) {
       let offset = 0;
       let totalFound = Infinity;
@@ -540,10 +541,14 @@ const platforms = {
         offset += data.content.length;
         await sleep(REQUEST_DELAY_MS);
       }
+      // Stopped at MAX_JOBS with more postings left: the list is a moving
+      // window, so a posting missing from it says nothing (12/10/2026).
+      if (fetched >= MAX_JOBS && totalFound > fetched) capped = true;
     }
     if (!anyFound) return { jobs: [], notFound: true };
     const jobs = [...byId.values()];
     return {
+      capped,
       jobs: jobs.map((job) => {
         const locations = job.location?.fullLocation ? [job.location.fullLocation] : [];
         return baseJob({
@@ -910,9 +915,10 @@ async function main() {
     // wait for the Workday queue, so slow boards are visible in summary.json.
     const t0 = Date.now();
     try {
-      const { jobs, notFound, status, failedSearches } = await fetcher(company);
+      const { jobs, notFound, status, failedSearches, capped } = await fetcher(company);
       if (notFound) return { entry: { ...entry, status: 'not-found', httpStatus: status ?? null, jobs: 0, elapsedMs: Date.now() - t0 }, jobs: [] };
       const ok = { ...entry, status: 'ok', jobs: jobs.length, elapsedMs: Date.now() - t0 };
+      if (capped) ok.capped = true;
       if (failedSearches && failedSearches.length) {
         ok.status = 'partial';
         ok.failedSearches = failedSearches;
@@ -1028,10 +1034,15 @@ async function main() {
     const currentKeys = new Set(allJobs.map(jobKey));
     const statusNow = new Map(perCompanyStatus.map((s) => [s.company, s.status]));
     const statusBefore = new Map((previousSummary?.perCompanyStatus ?? []).map((s) => [s.company, s.status]));
+    // A board cut off at its job cap is a moving window, not the full list.
+    // Snapshots before 12/10 have no capped flag, so a SmartRecruiters board at
+    // exactly 500 then counts as capped too.
+    const cappedNow = new Set([...perCompanyStatus, ...(previousSummary?.perCompanyStatus ?? [])]
+      .filter((s) => s.capped || (s.platform === 'smartrecruiters' && s.jobs >= 500)).map((s) => s.company));
     const goneAt = nowIso();
     for (const job of previousJobs) {
       if (currentKeys.has(jobKey(job))) continue;
-      if (statusNow.get(job.company) !== 'ok' || (statusBefore.size && statusBefore.get(job.company) !== 'ok')) {
+      if (statusNow.get(job.company) !== 'ok' || cappedNow.has(job.company) || (statusBefore.size && statusBefore.get(job.company) !== 'ok')) {
         if (!goneSkipped.includes(job.company)) goneSkipped.push(job.company);
         continue;
       }

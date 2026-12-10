@@ -366,6 +366,22 @@ function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, 
 // "job" and carries a posting id (5+ digits or 16+ hex characters), which
 // keeps navigation links out. Links whose text is too short or too long to be
 // a title are dropped.
+// Walk a JSON response and map every id-like value of an object to that
+// object's title (Title, JobTitle, PostingTitle or Name), for boards whose
+// links have no text. Bounded so a huge response cannot run away.
+function jsonTitles(node, map, depth = 0) {
+  if (!node || typeof node !== 'object' || depth > 8 || map.size > 2000) return;
+  if (Array.isArray(node)) { for (const x of node.slice(0, 500)) jsonTitles(x, map, depth + 1); return; }
+  const tk = Object.keys(node).find(k => /^(title|jobtitle|postingtitle|name)$/i.test(k) && typeof node[k] === 'string' && node[k].trim().length >= 6);
+  if (tk) {
+    const t = node[tk].replace(/\s+/g, ' ').trim().slice(0, 160);
+    for (const [k, v] of Object.entries(node)) {
+      if ((typeof v === 'string' || typeof v === 'number') && /id$/i.test(k) && /^([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|[0-9]{5,})$/i.test(String(v))) map.set(String(v).toLowerCase(), t);
+    }
+  }
+  for (const v of Object.values(node)) if (v && typeof v === 'object') jsonTitles(v, map, depth + 1);
+}
+
 async function scanBoard(browser, b) {
   const base = { id: b.id, company: b.company, url: b.url, checkedAt: new Date().toISOString() };
   let u;
@@ -379,6 +395,16 @@ async function scanBoard(browser, b) {
   const ctx = await browser.newContext({ locale: 'en-US', viewport: { width: 1280, height: 900 } });
   try {
     const page = await ctx.newPage();
+    // Some boards (UKG Pro, Archer) draw cards whose links carry no text. The
+    // titles still arrive in the page's own JSON responses, so keep an id to
+    // title map from them and use it for links that have no title (12/10/2026).
+    const idTitles = new Map();
+    page.on('response', async r => {
+      try {
+        if (!/json/i.test(r.headers()['content-type'] || '') || idTitles.size > 2000) return;
+        jsonTitles(await r.json(), idTitles);
+      } catch { /* not JSON or already gone */ }
+    });
     let resp;
     try {
       resp = await page.goto(b.url, { waitUntil: 'domcontentloaded', timeout: NAV_TIMEOUT_MS });
@@ -411,6 +437,10 @@ async function scanBoard(browser, b) {
         try { lu = new URL(l.url); } catch { return false; }
         const ok = pattern ? pattern.test(l.url) : (lu.host === u.host && /job/i.test(lu.pathname) && /[0-9]{5,}|[0-9a-f]{16,}/i.test(lu.pathname));
         if (!ok || seen.has(l.url)) return false;
+        if (l.title.length < 6) {
+          const id = (l.url.match(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}|[0-9]{5,}/gi) || []).map(x => x.toLowerCase()).reverse().find(x => idTitles.has(x));
+          if (id) { l.title = idTitles.get(id); l.titleFrom = 'page JSON'; }
+        }
         if (l.title.length < 6 || l.title.length > 160) { if (rejected.length < 5) rejected.push(l); return false; }
         seen.add(l.url);
         return true;
@@ -433,7 +463,7 @@ async function scanBoard(browser, b) {
       const sample = await page.$$eval('a[href]', as => as.slice(0, 400).map(a => a.href)).catch(() => []);
       return { ...out, outcome: 'empty', evidence: clip(`no job links found; page starts: ${text.slice(0, 120)}`), jobs: [],
         sampleLinks: [...new Set(sample)].filter(h => /job|career|opening|position/i.test(h)).slice(0, 25),
-        ...(rejected.length ? { untitledLinks: rejected } : {}) };
+        ...(rejected.length ? { untitledLinks: rejected, jsonTitlesSeen: idTitles.size } : {}) };
     }
     // evidence spells out the count so a reader of liveness.json never takes a
     // listed board (jobs array, no evidence line) for an empty one (11/06/2026).
