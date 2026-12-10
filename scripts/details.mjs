@@ -348,7 +348,6 @@ async function main() {
   let pending = 0;
   let readCount = 0;
   const statusCount = {};
-  let next = 0;
   // Workday tenants share infrastructure, so their reads go one at a time.
   let workdayChain = Promise.resolve();
   // Sitemap employers' own careers pages (12/2026): one read at a time, a
@@ -388,10 +387,17 @@ async function main() {
       return { ...rec, detailStatus: `error: ${err.message}` };
     }
   }
-  async function worker() {
-    while (next < queue.length) {
+  // Sitemap reads are serial with a gap, so they get their own single worker
+  // (12/2026). In the shared queue they sorted last (no location to rank) and
+  // all four workers ended up waiting on the sitemap chain at once.
+  const lanes = [
+    { items: queue.filter((r) => r.platform !== 'sitemap'), next: 0 },
+    { items: queue.filter((r) => r.platform === 'sitemap'), next: 0 },
+  ];
+  async function worker(lane) {
+    while (lane.next < lane.items.length) {
       if (Date.now() - started > BUDGET_MS) return;
-      const rec = queue[next++];
+      const rec = lane.items[lane.next++];
       const r = await readOne(rec);
       readCount++;
       statusCount[r.detailStatus ?? 'ok'] = (statusCount[r.detailStatus ?? 'ok'] ?? 0) + 1;
@@ -401,11 +407,14 @@ async function main() {
       await sleep(REQUEST_DELAY_MS);
     }
   }
-  await Promise.all(Array.from({ length: CONCURRENCY }, worker));
-  for (let i = next; i < queue.length; i++) {
-    const prev = prevByKey.get(`${queue[i].platform}:${queue[i].jobId}`);
-    out.push(prev?.description ? { ...prev, ...queue[i], staleDetails: true } : { ...queue[i], detailStatus: 'pending (time budget)' });
-    pending++;
+  await Promise.all([...Array.from({ length: CONCURRENCY }, () => worker(lanes[0])), worker(lanes[1])]);
+  for (const lane of lanes) {
+    for (let i = lane.next; i < lane.items.length; i++) {
+      const rec = lane.items[i];
+      const prev = prevByKey.get(`${rec.platform}:${rec.jobId}`);
+      out.push(prev?.description ? { ...prev, ...rec, staleDetails: true } : { ...rec, detailStatus: 'pending (time budget)' });
+      pending++;
+    }
   }
   out.sort((a, b) => (a.company + a.title).localeCompare(b.company + b.title));
 
