@@ -65,9 +65,13 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TARGETS = process.env.LIVENESS_TARGETS || path.join(ROOT, 'data', 'liveness-targets.json');
 const OUT = process.env.LIVENESS_OUT || path.join(ROOT, 'data', 'liveness.json');
+const STATS = process.env.LIVENESS_BOARD_STATS || path.join(ROOT, 'data', 'board-stats.json');
 const BOT_TOKEN = 'open-jobs-data-liveness';
 const MAX_TARGETS = 40;
-const MAX_BOARDS = 12;
+// Boards checked per run. Each takes about 8 seconds, so 20 adds under 3
+// minutes to a run that has a 25 minute limit. Resting boards (see
+// board-stats.json below) do not count until their weekly turn (12/10/2026).
+const MAX_BOARDS = 20;
 const MAX_BOARD_LINKS = 200;
 const CAPTURE_TEXT_CHARS = 8000;
 const PAUSE_MS = Number(process.env.LIVENESS_PAUSE_MS ?? 4000);
@@ -473,6 +477,78 @@ async function scanBoard(browser, b) {
   }
 }
 
+// ---- board value metrics (12/10/2026) ---------------------------------------
+// data/board-stats.json keeps, per board, how often it lists jobs and how many
+// postings it shows that it never showed before (short hashes of job URLs).
+// Rules, all automatic and reversible, nothing is ever deleted:
+//   REST a board after 7 runs in a row without a job list (empty, blocked or
+//   error), or when it has been watched 30 days or more and showed no new
+//   posting in the last 30 days. A resting board is checked once a week
+//   instead of nightly, and wakes up the first time it shows a new posting.
+//   ROTATE: when more boards are due than MAX_BOARDS, the ones checked longest
+//   ago go first, so every board still gets its turn.
+// Dropping a board for good stays a decision for Kevin in a chat, helped by
+// the counts here (and by whether its finds ever made the Role Pipeline page).
+import { createHash } from 'node:crypto';
+const DAY = 86400000;
+const REST_FAIL_STREAK = 7;
+const REST_QUIET_DAYS = 30;
+const REST_RECHECK_DAYS = 7;
+const MAX_SEEN = 3000;
+const urlHash = u => createHash('sha1').update(u).digest('hex').slice(0, 12);
+
+async function readStats() {
+  try { const s = JSON.parse(await readFile(STATS, 'utf8')); return s && s.boards ? s : { boards: {} }; } catch { return { boards: {} }; }
+}
+
+function pickBoards(all, stats, now) {
+  const due = [], skipped = [];
+  for (const b of all) {
+    const st = stats.boards[b.id];
+    const last = st && st.lastChecked ? Date.parse(st.lastChecked) : 0;
+    if (st && st.resting && now - last < REST_RECHECK_DAYS * DAY) { skipped.push({ id: b.id, reason: `resting since ${st.restingSince}: ${st.restReason}` }); continue; }
+    due.push({ b, last });
+  }
+  due.sort((x, y) => x.last - y.last);
+  for (const x of due.slice(MAX_BOARDS)) skipped.push({ id: x.b.id, reason: `over the ${MAX_BOARDS}-board limit this run (rotates)` });
+  // Keep the targets file's order for the boards that run.
+  const run = new Set(due.slice(0, MAX_BOARDS).map(x => x.b.id));
+  return { boards: all.filter(b => run.has(b.id)), skipped };
+}
+
+function updateStats(stats, b, r, now) {
+  const day = new Date(now).toISOString().slice(0, 10);
+  const st = stats.boards[b.id] || (stats.boards[b.id] = { company: b.company, firstChecked: day, runs: 0, listedRuns: 0, outcomes: {}, failStreak: 0, seen: [], history: [] });
+  st.company = b.company;
+  st.runs++;
+  st.outcomes[r.outcome] = (st.outcomes[r.outcome] || 0) + 1;
+  st.lastChecked = new Date(now).toISOString();
+  let fresh = 0;
+  if (r.outcome === 'listed') {
+    st.listedRuns++;
+    st.failStreak = 0;
+    const seen = new Set(st.seen);
+    const first = !st.baselineAt;
+    for (const j of r.jobs || []) { const h = urlHash(j.url); if (!seen.has(h)) { seen.add(h); st.seen.push(h); fresh++; } }
+    if (first) { st.baselineAt = day; fresh = 0; } // the first list is the baseline, not news
+    if (fresh) st.lastNewAt = day;
+    if (st.seen.length > MAX_SEEN) st.seen = st.seen.slice(-MAX_SEEN);
+    st.lastCount = r.count || 0;
+  } else {
+    st.failStreak++;
+  }
+  st.history.push({ d: day, o: r.outcome, c: r.count || 0, n: fresh });
+  if (st.history.length > 90) st.history = st.history.slice(-90);
+  const since = now - REST_QUIET_DAYS * DAY;
+  st.new30d = st.history.filter(h => Date.parse(h.d) >= since).reduce((a, h) => a + h.n, 0);
+  const watchedDays = st.baselineAt ? (now - Date.parse(st.baselineAt)) / DAY : 0;
+  const wasResting = !!st.resting;
+  if (st.resting && fresh > 0) { st.resting = false; st.wokeOn = day; delete st.restReason; delete st.restingSince; }
+  else if (!st.resting && st.failStreak >= REST_FAIL_STREAK) { st.resting = true; st.restingSince = day; st.restReason = `${st.failStreak} runs in a row without a job list`; }
+  else if (!st.resting && watchedDays >= REST_QUIET_DAYS && st.new30d === 0) { st.resting = true; st.restingSince = day; st.restReason = `no new posting in ${REST_QUIET_DAYS} days`; }
+  r.stats = { runs: st.runs, listedRuns: st.listedRuns, newThisRun: fresh, new30d: st.new30d, lastNewAt: st.lastNewAt || null, resting: !!st.resting, ...(st.resting && !wasResting ? { restedThisRun: st.restReason } : {}), ...(wasResting && !st.resting ? { wokeThisRun: true } : {}) };
+}
+
 // ---- main -----------------------------------------------------------------
 async function main() {
   const started = new Date();
@@ -481,10 +557,16 @@ async function main() {
   try {
     const file = JSON.parse(await readFile(TARGETS, 'utf8'));
     targets = (file.targets || []).filter(t => t && t.url);
-    boards = (file.boards || []).filter(b => b && b.url).slice(0, MAX_BOARDS);
+    boards = (file.boards || []).filter(b => b && b.url);
     audits = (file.robotsAudit || []).filter(a => a && a.host).slice(0, MAX_AUDIT_HOSTS);
   } catch (err) {
     report.error = `could not read targets: ${clip(err.message, 120)}`;
+  }
+  const stats = await readStats();
+  if (boards.length) {
+    const pick = pickBoards(boards, stats, Date.now());
+    boards = pick.boards;
+    if (pick.skipped.length) report.boardsSkipped = pick.skipped;
   }
   if (targets.length > MAX_TARGETS) {
     report.skipped = targets.length - MAX_TARGETS;
@@ -507,8 +589,9 @@ async function main() {
         await sleep(PAUSE_MS);
         let r;
         try { r = await scanBoard(browser, b); } catch (err) { r = { id: b.id, url: b.url, outcome: 'error', evidence: clip(err.message), jobs: [] }; }
+        try { updateStats(stats, b, r, Date.now()); } catch (err) { r.statsError = clip(err.message, 120); }
         report.boards.push(r);
-        console.log(`board ${r.outcome.padEnd(12)} ${b.company || ''} | ${r.count ?? 0} job links | ${r.evidence || ''}`);
+        console.log(`board ${r.outcome.padEnd(12)} ${b.company || ''} | ${r.count ?? 0} job links | ${r.stats ? `${r.stats.newThisRun} new, ${r.stats.new30d} in 30 days${r.stats.resting ? ', resting' : ''}` : ''} | ${r.evidence || ''}`);
       }
     } catch (err) {
       report.error = `browser failed: ${clip(err.message, 160)}`;
@@ -544,6 +627,11 @@ async function main() {
     } catch (err) {
       report.retitleError = clip(err.message, 160);
     }
+  }
+  if (report.boards.length && !report.error) {
+    stats.updatedAt = new Date().toISOString();
+    stats.rules = `rest after ${REST_FAIL_STREAK} runs without a job list or ${REST_QUIET_DAYS} days with no new posting, resting boards rechecked every ${REST_RECHECK_DAYS} days, at most ${MAX_BOARDS} boards a run (oldest checked first)`;
+    try { await writeFile(STATS, JSON.stringify(stats, null, 1) + '\n'); } catch (err) { report.statsError = clip(err.message, 160); }
   }
   report.counts = report.results.reduce((c, r) => ({ ...c, [r.outcome]: (c[r.outcome] || 0) + 1 }), {});
   report.seconds = Math.round((Date.now() - started) / 1000);
