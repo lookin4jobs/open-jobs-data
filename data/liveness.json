@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:58:56.008Z",
+  "generatedAt": "2026-12-11T18:25:48.948Z",
   "runner": "github-actions",
   "results": [
     {
@@ -7,7 +7,7 @@
       "company": "Navitus Health Solutions",
       "title": "Manager, Platform Engineering and FinOps",
       "url": "https://careers-navitus.icims.com/jobs/6474/manager,-platform-engineering-and-finops/job",
-      "checkedAt": "2026-12-10T23:58:56.343Z",
+      "checkedAt": "2026-12-11T18:25:49.431Z",
       "finalUrl": "https://careers-navitus.icims.com/jobs/search?ss=1&notFound=1&mobile=false&width=1264&height=500&bga=true&needsRedirect=false&jan1offset=0&jun1offset=0",
       "httpStatus": 410,
       "pageTitle": "Job Listings at Navitus Health Solutions, LLC",
@@ -20,7 +20,7 @@
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
-      "checkedAt": "2026-12-10T23:59:02.845Z",
+      "checkedAt": "2026-12-11T18:25:54.515Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
       "httpStatus": 200,
@@ -35,22 +35,26 @@
       "company": "Nvidia",
       "title": "Senior Manager, AI and HPC Cluster Engineering Enablement",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--AI-and-HPC-Cluster-Engineering-Enablement_JR2028678-1",
-      "checkedAt": "2026-12-10T23:59:11.388Z",
+      "checkedAt": "2026-12-11T18:26:03.058Z",
       "captureText": true,
       "finalUrl": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--AI-and-HPC-Cluster-Engineering-Enablement_JR2028678-1",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
-      "jsonLd": null,
-      "pageText": "Security Check Support ID: a68033b0eab76dc4 – Client IP: 172.179.7.43",
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a68033b0eab76dc4 – Client IP: 172.179.7.43"
+      "httpStatus": 200,
+      "pageTitle": "Senior Manager, AI and HPC Cluster Engineering Enablement",
+      "jsonLd": {
+        "title": "Senior Manager, AI and HPC Cluster Engineering Enablement",
+        "datePosted": "2026-11-25",
+        "validThrough": null
+      },
+      "pageText": "Skip to main content CAREERS AT NVIDIA Sign In Home Search for Jobs Senior Manager, AI and HPC Cluster Engineering Enablement page is loaded Senior Manager, AI and HPC Cluster Engineering Enablement Apply locations US, CA, Santa Clara US, NC, Remote US, TX, Remote US, CO, Remote US, WA, Remote View All 6 Locations time type Full time posted on Posted 16 Days Ago job requisition id JR2028678 NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It’s a unique legacy of innovation that’s fueled by great technology—and amazing people. Today, we’re tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what’s never been done before takes vision, innovation, and the world’s best talent. As an NVIDIAN, you’ll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. NVIDIA is reshaping accelerated computing and AI infrastructure with advancements in GPUs, networking, software, and large-scale datacenter platforms. We seek a senior engineering manager to support our internal engineers in adopting next-generation AI/HPC clusters as they transition from initial setup to wider usage. Within Applied Systems Engineering, you will be responsible for cluster engineering support by growing the engineering community, creating hands-on training, and handling requests from engineering users and supporting teams. You will set up clear processes for intake, prioritization, ownership, and communication for requests. These will include onboarding, workload help, and access to experts for in-depth debugging. Your knowledge of large-scale infrastructure will enable you to identify needs, coordinate resources, and ensure progress on requests. You will partner with architecture, bringup, software, firmware, networking, storage, datacenter operations, performance, and program teams. The ideal candidate brings engineering leadership and operational experience in Linux-based HPC/AI environments. They excel at developing people, managing competing requests, and converting technical knowledge into effective training and support. What you'll be doing: Lead and grow a team dedicated to cluster engineering support, community involvement, training, and managing engineering requests. Develop a connected internal engineering community through onboarding, office hours, technical workshops, and knowledge sharing that help users work effectively on evolving AI/HPC platforms. Create practical training and documentation for cluster access, workload submission, GPU resource scheduling, shared storage, operational procedures, and submitting actionable support requests. Own the request intake and prioritization process: clarify the need, capture impact and priorities, identify dependencies, and maintain a transparent queue aligned with engineering achievements and available capacity. Coordinate requests that require specialist investigation, including deep-debug support. Connect requesters with the appropriate technical owners, agree on next steps, track progress, and bring up stalled requests. Partner with cluster operations and engineering teams on access, allocations, maintenance communications, and resource needs so users can plan and complete their work. Turn recurring questions, request patterns, and specialist findings into reusable guidance, training, and proposals for self-service tools or workflow improvements. Use request volume, response time, aging, completion trends, training participation, and user feedback to improve support quality and communicate priorities and capacity needs. What we need to see: BS, MS, or PhD in Computer Science, Computer Engineering, Electrical Engineering, Applied Science, or equivalent practical experience. 8+ years of experience in high-performance computing, AI infrastructure, datacenter systems, production engineering, or large-scale Linux environments. 5+ years of technical leadership or engineering management experience, including mentoring engineers, setting priorities, and delivering across organizational boundaries. Practical understanding of Linux clusters, GPU workload scheduling, cluster management, networking, servers, and large-scale shared storage, with the ability to understand technical requests and engage the right specialists. Experience coordinating engineering requests, support queues, or operational workflows, including prioritization, ownership, managing blocking issues, and communication through completion. Ability to translate complex infrastructure concepts into clear documentation, training, and guidance for engineers with different levels of experience. Strong collaboration and communication skills, with sound judgment when balancing user needs, engineering priorities, and resource constraints in an evolving hardware and software environment . Ways to stand out from the crowd: Experience designing or operating large HPC/AI clusters and supporting the engineers who depend on them, especially during early hardware, firmware, or software lifecycle phases. Experience with cluster management platforms and workload schedulers, GPU resource allocation, and large or petabyte-scale filesystems. Established success in forming engineering communities, induction programs, technical workshops, or peer learning activities that increase user self-sufficiency and performance. Experience improving request workflows across compute, networking, storage, and software teams, with clear handoffs, shared priorities, and measurable service improvements. Proven experience in developing inclusive teams that foster ownership, knowledge transfer, thoughtful decision-making, and career growth. NVIDIA is leading the way in groundbreaking developments in Artificial Intelligence, High-Performance Computing, and Visualization. Our invention serves as the visual cortex of modern computers and is at the heart of our products and services. Our work opens up new universes to explore, enables amazing creativity and discovery, and powers what were once science fiction inventions from artificial intelligence to autonomous cars. NVIDIA is seeking exceptional individuals like you to help us drive the next wave of artificial intelligence. NVIDIA is considered one of the technology world’s most desirable employers. We have some of the most forward-thinking and hardworking people on the planet working for us. If you are creative and autonomous, we want to hear from you! Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 285,000 USD – 546,000 USD for Level 4; and 360,000 USD – 650,000 USD for Level 5. You will also be eligible for equity and benefits. Applications for this job will be accepted at least until November 29, 2026. This posting is for an existing vacancy. NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law. Similar Jobs (5) Senior AI and ML HPC Cluster Engineer locations 6 Locations time type Full time posted on Posted Yesterday Senior Manager, Developer Tooling and QE locations US, CA, Santa Clara time type Full time posted on Posted 16 Days Ago Senior Manager, Network Automation and Intelligence Platforms locations US, CA, Santa Clara time type Full time posted on Posted 10 Days Ago Vi",
+      "outcome": "live",
+      "evidence": "title \"Senior Manager, AI and HPC Cluster Engineering Enablement\" shown on the page"
     },
     {
       "id": "rippling-bd802924-69c3-41bd-98e7-f698f41dc4c8",
       "company": "ai2io",
       "title": "Manager, Software Engineering, Engineering Tools",
       "url": "https://ats.rippling.com/ai2io/jobs/bd802924-69c3-41bd-98e7-f698f41dc4c8",
-      "checkedAt": "2026-12-10T23:59:30.977Z",
+      "checkedAt": "2026-12-11T18:26:09.965Z",
       "captureText": true,
       "finalUrl": "https://ats.rippling.com/ai2io/jobs/bd802924-69c3-41bd-98e7-f698f41dc4c8",
       "httpStatus": 200,
@@ -65,7 +69,7 @@
       "company": "Taivo",
       "title": "Senior Site Reliability Engineer",
       "url": "https://ats.rippling.com/mergeco/jobs/dd088c7a-21b5-4510-905f-ad13c90e207f",
-      "checkedAt": "2026-12-10T23:59:35.857Z",
+      "checkedAt": "2026-12-11T18:26:15.231Z",
       "captureText": true,
       "finalUrl": "https://ats.rippling.com/mergeco/jobs/dd088c7a-21b5-4510-905f-ad13c90e207f",
       "httpStatus": 200,
@@ -80,7 +84,7 @@
       "company": "Shippo",
       "title": "closed Rippling req (control)",
       "url": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
-      "checkedAt": "2026-12-10T23:59:40.622Z",
+      "checkedAt": "2026-12-11T18:26:20.160Z",
       "captureText": true,
       "finalUrl": "https://ats.rippling.com/shippo/jobs",
       "httpStatus": 200,
@@ -95,7 +99,7 @@
       "company": "Render",
       "title": "Software Engineer, Cloud Infrastructure",
       "url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-      "checkedAt": "2026-12-10T23:59:45.952Z",
+      "checkedAt": "2026-12-11T18:26:25.727Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
       "httpStatus": 200,
@@ -114,7 +118,7 @@
       "company": "1Password",
       "title": "Engineering Manager, Infrastructure (Device Trust)",
       "url": "https://jobs.ashbyhq.com/1password/f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
-      "checkedAt": "2026-12-10T23:59:50.779Z",
+      "checkedAt": "2026-12-11T18:26:30.649Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/1password/f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
       "httpStatus": 200,
@@ -133,7 +137,7 @@
       "company": "Quilter",
       "title": "Senior/Staff Platform Engineer, Enterprise Deployments",
       "url": "https://jobs.ashbyhq.com/quilter/057e613a-e6fa-4445-a6c6-132ddd091c65",
-      "checkedAt": "2026-12-10T23:59:55.618Z",
+      "checkedAt": "2026-12-11T18:26:35.530Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/quilter/057e613a-e6fa-4445-a6c6-132ddd091c65",
       "httpStatus": 200,
@@ -152,7 +156,7 @@
       "company": "Horizon3.ai",
       "title": "Senior/Staff Platform Engineer",
       "url": "https://jobs.ashbyhq.com/horizon3ai/079c71cc-2203-46da-97d2-e39a6e9eb8c9",
-      "checkedAt": "2026-12-11T00:00:00.449Z",
+      "checkedAt": "2026-12-11T18:26:40.382Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/horizon3ai/079c71cc-2203-46da-97d2-e39a6e9eb8c9",
       "httpStatus": 200,
@@ -171,7 +175,7 @@
       "company": "Code for America",
       "title": "Engineering Manager",
       "url": "https://boards.greenhouse.io/codeforamerica/jobs/8188432",
-      "checkedAt": "2026-12-11T00:00:05.334Z",
+      "checkedAt": "2026-12-11T18:26:45.278Z",
       "captureText": true,
       "finalUrl": "https://job-boards.greenhouse.io/codeforamerica/jobs/8188432",
       "httpStatus": 200,
@@ -186,7 +190,7 @@
       "company": "Murmuration",
       "title": "Senior Manager, Software Engineering",
       "url": "https://apply.workable.com/murmuration/j/FE8E2BAA25",
-      "checkedAt": "2026-12-11T00:00:10.148Z",
+      "checkedAt": "2026-12-11T18:26:49.984Z",
       "captureText": true,
       "finalUrl": "https://apply.workable.com/murmuration/j/FE8E2BAA25",
       "httpStatus": 200,
@@ -205,13 +209,13 @@
       "company": "Priority Technology Holdings",
       "title": "Manager, Engineering",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
-      "checkedAt": "2026-12-11T00:00:15.250Z",
+      "checkedAt": "2026-12-11T18:26:54.972Z",
       "captureText": true,
       "finalUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
       "httpStatus": 200,
       "pageTitle": "Career Center | Recruitment",
       "jsonLd": null,
-      "pageText": "Join Our Talent Community If you are unable to complete this application due to a disability, contact this employer to ask for an accommodation or an alternative application process. Manager, Engineering Full Time Management Remote, US 30+ days ago Requisition ID: 2146 Apply Job title: Manager, Engineering - Merchant Capabilities Reports to: Director, Engineering Department: Central Services Location: Waterloo, Ontario, Canada/United States About Priority Commerce: Priority Commerce is a leading financial technology company on a mission to deliver a personalized, easy-to-adopt financial toolset that accelerates cash flow and optimizes working capital for businesses. Our vision is to eliminate the barriers to unlocking revenue - empowering businesses to grow faster and operate smarter. We achieve this through the Priority Commerce Engine, an innovative platform that combines payables, acquiring, and banking and treasury solutions. This unified approach allows businesses to streamline financial operations, reduce unnecessary costs, and uncover new revenue opportunities. At Priority Commerce, we're driven by results. We expect our people to be known for results - bringing expertise, momentum, and relentless focus to every challenge, helping our clients and each other thrive. About the Role: What you'll own The Merchant Capabilities team owns MX Merchant, the product merchants use to run the money side of their business every day: payments, terminals, invoices, payment links, customers, card vaults, recurring billing, receipts, reporting, and the sign-in and account experience around it all. What you'll be building We’re modernizing MX Merchant from the front door. That means seamless sign-in with passkeys and trusted devices, PCI security, new self-serve account settings, and the next generation of payment links built on the embedded checkout widget. How we work Engineers own their work from pull requests through QA handover and release. QA engineers drive regression and risk, and an SDET owns the automation platform that checks our flows at scale. AI-assisted development is part of how we build. We share our own AI skills for things like release documentation, and we ship in two-week sprints with regular demos. Who you’ll work with Full-stack engineers working across the .NET and Node.js codebases. They’re led by an engineering manager who owns the domain, and supported by dedicated QA engineers, an SDET, and embedded product managers and design. You’ll also partner closely with the Commerce Engine, Core Platform, and Customer Care teams. The role One team (or a few) — its delivery, its people, its standards — performs because you own all of it, full time. You'll manage one to several teams as a full-time craft; the team's performance is your contribution, and the leverage flows through judgment, hiring, coaching, standards, and the conditions you create, not your own commits. You can still pick up the keyboard when the work genuinely calls for it — you just won't lean on it as your contribution. Responsibilities: Craft — Hiring, feedback, and performance management operate as a system, not events: the bar is consistent, the assessments are honest, and underperformance is addressed early and directly. Can interrogate a design and hold the technical bar in any conversation — and the team's senior engineer would say so. AI-native practice is a team standard with expectations, not an encouraged option. Impact — The team delivers predictably and sustainably; commitments to product, design, and business partners hold, and they're trusted because they keep holding. The team's outcomes — the metrics it exists to move — move on the manager's watch, in partnership with their Product and Design peers. The team is instrumented through the company's engineering management platform — the outcomes it exists to move, the paired delivery-and-quality signals beneath them (a speed signal only counts when its quality pair held), and the activity beneath those — and improves on what it measures, with the fix nameable. A metric that improved while its outcome didn't is a flag, not a win. Ownership — Owns the team's operational health: ensures SLO coverage exists for the team's services and is honored, deploy frequency and lead time improve, on-call stays humane, and the team never ships untested work downstream as someone else's problem. During high-pressure moments, orchestrates the response — outward communication, decision-making, protecting the team's ability to recover — owns the response and ensures it's led well. They actively identify the team's single points of failure — including themselves — and close them: named shadows, deliberate rotation, documented knowledge. Influence — Engineers grow into and beyond their levels. Some grow past the manager, into roles the manager championed. Measured on the team's outcomes alongside the team's senior engineer, each through their own lever: the manager owns delivery, people, and conditions; the senior engineer owns technical direction — respected and amplified, never overridden. Judgment — Knows when to protect the team and when to push it; when to pick up the keyboard and when doing so would steal the growth moment; which battles to escalate and which to absorb. Debt and platform work get real roadmap space because the manager makes the tradeoff explicit rather than silently mortgaging the future. What Success Looks Like: You'll be succeeding when commitments hold quarter after quarter, your hires raise the bar, an underperformance case was handled early and fairly, engineers you developed now operate a level up — and no part of the team's operation depends on a single head — including yours. Candidate Requirements: Experience managing engineers full time — hiring, performance, and delivery accountability. Sufficient technical depth to hold the bar in design reviews, incidents, and roadmap debates. Typically ~7+ years of experience including people leadership — a guide, never a gate. Strong technical background in .NET systems and Node.js/JavaScript applications, sufficient to evaluate designs and operational health (data-access performance, messaging, resilience). Experience managing legacy modernization as a delivery program (.NET Framework to modern .NET). Fluency in the operational side of the stack: API contracts, Kafka, observability, reliability patterns. Experience running hiring processes for .NET and Node.js engineers and maintaining a high technical bar. Experience partnering effectively with senior technical leaders (Staff+ engineer). Nice to Have Advanced degree (Master's or PhD) in Computer Science, Computer Engineering, or a related quantitative field; a specialization or applied experience in AI/ML is a plus. Prior individual-contributor experience as a Senior or Staff .NET engineer. What’s Preferred Experience in payments, banking, or another regulated financial-services domain — systems that move money, store cardholder data, or touch card network/ACH rails. Familiarity with PCI DSS (especially audit-trail, logging, and access-control requirements) or adjacent frameworks like SOC 2 Type II and SOX IT general controls (change management, access reviews, log retention). Experience with fraud detection, chargebacks/disputes, reconciliation, or AML/KYC systems. Work Environment & Culture: We believe that performance and experience go hand in hand - an exceptional employee experience is earned through contribution. We are a results-driven team, grounded in our core values: ownership, authenticity, service, trust, innovation, and camaraderie. Our culture is built for those who want to make an impact. We challenge each other to grow, celebrate progress, and support one another through shared goals and real connection. Whether you're building technology, serving clients, or supporting internal teams, you’ll be part of a company that empowers you to perform at your best and be known for results. Compensation an",
+      "pageText": "Join Our Talent Community FacebookLinkedInEmailXCopy URL If you are unable to complete this application due to a disability, contact this employer to ask for an accommodation or an alternative application process. Manager, Engineering Full Time Management Remote, US 30+ days ago Requisition ID: 2146 Apply Job title: Manager, Engineering - Merchant Capabilities Reports to: Director, Engineering Department: Central Services Location: Waterloo, Ontario, Canada/United States About Priority Commerce: Priority Commerce is a leading financial technology company on a mission to deliver a personalized, easy-to-adopt financial toolset that accelerates cash flow and optimizes working capital for businesses. Our vision is to eliminate the barriers to unlocking revenue - empowering businesses to grow faster and operate smarter. We achieve this through the Priority Commerce Engine, an innovative platform that combines payables, acquiring, and banking and treasury solutions. This unified approach allows businesses to streamline financial operations, reduce unnecessary costs, and uncover new revenue opportunities. At Priority Commerce, we're driven by results. We expect our people to be known for results - bringing expertise, momentum, and relentless focus to every challenge, helping our clients and each other thrive. About the Role: What you'll own The Merchant Capabilities team owns MX Merchant, the product merchants use to run the money side of their business every day: payments, terminals, invoices, payment links, customers, card vaults, recurring billing, receipts, reporting, and the sign-in and account experience around it all. What you'll be building We’re modernizing MX Merchant from the front door. That means seamless sign-in with passkeys and trusted devices, PCI security, new self-serve account settings, and the next generation of payment links built on the embedded checkout widget. How we work Engineers own their work from pull requests through QA handover and release. QA engineers drive regression and risk, and an SDET owns the automation platform that checks our flows at scale. AI-assisted development is part of how we build. We share our own AI skills for things like release documentation, and we ship in two-week sprints with regular demos. Who you’ll work with Full-stack engineers working across the .NET and Node.js codebases. They’re led by an engineering manager who owns the domain, and supported by dedicated QA engineers, an SDET, and embedded product managers and design. You’ll also partner closely with the Commerce Engine, Core Platform, and Customer Care teams. The role One team (or a few) — its delivery, its people, its standards — performs because you own all of it, full time. You'll manage one to several teams as a full-time craft; the team's performance is your contribution, and the leverage flows through judgment, hiring, coaching, standards, and the conditions you create, not your own commits. You can still pick up the keyboard when the work genuinely calls for it — you just won't lean on it as your contribution. Responsibilities: Craft — Hiring, feedback, and performance management operate as a system, not events: the bar is consistent, the assessments are honest, and underperformance is addressed early and directly. Can interrogate a design and hold the technical bar in any conversation — and the team's senior engineer would say so. AI-native practice is a team standard with expectations, not an encouraged option. Impact — The team delivers predictably and sustainably; commitments to product, design, and business partners hold, and they're trusted because they keep holding. The team's outcomes — the metrics it exists to move — move on the manager's watch, in partnership with their Product and Design peers. The team is instrumented through the company's engineering management platform — the outcomes it exists to move, the paired delivery-and-quality signals beneath them (a speed signal only counts when its quality pair held), and the activity beneath those — and improves on what it measures, with the fix nameable. A metric that improved while its outcome didn't is a flag, not a win. Ownership — Owns the team's operational health: ensures SLO coverage exists for the team's services and is honored, deploy frequency and lead time improve, on-call stays humane, and the team never ships untested work downstream as someone else's problem. During high-pressure moments, orchestrates the response — outward communication, decision-making, protecting the team's ability to recover — owns the response and ensures it's led well. They actively identify the team's single points of failure — including themselves — and close them: named shadows, deliberate rotation, documented knowledge. Influence — Engineers grow into and beyond their levels. Some grow past the manager, into roles the manager championed. Measured on the team's outcomes alongside the team's senior engineer, each through their own lever: the manager owns delivery, people, and conditions; the senior engineer owns technical direction — respected and amplified, never overridden. Judgment — Knows when to protect the team and when to push it; when to pick up the keyboard and when doing so would steal the growth moment; which battles to escalate and which to absorb. Debt and platform work get real roadmap space because the manager makes the tradeoff explicit rather than silently mortgaging the future. What Success Looks Like: You'll be succeeding when commitments hold quarter after quarter, your hires raise the bar, an underperformance case was handled early and fairly, engineers you developed now operate a level up — and no part of the team's operation depends on a single head — including yours. Candidate Requirements: Experience managing engineers full time — hiring, performance, and delivery accountability. Sufficient technical depth to hold the bar in design reviews, incidents, and roadmap debates. Typically ~7+ years of experience including people leadership — a guide, never a gate. Strong technical background in .NET systems and Node.js/JavaScript applications, sufficient to evaluate designs and operational health (data-access performance, messaging, resilience). Experience managing legacy modernization as a delivery program (.NET Framework to modern .NET). Fluency in the operational side of the stack: API contracts, Kafka, observability, reliability patterns. Experience running hiring processes for .NET and Node.js engineers and maintaining a high technical bar. Experience partnering effectively with senior technical leaders (Staff+ engineer). Nice to Have Advanced degree (Master's or PhD) in Computer Science, Computer Engineering, or a related quantitative field; a specialization or applied experience in AI/ML is a plus. Prior individual-contributor experience as a Senior or Staff .NET engineer. What’s Preferred Experience in payments, banking, or another regulated financial-services domain — systems that move money, store cardholder data, or touch card network/ACH rails. Familiarity with PCI DSS (especially audit-trail, logging, and access-control requirements) or adjacent frameworks like SOC 2 Type II and SOX IT general controls (change management, access reviews, log retention). Experience with fraud detection, chargebacks/disputes, reconciliation, or AML/KYC systems. Work Environment & Culture: We believe that performance and experience go hand in hand - an exceptional employee experience is earned through contribution. We are a results-driven team, grounded in our core values: ownership, authenticity, service, trust, innovation, and camaraderie. Our culture is built for those who want to make an impact. We challenge each other to grow, celebrate progress, and support one another through shared goals and real connection. Whether you're building technology, serving clients, or supporting internal teams, you’ll be part of a company that empowers you to perform at your best and be kno",
       "outcome": "live",
       "evidence": "title \"Manager, Engineering\" shown on the page"
     },
@@ -220,7 +224,7 @@
       "company": "Honor",
       "title": "Staff Platform Engineer - Infra + DevOps",
       "url": "https://boards.greenhouse.io/honor/jobs/8936789002",
-      "checkedAt": "2026-12-11T00:00:22.976Z",
+      "checkedAt": "2026-12-11T18:27:02.227Z",
       "captureText": true,
       "finalUrl": "https://job-boards.greenhouse.io/honor/jobs/8936789002",
       "httpStatus": 200,
@@ -235,7 +239,7 @@
       "company": "ClickHouse (Langfuse)",
       "title": "Langfuse - Senior Cloud Infra Engineer",
       "url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
-      "checkedAt": "2026-12-11T00:00:27.379Z",
+      "checkedAt": "2026-12-11T18:27:06.645Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
       "httpStatus": 200,
@@ -254,7 +258,7 @@
       "company": "Hard Rock Digital",
       "title": "Senior Manager - DevOps",
       "url": "https://hardrockdigital.recruitee.com/o/senior-manager-devops-1",
-      "checkedAt": "2026-12-11T00:00:32.245Z",
+      "checkedAt": "2026-12-11T18:27:11.555Z",
       "captureText": true,
       "finalUrl": "https://hardrockdigital.recruitee.com/o/senior-manager-devops-1",
       "httpStatus": 200,
@@ -269,7 +273,7 @@
       "company": "Akamai",
       "title": "Senior II Site Reliability Engineer",
       "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4552",
-      "checkedAt": "2026-12-11T00:00:36.979Z",
+      "checkedAt": "2026-12-11T18:27:16.221Z",
       "captureText": true,
       "finalUrl": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4552",
       "httpStatus": 200,
@@ -279,7 +283,7 @@
         "datePosted": "2026-11-17T15:46:40.000Z",
         "validThrough": null
       },
-      "pageText": "Skip to main content. COOKIE PREFERENCE I'M AN EMPLOYEE MANAGE / VIEW PROFILE View More Jobs Senior II Site Reliability Engineer United States (Remote) JOB DESCRIPTION Do you want to shape reliability practices for a new AI inference platform? Are you a senior technical leader who drives solutions across teams? Join the Akamai Inference Cloud Team! The Akamai Inference Cloud team is part of Akamai's Cloud Technology Group. We design, implement, deploy and operate AI platforms that enable customers to run inference models and developers to create AI applications. Partner with the best In this role, you'll lead reliability workstreams for Akamai's serverless inference platform, design SRE tooling and automation, and drive technical decisions. Opportunities exist to mentor other SREs, influence architecture decisions with product engineering teams, and shape SRE practices for AI inference workloads and GPU infrastructure at scale. As a Senior II Site Reliability Engineer, you will be responsible for: Taking ownership of observability strategy for the serverless inference platform, designing telemetry, dashboards, and alerts, defining SLO/SLI frameworks, and driving improvements when targets are missed Building production-grade automation and tooling that reduces operational toil, improves incident response, and sets patterns that other SREs adopt Owning incident management integration for inference workloads, designing frameworks, leading incident response during on-call rotations, and driving systemic improvements from post-mortems Defining and implementing deployment safety practices including progressive rollouts, canary analysis, and rollback automation, establishing standards for the team Partnering with product engineering teams to influence architecture decisions, ensure operational readiness, and represent the SRE perspective in design reviews Mentoring Senior and mid-level SREs through code reviews, design discussions, and hands-on problem-solving Do what you love To be successful in this role you will: 8+ years of experience in SRE, infrastructure engineering, or platform engineering, working with large-scale distributed systems Possess a proven track record of defining SLO/SLI frameworks, building observability platforms, and running incident management processes at scale Have extensive Kubernetes and containerization experience at scale, including autoscaling, resource scheduling, and container orchestration for compute-intensive workloads Have experience building automation and tooling in Python or Go, with familiarity in CI/CD pipelines, deployment safety, and infrastructure-as-code Possess the ability to lead technical initiatives across teams, mentor other engineers, and drive complex reliability problems to resolution independently Have experience with or exposure to AI/ML infrastructure, model serving, or GPU workloads About us At Akamai, we make life better for billions of people, trillions of times a day. Whether you're streaming live events, scrolling social media, watching your favorite series, or managing your savings, we're the engine behind the scenes. We provide the world's most distributed platform from Cloud to Edge to help the giants of the digital world work faster and stay more secure, making the internet a better experience for everyone. Our focus is simple: Cloud and Edge: Running apps closer to users for instant performance. Security: Neutralizing threats before they ever reach your data. Content Delivery: Scaling the world's biggest moments without a glitch. AI: Enabling our customers to build, secure, and scale AI apps on the world's most distributed cloud platform. At Akamai, we don't just support the internet; we power and protect it, because behind every great digital experience is a massive hidden challenge. And we're the ones who solve it. When millions of people hit play or pay, Akamai ensures it just works. Benefits at Akamai: We support your health, well-being, finances, and life beyond work. See our benefits. FlexBase adapts to your job's needs Akamai's FlexBase program is yet another way we show our commitment to providing employees with an exceptional workplace experience. It's not about telling employees where to work; it's about supporting employees to do their best work. We trust our incredible employees to work in ways that suit them best: at home, in an office, or a combination of both. Connect with us on social and see what life at Akamai is like! Compensation Akamai is committed to fair and equitable compensation practices. For US based candidates only - the base salary for this position ranges from $146,400 - $263,600/year; a candidate’s salary is determined by various factors including, but not limited to, relevant work experience, skills, certifications and location. Compensation for candidates outside the US will vary. The compensation package may also include incentive compensation opportunities in the form of annual bonus or incentives, equity awards and an Employee Stock Purchase Plan (ESPP). Akamai provides industry-leading benefits including healthcare, 401K savings plan, company holidays, vacation (in the form of PTO), sick time, family friendly benefits including parental leave and an employee assistance program including a focus on mental and financial wellness; Eligibility requirements apply. APPLY NOW JOB INFO Job Identification 4552 Posting Date 11/17/2026, 03:46 PM Locations 145 Broadway, Cambridge, MA, 02142, US (Remote) Similar Jobs Senior II Site Reliability Engineer United States (Remote) Posted on 11/02/2026 In this role, you will be at the forefront of Akamai Cloud hypervisor host technologies. HIVE is responsible for all of Akamai’s bare-metal and VM hardware and software infrastructure platforms. CLP focuses on Compute’s Linux kernels, operating systems, KVM/QEMU virtualization layer, guest images, and working closely with HIVE’s HW teams to ensure new hardware programs succeed in our datacenters. Senior II Site Reliability Engineer United States (Remote) Posted on 11/10/2026 In this role, you will apply statistical data analysis, machine learning, and network protocol knowledge to diagnose and solve complex content delivery challenges, partnering with cross-functional teams to turn telemetry into platform improvements. Site Reliability Engineer II United States (Remote) Posted on 11/02/2026 In this role, you will own day-to-day reliability of our private networking, firewall, and IPSec Gateway services. You'll work with software engineering, product, and operations teams to ship dataplane and control-plane changes safely across a global fleet. You will run release rollouts, automate operational toil, build monitoring, and troubleshoot customer-impacting networking issues down to the packet. You will use open-source tools alongside internal Akamai tooling. Site Reliability Engineer II United States (Remote) Posted on 12/02/2026 In this role, you’ll collaborate across teams in order to improve and measure the reliability of our systems. You will work on building systems that help us track our inventory of software/systems as well as take ownership of our FleetDM and OSQuery deployment. You will leverage your programming, distributed systems, troubleshooting and analytical skills to improve reliability and capacity of the system. SEE MORE JOBS COMPANY About us Leadership History CAREERS Careers Working at Akamai Workplace Diversity NEWSROOM Newsroom Press Releases Culture Blog In the News LEGAL & COMPLIANCE Legal Privacy Trust Center Information Security Compliance Privacy Statement © 2024 Akamai Technologies | All right reserved. Your Cookie Choices. We use cookies to ensure the fast, reliable and secure operation of this website, to improve your website experience and to manage your cookie choices. Some cookies process personal data. By agreeing to the placement of the cookies you also agree to the related personal data processing activities, where applicable. Click “Manage ",
+      "pageText": "Skip to main content. COOKIE PREFERENCE I'M AN EMPLOYEE MANAGE / VIEW PROFILE View More Jobs Senior II Site Reliability Engineer United States (Remote) JOB DESCRIPTION Do you want to shape reliability practices for a new AI inference platform? Are you a senior technical leader who drives solutions across teams? Join the Akamai Inference Cloud Team! The Akamai Inference Cloud team is part of Akamai's Cloud Technology Group. We design, implement, deploy and operate AI platforms that enable customers to run inference models and developers to create AI applications. Partner with the best In this role, you'll lead reliability workstreams for Akamai's serverless inference platform, design SRE tooling and automation, and drive technical decisions. Opportunities exist to mentor other SREs, influence architecture decisions with product engineering teams, and shape SRE practices for AI inference workloads and GPU infrastructure at scale. As a Senior II Site Reliability Engineer, you will be responsible for: Taking ownership of observability strategy for the serverless inference platform, designing telemetry, dashboards, and alerts, defining SLO/SLI frameworks, and driving improvements when targets are missed Building production-grade automation and tooling that reduces operational toil, improves incident response, and sets patterns that other SREs adopt Owning incident management integration for inference workloads, designing frameworks, leading incident response during on-call rotations, and driving systemic improvements from post-mortems Defining and implementing deployment safety practices including progressive rollouts, canary analysis, and rollback automation, establishing standards for the team Partnering with product engineering teams to influence architecture decisions, ensure operational readiness, and represent the SRE perspective in design reviews Mentoring Senior and mid-level SREs through code reviews, design discussions, and hands-on problem-solving Do what you love To be successful in this role you will: 8+ years of experience in SRE, infrastructure engineering, or platform engineering, working with large-scale distributed systems Possess a proven track record of defining SLO/SLI frameworks, building observability platforms, and running incident management processes at scale Have extensive Kubernetes and containerization experience at scale, including autoscaling, resource scheduling, and container orchestration for compute-intensive workloads Have experience building automation and tooling in Python or Go, with familiarity in CI/CD pipelines, deployment safety, and infrastructure-as-code Possess the ability to lead technical initiatives across teams, mentor other engineers, and drive complex reliability problems to resolution independently Have experience with or exposure to AI/ML infrastructure, model serving, or GPU workloads About us At Akamai, we make life better for billions of people, trillions of times a day. Whether you're streaming live events, scrolling social media, watching your favorite series, or managing your savings, we're the engine behind the scenes. We provide the world's most distributed platform from Cloud to Edge to help the giants of the digital world work faster and stay more secure, making the internet a better experience for everyone. Our focus is simple: Cloud and Edge: Running apps closer to users for instant performance. Security: Neutralizing threats before they ever reach your data. Content Delivery: Scaling the world's biggest moments without a glitch. AI: Enabling our customers to build, secure, and scale AI apps on the world's most distributed cloud platform. At Akamai, we don't just support the internet; we power and protect it, because behind every great digital experience is a massive hidden challenge. And we're the ones who solve it. When millions of people hit play or pay, Akamai ensures it just works. Benefits at Akamai: We support your health, well-being, finances, and life beyond work. See our benefits. FlexBase adapts to your job's needs Akamai's FlexBase program is yet another way we show our commitment to providing employees with an exceptional workplace experience. It's not about telling employees where to work; it's about supporting employees to do their best work. We trust our incredible employees to work in ways that suit them best: at home, in an office, or a combination of both. Connect with us on social and see what life at Akamai is like! Compensation Akamai is committed to fair and equitable compensation practices. For US based candidates only - the base salary for this position ranges from $146,400 - $263,600/year; a candidate’s salary is determined by various factors including, but not limited to, relevant work experience, skills, certifications and location. Compensation for candidates outside the US will vary. The compensation package may also include incentive compensation opportunities in the form of annual bonus or incentives, equity awards and an Employee Stock Purchase Plan (ESPP). Akamai provides industry-leading benefits including healthcare, 401K savings plan, company holidays, vacation (in the form of PTO), sick time, family friendly benefits including parental leave and an employee assistance program including a focus on mental and financial wellness; Eligibility requirements apply. APPLY NOW JOB INFO Job Identification 4552 Posting Date 11/17/2026, 03:46 PM Locations 145 Broadway, Cambridge, MA, 02142, US (Remote) COMPANY About us Leadership History CAREERS Careers Working at Akamai Workplace Diversity NEWSROOM Newsroom Press Releases Culture Blog In the News LEGAL & COMPLIANCE Legal Privacy Trust Center Information Security Compliance Privacy Statement © 2024 Akamai Technologies | All right reserved. Your Cookie Choices. We use cookies to ensure the fast, reliable and secure operation of this website, to improve your website experience and to manage your cookie choices. Some cookies process personal data. By agreeing to the placement of the cookies you also agree to the related personal data processing activities, where applicable. Click “Manage Preferences” to make individual choices and get details on the cookies in use, click “Accept” to agree to the storing of all cookies and the data processing activities or click “Decline” to reject all cookies except for strictly necessary cookies. You can withdraw your consent at any time by clicking on Cookie Preferences that appears in the website header. For additional information relating to your privacy take a look at our Privacy Statement that appears in the website footer. ACCEPT DECLINE Manage Preferences Page Senior II Site Reliability Engineer - Akamai Career Site Careers loaded",
       "outcome": "live",
       "evidence": "title \"Senior II Site Reliability Engineer\" shown on the page"
     },
@@ -288,7 +292,7 @@
       "company": "ModMed",
       "title": "Staff Cloud Engineer, ML Ops",
       "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
-      "checkedAt": "2026-12-11T00:00:44.942Z",
+      "checkedAt": "2026-12-11T18:27:24.195Z",
       "captureText": true,
       "finalUrl": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
       "httpStatus": 200,
@@ -298,7 +302,7 @@
         "datePosted": "2026-11-18",
         "validThrough": null
       },
-      "pageText": "Skip to main content By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts. Cookie Policy Decline Accept Cookies Sign In Home Page Search for Jobs Introduce Yourself Staff Cloud Engineer, ML Ops page is loaded Staff Cloud Engineer, ML Ops Apply remote type Remote US locations Boca Raton, FL time type Full time posted on Posted 22 Days Ago job requisition id R5143 Join the Team Modernizing Medicine At ModMed, we’re not just building software—we’re reimagining the healthcare experience. Founded in 2010 by a practicing physician and a successful tech entrepreneur, we took a radically different approach: we hired doctors and taught them how to code. This \"for doctors, by doctors\" philosophy has allowed us to create an AI-enabled, specialty-specific cloud platform that places patients at the center of care. A Culture of Excellence When you join ModMed, you’re joining an award-winning team recognized for innovation and employee satisfaction. From our global headquarters in Boca Raton Florida, and extensive employee base in Hyderabad India, we are a team of 4,500+ passionate problem-solvers on a mission to increase medical practice success and improve patient outcomes: Consistently ranked as a Top Place to Work 2025 Globee Business Awards: Gold Globee for “Technology Team of the Year” 2025 Black Book Awards: Ranked #1 EHR in 11 Specialties Florida Venture Forum: Venture-Backed Company of the Year We are growing fast, thinking big, and we are just getting started. Ready to modernize medicine with us? Job Description Summary: As a Staff MLOps Engineer at Modernizing Medicine, you’ll help bridge the gap between data science, machine learning engineering, and production systems. You’ll lead efforts to establish architecture and tooling that make it fast, reliable, and secure for our developers to build, deploy, and operate AI-enabled applications at scale. You will drive core architectural patterns for model training, deployment, and lifecycle management, empowering self-service capabilities across product and platform teams. Your work will directly shape the enterprise platform driving our next generation of AI-driven clinical and operational products. What You’ll Do Architect and help build and operate a scalable developer enablement platform for deploying AI/ML models into high-throughput production applications, accelerating the end-to-end lifecycle of AI-enabled applications. Define reusable patterns for model training, feature store integration, batch/real-time inference, and pipeline orchestration using Databricks, Airflow, and cloud-native services. Ensure ML infrastructure is built on standardized IaC to ensure repeatable, multi-environment deployments across AWS accounts. Lead the evolution of serverless and containerized ML execution environments, migrating high-scale serverless pipelines (AWS Lambda) to Kubernetes (EKS) microservices where appropriate. Drive CI/CD and GitOps standards for automated model delivery, champion deployment strategies, and infrastructure-as-code automation. Design comprehensive observability and monitoring capabilities using DataDog to track model drift, latency, error rates, and system health in production. Implement LLMOps and AIOps frameworks to manage, deploy, evaluate, and monitor Large Language Models (LLMs) and generative AI solutions, leveraging MLflow for tracking, experiment management, and model registry. Partner closely with Data Science, Product Development, and Security teams to ensure models and AI applications are secure, compliant, and cost-efficient. Apply security best practices to protect sensitive data and ensure compliance. Provide technical leadership and mentorship across MLOps and engineering teams, codifying best practices in system architecture and operational excellence. What We’re Looking For 8+ years of experience in DevOps, MLOps, Software Engineering, or Cloud Architecture with proven experience delivering and operating AI/ML systems at scale. Deep expertise in Python and software engineering principles for production-grade microservices, SDKs, and data pipelines. Proven architectural experience with patterns across the full ML lifecycle: training, batch/real-time inference, model registration, and application integration. Strong proficiency with container orchestration (Kubernetes/EKS), serverless architectures (Lambda), and cloud infrastructure (AWS). Hands-on experience with ML and LLM frameworks such as MLflow, SageMaker, PyTorch, or Spark; experience with Databricks is a plus. Mastery of Infrastructure as Code (Terraform) and CI/CD/GitOps tooling. Demonstrated capability in establishing enterprise observability standards using DataDog or similar platforms. Strong leadership, communication, and cross-functional collaboration skills with a focus on developer enablement and mentoring. On-call participation may be required to support production systems. If you're excited about bringing machine learning to life through clean code, automation, and infrastructure excellence, we want to talk. ModMed Benefits Highlight: At ModMed, we believe it’s important to offer a competitive benefits package designed to meet the diverse needs of our growing workforce. Eligible Modernizers can enroll in a wide range of benefits: United States Comprehensive medical, dental, and vision benefits, including a company Health Savings Account contribution, 401(k): ModMed provides a matching contribution each payday of 50% of your contribution deferred on up to 6% of your compensation. After one year of employment with ModMed, 100% of any matching contribution you receive is yours to keep. Generous Paid Time Off and Paid Parental Leave programs, Company paid Life and Disability benefits, Flexible Spending Account, and Employee Assistance Programs, Company-sponsored Business Resource & Special Interest Groups that provide engaged and supportive communities within ModMed, Professional development opportunities, including tuition reimbursement programs and unlimited access to LinkedIn Learning, Global presence and in-person collaboration opportunities; dog-friendly HQ (US), Hybrid office-based roles and remote availability for some roles, Weekly catered breakfast and lunch, treadmill workstations, Zen, and wellness rooms within our BRIC headquarters. PHISHING SCAM WARNING: ModMed is among several companies recently made aware of a phishing scam involving imposters posing as hiring managers recruiting via email, text and social media. The imposters are creating misleading email accounts, conducting remote \"interviews,\" and making fake job offers in order to collect personal and financial information from unsuspecting individuals. Please be aware that no job offers will be made from ModMed without a formal interview process, and valid communications from our hiring team will come from our employees with a ModMed email address (first.lastname@modmed.com). Please check senders’ email addresses carefully. Additionally, ModMed will not ask you to purchase equipment or supplies as part of your onboarding process. If you are receiving communications as described above, please report them to the FTC website. Similar Jobs (5) Engineering Manager, Cloud Platform remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago Software Engineering Manager remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago Senior Software Architect remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago View All 5 Jobs We are Modernizing Medicine (WAMM)! It takes more than just a great product to modernize medicine. It takes a great team. Get In Touch Introduce yourself to our recruiters and we'll get in touch if there's a role that seems like a good match. Get Started Why ModMed? The work we do makes a difference. Our web and",
+      "pageText": "Skip to main content By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts. Cookie Policy Decline Accept Cookies Sign In Home Page Search for Jobs Introduce Yourself Staff Cloud Engineer, ML Ops page is loaded Staff Cloud Engineer, ML Ops Apply remote type Remote US locations Boca Raton, FL time type Full time posted on Posted 23 Days Ago job requisition id R5143 Join the Team Modernizing Medicine At ModMed, we’re not just building software—we’re reimagining the healthcare experience. Founded in 2010 by a practicing physician and a successful tech entrepreneur, we took a radically different approach: we hired doctors and taught them how to code. This \"for doctors, by doctors\" philosophy has allowed us to create an AI-enabled, specialty-specific cloud platform that places patients at the center of care. A Culture of Excellence When you join ModMed, you’re joining an award-winning team recognized for innovation and employee satisfaction. From our global headquarters in Boca Raton Florida, and extensive employee base in Hyderabad India, we are a team of 4,500+ passionate problem-solvers on a mission to increase medical practice success and improve patient outcomes: Consistently ranked as a Top Place to Work 2025 Globee Business Awards: Gold Globee for “Technology Team of the Year” 2025 Black Book Awards: Ranked #1 EHR in 11 Specialties Florida Venture Forum: Venture-Backed Company of the Year We are growing fast, thinking big, and we are just getting started. Ready to modernize medicine with us? Job Description Summary: As a Staff MLOps Engineer at Modernizing Medicine, you’ll help bridge the gap between data science, machine learning engineering, and production systems. You’ll lead efforts to establish architecture and tooling that make it fast, reliable, and secure for our developers to build, deploy, and operate AI-enabled applications at scale. You will drive core architectural patterns for model training, deployment, and lifecycle management, empowering self-service capabilities across product and platform teams. Your work will directly shape the enterprise platform driving our next generation of AI-driven clinical and operational products. What You’ll Do Architect and help build and operate a scalable developer enablement platform for deploying AI/ML models into high-throughput production applications, accelerating the end-to-end lifecycle of AI-enabled applications. Define reusable patterns for model training, feature store integration, batch/real-time inference, and pipeline orchestration using Databricks, Airflow, and cloud-native services. Ensure ML infrastructure is built on standardized IaC to ensure repeatable, multi-environment deployments across AWS accounts. Lead the evolution of serverless and containerized ML execution environments, migrating high-scale serverless pipelines (AWS Lambda) to Kubernetes (EKS) microservices where appropriate. Drive CI/CD and GitOps standards for automated model delivery, champion deployment strategies, and infrastructure-as-code automation. Design comprehensive observability and monitoring capabilities using DataDog to track model drift, latency, error rates, and system health in production. Implement LLMOps and AIOps frameworks to manage, deploy, evaluate, and monitor Large Language Models (LLMs) and generative AI solutions, leveraging MLflow for tracking, experiment management, and model registry. Partner closely with Data Science, Product Development, and Security teams to ensure models and AI applications are secure, compliant, and cost-efficient. Apply security best practices to protect sensitive data and ensure compliance. Provide technical leadership and mentorship across MLOps and engineering teams, codifying best practices in system architecture and operational excellence. What We’re Looking For 8+ years of experience in DevOps, MLOps, Software Engineering, or Cloud Architecture with proven experience delivering and operating AI/ML systems at scale. Deep expertise in Python and software engineering principles for production-grade microservices, SDKs, and data pipelines. Proven architectural experience with patterns across the full ML lifecycle: training, batch/real-time inference, model registration, and application integration. Strong proficiency with container orchestration (Kubernetes/EKS), serverless architectures (Lambda), and cloud infrastructure (AWS). Hands-on experience with ML and LLM frameworks such as MLflow, SageMaker, PyTorch, or Spark; experience with Databricks is a plus. Mastery of Infrastructure as Code (Terraform) and CI/CD/GitOps tooling. Demonstrated capability in establishing enterprise observability standards using DataDog or similar platforms. Strong leadership, communication, and cross-functional collaboration skills with a focus on developer enablement and mentoring. On-call participation may be required to support production systems. If you're excited about bringing machine learning to life through clean code, automation, and infrastructure excellence, we want to talk. ModMed Benefits Highlight: At ModMed, we believe it’s important to offer a competitive benefits package designed to meet the diverse needs of our growing workforce. Eligible Modernizers can enroll in a wide range of benefits: United States Comprehensive medical, dental, and vision benefits, including a company Health Savings Account contribution, 401(k): ModMed provides a matching contribution each payday of 50% of your contribution deferred on up to 6% of your compensation. After one year of employment with ModMed, 100% of any matching contribution you receive is yours to keep. Generous Paid Time Off and Paid Parental Leave programs, Company paid Life and Disability benefits, Flexible Spending Account, and Employee Assistance Programs, Company-sponsored Business Resource & Special Interest Groups that provide engaged and supportive communities within ModMed, Professional development opportunities, including tuition reimbursement programs and unlimited access to LinkedIn Learning, Global presence and in-person collaboration opportunities; dog-friendly HQ (US), Hybrid office-based roles and remote availability for some roles, Weekly catered breakfast and lunch, treadmill workstations, Zen, and wellness rooms within our BRIC headquarters. PHISHING SCAM WARNING: ModMed is among several companies recently made aware of a phishing scam involving imposters posing as hiring managers recruiting via email, text and social media. The imposters are creating misleading email accounts, conducting remote \"interviews,\" and making fake job offers in order to collect personal and financial information from unsuspecting individuals. Please be aware that no job offers will be made from ModMed without a formal interview process, and valid communications from our hiring team will come from our employees with a ModMed email address (first.lastname@modmed.com). Please check senders’ email addresses carefully. Additionally, ModMed will not ask you to purchase equipment or supplies as part of your onboarding process. If you are receiving communications as described above, please report them to the FTC website. Similar Jobs (5) Engineering Manager, Cloud Platform remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago Senior Software Architect remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago Software Engineering Manager remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago View All 5 Jobs We are Modernizing Medicine (WAMM)! It takes more than just a great product to modernize medicine. It takes a great team. Get In Touch Introduce yourself to our recruiters and we'll get in touch if there's a role that seems like a good match. Get Started Why ModMed? The work we do makes a difference. Our web and",
       "outcome": "live",
       "evidence": "title \"Staff Cloud Engineer, ML Ops\" shown on the page"
     },
@@ -307,12 +311,16 @@
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
-      "checkedAt": "2026-12-11T00:00:51.094Z",
+      "checkedAt": "2026-12-11T18:27:30.828Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
       "httpStatus": 200,
       "pageTitle": "Senior Site Reliability Engineer - Oracle Careers",
-      "jsonLd": null,
+      "jsonLd": {
+        "title": "Senior Site Reliability Engineer",
+        "datePosted": "2026-11-24T19:11:44.000Z",
+        "validThrough": null
+      },
       "pageText": "Skip to main content. View More Jobs Senior Site Reliability Engineer United States TRENDING Job Identification 351358 Job Category Product and Research Posting Date 11/24/2026, 07:11 PM Role Individual Contributor Job Type Regular Employee Does this position require a security clearance? No Years 3 to 5+ years Applicants are required to read, write, and speak the following languages English Job Description OCI Incident Response is the first line of defense in maintaining the high availability of Oracle’s cloud. We minimize customer-impacting events by making them shorter, less frequent, and less impactful through large-scale incident management. We are at the forefront of reducing event duration by leveraging our operational experience, knowledge of best practices, and ability to develop tools that automate incident management. Description We are looking for a Senior Site Reliability Engineer to join our OCI team. This role is part of a globally distributed team responsible for detecting, triaging, and mitigating OCI service-impacting events as quickly as possible. You will be part of one of these regional teams and will be responsible for minimizing the downtime of OCI services. You will achieve this by delivering excellent major incident management and operating systems with high scalability, performance, and security that help prevent incidents from occurring. Oracle’s Cloud is state-of-the-art and constantly evolving. When issues arise, your team will respond within minutes to ensure customer impact is minimized. This role will expose you to the inner workings of OCI’s systems and organization. You will interact with and influence leaders across Oracle and drive broad, cross-organization programs aimed at iteratively improving OCI-wide service availability. We are an agile team with significant impact. If you want to be part of a fast-moving team breaking new ground, we would love to speak with you! We are looking for candidates who are flexible to work AMER shift hours (9:30 AM to 5:30 PM PST) on a rotating roster, including occasional weekends and public holidays. Career Level - IC3 Responsibilities Responsibilities: Solve complex problems related to infrastructure cloud services and automate common tasks to ensure continuous availability with minimal human intervention. Command and coordinate SMEs and service leaders to restore services as quickly as possible during major incidents, while keeping accurate and timely data on the progress of such incidents. Utilize a deep understanding of cloud computing design patterns and their dependencies to mitigate complex major incidents. Embed a methodical approach to troubleshoot large, complex, interconnected systems used in incident detection and orchestration. Document pertinent information related to incidents that aids process improvement, identifies deviations, and enables the creation of an incident knowledge base. Monitor and evaluate high-level service and infrastructure dashboards, taking action to address identified anomalies. Identify opportunities and take ownership of automation and/or continuous improvement of incident management process steps and best practices. Define and document the technical architecture of large-scale distributed systems. Understand the end-to-end configuration, technical dependencies, and overall behavioral characteristics of production services. Be responsible for the design and delivery of the mission-critical stack, with a focus on security, resiliency, scalability, and performance. Partner with development teams to define operational requirements for product roadmaps. Articulate the technical characteristics of services and technology areas, and guide development teams to engineer and add premier capabilities to the Oracle Cloud service portfolio. Act as the ultimate escalation point for complex or critical issues that have not yet been documented as Standard Operating Procedures (SOPs). Minimum Qualifications: Bachelor’s degree or higher in Computer Science or relevant work experience.. 3+ years’ experience in Site Reliability Engineering, DevOps, or System Engineering. Must have public cloud operations experience (e.g., AWS, Azure, GCP, OCI). Extensive experience with Major Incident Management in a cloud-based environment. Demonstrate clear understanding of automation and orchestration principles. Experience having worked in at least one modern object-oriented programming language. Experience with professional software engineering standard methodologies such as Agile project management, coding standards, code reviews, source control management, build processes, testing, and operations. Familiarity with infrastructure automation tools such as Chef, Ansible, Jenkins, Terraform Excellent expertise with several of following technologies: Infrastructure-as-a-Service, CI/CD systems, Docker, RESTful APIs, log analysis tools, debugging tools #LI-AH4 Qualifications Disclaimer: Certain U.S. based or U.S. customer or client-facing roles may be required to comply with applicable requirements, such as immunization/occupational health mandates, and/or drug testing requirements. Range and benefit information provided in this posting are specific to the stated locations only US: Hiring Range in USD from: $81,100 to $187,000 per annum. May be eligible for bonus and equity. Oracle maintains broad salary ranges for its roles in order to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflect Oracle's differing products, industries and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity. Oracle US offers a comprehensive benefits package which includes the following: 1. Medical, dental, and vision insurance, including expert medical opinion 2. Short term disability and long term disability 3. Life insurance and AD&D 4. Supplemental life insurance (Employee/Spouse/Child) 5. Health care and dependent care Flexible Spending Accounts 6. Pre-tax commuter and parking benefits 7. 401(k) Savings and Investment Plan with company match 8. Paid time off: Flexible Vacation is provided to all eligible employees assigned to a salaried (non-overtime eligible) position. Accrued Vacation is provided to all other employees eligible for vacation benefits. For employees working at least 35 hours per week, the vacation accrual rate is 13 days annually for the first three years of employment and 18 days annually for subsequent years of employment. Vacation accrual is prorated for employees working between 20 and 34 hours per week. Employees working fewer than 20 hours per week are not eligible for vacation. 9. 11 paid holidays 10. Paid sick leave: 72 hours of paid sick leave upon date of hire. Refreshes each calendar year. Unused balance will carry over each year up to a maximum cap of 112 hours. 11. Paid parental leave 12. Adoption assistance 13. Employee Stock Purchase Plan 14. Financial planning and group legal 15. Voluntary benefits including auto, homeowner and pet insurance The role will generally accept applications for at least three calendar days from the posting date or as long as the job remains posted. As part of Oracle's onboarding process and consistent with applicable law, US-based employees are required to complete identity verification, which involves the collection and processing of their biometric information. Accommodations to this requirement may be granted following an individualized assessment. About Us Only Oracle brings together the data, infrastructure, applications, and expertise to power everything from industry innovations to life-saving care. And with AI embedded across our products and services, we help customers turn that promise into a better future for all. Discover your potential at a company leading the way in AI and cloud solutions that impact billions of lives. True innovation starts when everyone is empowered to contribute. That’s w",
       "outcome": "live",
       "evidence": "title \"Senior Site Reliability Engineer\" shown on the page"
@@ -322,7 +330,7 @@
       "company": "Oracle",
       "title": "Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
-      "checkedAt": "2026-12-11T00:00:58.659Z",
+      "checkedAt": "2026-12-11T18:27:39.319Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
       "httpStatus": 200,
@@ -337,7 +345,7 @@
       "company": "Akamai",
       "title": "Senior Site Reliability Engineer",
       "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4549",
-      "checkedAt": "2026-12-11T00:01:06.367Z",
+      "checkedAt": "2026-12-11T18:27:47.131Z",
       "captureText": true,
       "finalUrl": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4549",
       "httpStatus": 200,
@@ -356,112 +364,108 @@
       "company": "CrowdStrike",
       "title": "Experienced Platform Engineer",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811",
-      "checkedAt": "2026-12-11T00:01:14.011Z",
+      "checkedAt": "2026-12-11T18:27:54.488Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811",
-      "httpStatus": 200,
-      "pageTitle": "Experienced Platform Engineer (Remote)",
-      "jsonLd": {
-        "title": "Experienced Platform Engineer (Remote)",
-        "datePosted": "2026-12-07",
-        "validThrough": null
-      },
-      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself Experienced Platform Engineer (Remote) page is loaded Experienced Platform Engineer (Remote) Apply locations USA - Remote, CA time type Full time posted on Posted 3 Days Ago job requisition id R30811 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: The Experienced Platform Engineer builds and operates reusable platform capabilities that enable engineering and delivery teams to provision, build, deploy, observe, and operate services through secure, compliant, observable, and supportable self-service paths. The role is focused on an Internal Developer Platform (IDP), reusable platform services, and golden paths that reduce cognitive load, improve developer productivity, and make reliable delivery the easiest path to adopt. This is an experienced individual-contributor role. The engineer independently owns platform projects with department and function impact, resolves varied delivery and infrastructure problems, and makes sound trade-offs across delivery speed, reliability, security, cost, and complexity. Work is performed with limited oversight and reviewed at critical points. What You’ll Do: Build and operate Internal Developer Platform capabilities as a product, using adoption, developer outcomes, reliability, and support demand to guide priorities. Create and maintain reusable CI/CD foundations, including GitLab templates, runner and execution patterns, artifact management, deployment workflows, release standards, and pipeline components. Develop cloud scaffolding such as reusable infrastructure-as-code modules, environment blueprints, reference architectures, secrets integrations, and policy checks. Design runtime scaffolding and deployment abstractions, including Helm or equivalent packaging patterns, standard access controls, and policy integrations for Kubernetes and cloud-native workloads. Embed supply-chain security into paved roads through build provenance, signed artifacts, merge-request gates, protected branches, secret detection, and policy enforcement. Make services observable by default by providing instrumentation libraries, standard logs, metrics and traces, dashboards, service registration, ownership metadata, and integrations with tools such as Datadog and PagerDuty. Automate repetitive delivery and operational work through APIs, CLI tooling, platform integrations, and safe interfaces for pipeline diagnosis, cost-anomaly detection, and remediation suggestions. Troubleshoot pipeline failures, deployment issues, configuration drift, monitoring gaps, platform bottlenecks, and service-dependency problems; identify and resolve root causes. Evaluate rollout risk, performance, capacity, failure modes, and rollback plans for platform changes, and communicate operational risks clearly to stakeholders. Partner with application, cloud, security, SRE, and DevOps teams to understand service-owner needs, facilitate technical trade-offs, and drive adoption of supported platform paths. Document supported patterns, onboarding paths, operational procedures, and exception processes; contribute to office hours, enablement, and knowledge sharing. Participate in architecture reviews and roadmap planning, and help shape team strategy through data, user feedback, and lessons learned. Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. Platform Ownership Boundaries Own the reusable product surface and reliability of shared platform capabilities—not the business behavior, application-level SLOs, or product release decisions of consuming teams. Provide supported self-service workflows and documented golden paths; recurring deviations should inform the platform backlog rather than create one-off support commitments. Coordinate with DevOps on strategic cloud delivery, infrastructure outcomes, migrations, governance, and complex infrastructure exceptions. Respect service ownership: delivery teams remain accountable for their applications, service-level configuration, on-call response, and deviations they choose to maintain. What You’ll Need: Bachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience. Typically 5+ years of relevant experience in platform engineering, DevOps, cloud infrastructure, SRE, software engineering, or a related discipline; experience is a guideline, not a barrier to entry. Strong experience with CI/CD systems, GitLab or similar platforms, source control, deployment automation, and release practices. Proficiency in Python, Bash, or a comparable programming or scripting language for automation and platform tooling. Hands-on experience with infrastructure as code, such as Terraform, and configuration-management or policy-as-code approaches. Experience designing reusable cloud and Kubernetes patterns, including environment provisioning, Helm or equivalent packaging, access management, and policy integration. Working knowledge of public or hybrid cloud platforms, networking, secrets management, identity, and secure infrastructure operations. Experience with observability practices spanning logs, metrics, traces, dashboards, alerting, service ownership metadata, and operational readiness. Understanding of DevSecOps and software supply-chain security practices, including artifact integrity, secret detection, protected workflows, and automated controls. Ability to diagnose complex, multi-system problems, resolve most root causes, and make informed trade-offs with limited information. Strong written and verbal communication skills, with the ability to explain complex technical concepts and build consensus across teams. Bonus Points: Experience building an Internal Developer Platform, service catalog, developer portal, or self-service engineering platform. Experience with Kubernetes, Helm, GitOps workflows, and cloud-native application delivery. Experience with SLSA-aligned provenance, signed artifacts, policy engines, or other software supply-chain controls. Experience integrating Datadog, PagerDuty, Grafana, OpenTelemetry, or similar observability platforms. Experience developing internal APIs, CLIs, reusable platform modules, or developer-facing automation. Cloud, Kubernetes, Terraform, or DevOps-related certifications. Familiarity with Agile or product-oriented platform-development practices. #LI-Remote #LI-CS1 #LI-KM1 Benefits of Working at CrowdStrike: Market leader ",
-      "outcome": "live",
-      "evidence": "title \"Experienced Platform Engineer\" shown on the page"
+      "httpStatus": 429,
+      "pageTitle": "Just a moment...",
+      "jsonLd": null,
+      "pageText": "Security Check Support ID: a6868bca4e56e60f – Client IP: 128.85.152.195",
+      "outcome": "blocked",
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6868bca4e56e60f – Client IP: 128.85.152.195"
     },
     {
       "id": "wd-cvs-health-r0951945",
       "company": "CVS Health",
       "title": "Senior Manager - Release Engineering",
       "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Senior-Manager---Release-Engineering_R0951945",
-      "checkedAt": "2026-12-11T00:01:20.048Z",
+      "checkedAt": "2026-12-11T18:28:13.700Z",
       "captureText": true,
       "finalUrl": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Senior-Manager---Release-Engineering_R0951945",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "Security Check Support ID: a68036d54ca87664 – Client IP: 172.179.7.43",
+      "pageText": "Security Check Support ID: a6868c428e8e43bc – Client IP: 128.85.152.195",
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a68036d54ca87664 – Client IP: 172.179.7.43"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6868c428e8e43bc – Client IP: 128.85.152.195"
     },
     {
       "id": "wd-humana-r-435201",
       "company": "Humana",
       "title": "Lead Kubernetes Architect (AKS and GKE)",
       "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Lead-Kubernetes-Architect--AKS-and-GKE-_R-435201",
-      "checkedAt": "2026-12-11T00:01:39.375Z",
+      "checkedAt": "2026-12-11T18:28:33.291Z",
       "finalUrl": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Lead-Kubernetes-Architect--AKS-and-GKE-_R-435201",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a680374dffadb642 – Client IP: 172.179.7.43"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6868cbccb7f6cc7 – Client IP: 128.85.152.195"
     },
     {
       "id": "wd-crowdstrike-r30375",
       "company": "CrowdStrike",
       "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
-      "checkedAt": "2026-12-11T00:01:58.665Z",
+      "checkedAt": "2026-12-11T18:28:52.513Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
-      "jsonLd": null,
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a68037c62cc1eb52 – Client IP: 172.179.7.43"
+      "httpStatus": 200,
+      "pageTitle": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
+      "jsonLd": {
+        "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
+        "datePosted": "2026-12-03",
+        "validThrough": null
+      },
+      "outcome": "live",
+      "evidence": "title \"CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)\" shown on the page"
     },
     {
       "id": "wd-crowdstrike-r29897",
       "company": "CrowdStrike",
       "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
-      "checkedAt": "2026-12-11T00:02:18.197Z",
+      "checkedAt": "2026-12-11T18:28:58.704Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a68038402f8e75b8 – Client IP: 172.179.7.43"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6868d5b5d666cc7 – Client IP: 128.85.152.195"
     },
     {
       "id": "wd-empower-r0063413",
       "company": "Empower",
       "title": "Lead Site Reliability Engineer",
       "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Lead-Site-Reliability-Engineer_R0063413",
-      "checkedAt": "2026-12-11T00:02:37.451Z",
+      "checkedAt": "2026-12-11T18:29:17.973Z",
       "finalUrl": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Lead-Site-Reliability-Engineer_R0063413",
       "httpStatus": 200,
-      "pageTitle": "Lead Site Reliability Engineer",
-      "jsonLd": {
-        "title": "Lead Site Reliability Engineer",
-        "datePosted": "2026-12-04",
-        "validThrough": "2026-12-11"
-      },
-      "outcome": "closed_text",
-      "evidence": "JobPosting validThrough 2026-12-11 is past"
+      "pageTitle": "Careers",
+      "jsonLd": null,
+      "outcome": "unclear",
+      "evidence": "title not found; page starts: Skip to main content Sign In Search for Jobs Introduce Yourself The page you are looking for doesn't exist. Search for J"
     },
     {
       "id": "wd-mckesson-jr0158272",
       "company": "McKesson",
       "title": "Platform Engineering Manager",
       "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
-      "checkedAt": "2026-12-11T00:02:43.688Z",
+      "checkedAt": "2026-12-11T18:29:37.700Z",
       "captureText": true,
       "finalUrl": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "Security Check Support ID: a68038e54efe9ec6 – Client IP: 172.179.7.43",
+      "pageText": "Security Check Support ID: a6868e53abefc240 – Client IP: 128.85.152.195",
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a68038e54efe9ec6 – Client IP: 172.179.7.43"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6868e53abefc240 – Client IP: 128.85.152.195"
     },
     {
       "id": "wd-alkami-jr-000959-1",
       "company": "Alkami Technology",
       "title": "Alkami Careers",
       "url": "https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/staff-ai-platform-engineer_jr-000959-1",
-      "checkedAt": "2026-12-11T00:03:03.971Z",
+      "checkedAt": "2026-12-11T18:29:58.103Z",
       "captureText": true,
       "finalUrl": "https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/staff-ai-platform-engineer_jr-000959-1",
       "httpStatus": 200,
@@ -476,7 +480,7 @@
       "company": "data2 (Data Squared)",
       "title": "Senior Platform Engineer, DevSecOps",
       "url": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
-      "checkedAt": "2026-12-11T00:03:09.414Z",
+      "checkedAt": "2026-12-11T18:30:04.388Z",
       "captureText": true,
       "finalUrl": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
       "httpStatus": 200,
@@ -491,22 +495,22 @@
       "company": "Akamai",
       "title": "Engineering Manager - Linux Performance",
       "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4590",
-      "checkedAt": "2026-12-11T00:03:14.505Z",
+      "checkedAt": "2026-12-11T18:30:10.322Z",
       "captureText": true,
       "finalUrl": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4590",
-      "httpStatus": 503,
-      "pageTitle": "Planned Outage",
+      "httpStatus": 200,
+      "pageTitle": "Engineering Manager - Linux Performance - Akamai Career Site Careers",
       "jsonLd": null,
-      "pageText": "The Oracle Cloud Fusion Applications service you are trying to access is currently undergoing scheduled maintenance. Rest assured, the service will be restored once the maintenance is complete. We apologize for the inconvenience.",
-      "outcome": "unclear",
-      "evidence": "title not found; page starts: The Oracle Cloud Fusion Applications service you are trying to access is currently undergoing scheduled maintenance. Res"
+      "pageText": "Skip to main content. COOKIE PREFERENCE I'M AN EMPLOYEE MANAGE / VIEW PROFILE View More Jobs Engineering Manager - Linux Performance United States (Remote) JOB DESCRIPTION Do you have a passion for making systems run blazingly fast? Does it bother you when they don't? Can you lead a team of world-class engineers delivering Linux kernel to a planetary-scale fleet of servers? Join our team Our Linux Performance team is a specialized group improving the efficiency of Akamai's Intelligent Platform, both virtualized and bare metal. Composed of over 300,000 servers spread across 1000+ networks and 100+ countries, our work truly has a global impact. We belong to the larger Linux Engineering organization and leverage our deep systems knowledge to deliver innovation at all levels of Akamai's systems. Shape the future of performance at Akamai You will make a significant impact on Akamai's business by solving complex system performance problems. Successful candidates seek challenges, love learning, and demonstrate the ability to address difficult problems across hardware and software. This role requires solid system design, programming and debugging skills, independence, and a dedication to high code quality. You must be passionate about getting things done quickly and correctly. As an Engineering Manager, you will be responsible for: Managing, coaching, and growing a team of software and test engineers across our cloud and CDN platforms Setting priorities that balance urgent issue response with planned performance and reliability work Guiding engineers through kernel, virtualization, and network investigations from first symptom to verified fix Partnering with test engineers to build regression testing that catches performance changes before release Building business cases from production performance data and measuring project value after launch Do what you love To be successful in this role you will: Have 8 years of relevant experience and a Bachelor's degree in Computer Science or related field Have experience managing Linux engineers working on systems problems across cloud or content delivery environments Have hands-on C and Linux kernel experience, including scheduling, memory management, and networking internals Have experience using performance tools and production data to justify projects and show their impact Communicate clearly in writing and conversation, explaining technical tradeoffs to engineering and business audiences About us At Akamai, we make life better for billions of people, trillions of times a day. Whether you're streaming live events, scrolling social media, watching your favorite series, or managing your savings, we're the engine behind the scenes. We provide the world's most distributed platform from Cloud to Edge to help the giants of the digital world work faster and stay more secure, making the internet a better experience for everyone. Our focus is simple: Cloud and Edge: Running apps closer to users for instant performance. Security: Neutralizing threats before they ever reach your data. Content Delivery: Scaling the world's biggest moments without a glitch. AI: Enabling our customers to build, secure, and scale AI apps on the world's most distributed cloud platform. At Akamai, we don't just support the internet; we power and protect it, because behind every great digital experience is a massive hidden challenge. And we're the ones who solve it. When millions of people hit play or pay, Akamai ensures it just works. Benefits at Akamai: We support your health, well-being, finances, and life beyond work. See our benefits. FlexBase adapts to your job's needs Akamai's FlexBase program is yet another way we show our commitment to providing employees with an exceptional workplace experience. It's not about telling employees where to work; it's about supporting employees to do their best work. We trust our incredible employees to work in ways that suit them best: at home, in an office, or a combination of both. Connect with us on social and see what life at Akamai is like! Compensation Akamai is committed to fair and equitable compensation practices. For US based candidates only - the base salary for this position ranges from $151,800 - $273,200/year; a candidate’s salary is determined by various factors including, but not limited to, relevant work experience, skills, certifications and location. Compensation for candidates outside the US will vary. The compensation package may also include incentive compensation opportunities in the form of annual bonus or incentives, equity awards and an Employee Stock Purchase Plan (ESPP). Akamai provides industry-leading benefits including healthcare, 401K savings plan, company holidays, vacation (in the form of PTO), sick time, family friendly benefits including parental leave and an employee assistance program including a focus on mental and financial wellness; Eligibility requirements apply. APPLY NOW JOB INFO Job Identification 4590 Posting Date 12/07/2026, 01:33 AM Locations 145 Broadway, Cambridge, MA, 02142, US (Remote) Citizenship required No Is Security Clearance required No COMPANY About us Leadership History CAREERS Careers Working at Akamai Workplace Diversity NEWSROOM Newsroom Press Releases Culture Blog In the News LEGAL & COMPLIANCE Legal Privacy Trust Center Information Security Compliance Privacy Statement © 2024 Akamai Technologies | All right reserved. Your Cookie Choices. We use cookies to ensure the fast, reliable and secure operation of this website, to improve your website experience and to manage your cookie choices. Some cookies process personal data. By agreeing to the placement of the cookies you also agree to the related personal data processing activities, where applicable. Click “Manage Preferences” to make individual choices and get details on the cookies in use, click “Accept” to agree to the storing of all cookies and the data processing activities or click “Decline” to reject all cookies except for strictly necessary cookies. You can withdraw your consent at any time by clicking on Cookie Preferences that appears in the website header. For additional information relating to your privacy take a look at our Privacy Statement that appears in the website footer. ACCEPT DECLINE Manage Preferences Page Engineering Manager - Linux Performance - Akamai Career Site Careers loaded",
+      "outcome": "live",
+      "evidence": "title \"Engineering Manager - Linux Performance\" shown on the page"
     },
     {
       "id": "ashby-b1aa864a-a3fe-4be2-af44-42d671f6c755",
       "company": "Astra",
       "title": "Senior Platform Engineer",
       "url": "https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755",
-      "checkedAt": "2026-12-11T00:03:33.975Z",
+      "checkedAt": "2026-12-11T18:30:17.352Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755",
       "httpStatus": 200,
@@ -525,7 +529,7 @@
       "company": "harrison.ai",
       "title": "Site Reliability Engineer - Teleradiology",
       "url": "https://jobs.ashbyhq.com/harrison.ai/11b85b41-4b54-4dbf-9f49-52e33693616a",
-      "checkedAt": "2026-12-11T00:03:38.936Z",
+      "checkedAt": "2026-12-11T18:30:22.173Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/harrison.ai/11b85b41-4b54-4dbf-9f49-52e33693616a",
       "httpStatus": 200,
@@ -544,7 +548,7 @@
       "company": "OpenLoop Health",
       "title": "Staff Site Reliability Engineer (DBRE), AWS & Databases",
       "url": "https://jobs.ashbyhq.com/openloophealth/f393eb53-f695-4b43-964e-312df52d9deb",
-      "checkedAt": "2026-12-11T00:03:43.768Z",
+      "checkedAt": "2026-12-11T18:30:27.600Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/openloophealth/f393eb53-f695-4b43-964e-312df52d9deb",
       "httpStatus": 200,
@@ -564,7 +568,7 @@
       "id": "board-burnsmcd-it",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
-      "checkedAt": "2026-12-11T00:03:48.686Z",
+      "checkedAt": "2026-12-11T18:30:32.438Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Jobs | Burns & McDonnell",
@@ -644,8 +648,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -656,7 +660,7 @@
       "id": "board-burnsmcd-programming",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/programming/jobs/",
-      "checkedAt": "2026-12-11T00:03:54.366Z",
+      "checkedAt": "2026-12-11T18:30:37.645Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/programming/jobs/",
       "httpStatus": 200,
       "pageTitle": "Programming Jobs | Burns & McDonnell",
@@ -696,8 +700,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -708,7 +712,7 @@
       "id": "board-hntb-it",
       "company": "HNTB",
       "url": "https://hntb.jobs/job-category/information-technology-group/jobs/",
-      "checkedAt": "2026-12-11T00:03:59.640Z",
+      "checkedAt": "2026-12-11T18:30:42.685Z",
       "finalUrl": "https://hntb.jobs/job-category/information-technology-group/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Group Jobs | HNTB",
@@ -738,8 +742,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -750,7 +754,7 @@
       "id": "board-oracle-sre",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
-      "checkedAt": "2026-12-11T00:04:06.411Z",
+      "checkedAt": "2026-12-11T18:30:49.817Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -791,7 +795,7 @@
         {
           "title": "Principal Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/352059/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Principal Site Reliability Engineer Nashville, TN, United States BE THE FIRST TO APPLY Designs and architects infrastructure and service to ensure reliability and functionality."
+          "text": "Principal Site Reliability Engineer Nashville, TN, United States Designs and architects infrastructure and service to ensure reliability and functionality."
         },
         {
           "title": "Site Reliability Engineer 1",
@@ -830,8 +834,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -842,7 +846,7 @@
       "id": "board-oracle-em",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
-      "checkedAt": "2026-12-11T00:04:14.958Z",
+      "checkedAt": "2026-12-11T18:30:57.710Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -863,7 +867,7 @@
         {
           "title": "Senior Customer Service Specialist",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/342314/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 3 more As an Associate Customer Service Solution Analyst in the Support organization, you will support customers by performing hig"
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 3 more TRENDING As an Associate Customer Service Solution Analyst in the Support organization, you will support customers by perfo"
         },
         {
           "title": "Senior Customer Service Specialist",
@@ -922,8 +926,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -934,14 +938,24 @@
       "id": "board-dell-sre",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-11T00:04:24.021Z",
+      "checkedAt": "2026-12-11T18:31:05.778Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
       "outcome": "listed",
-      "evidence": "8 job links listed (see \"jobs\")",
-      "count": 8,
+      "evidence": "10 job links listed (see \"jobs\")",
+      "count": 10,
       "jobs": [
+        {
+          "title": "Principal Engineer, Field Service - Vega, Texas",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303427/?keyword=site+reliability&location=United+States",
+          "text": "Principal Engineer, Field Service - Vega, Texas TX, United States"
+        },
+        {
+          "title": "Advisor, Services Project/Program Management",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303106/?keyword=site+reliability&location=United+States",
+          "text": "Advisor, Services Project/Program Management TX, United States"
+        },
         {
           "title": "Advisor, Services Project/Program Management",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303440/?keyword=site+reliability&location=United+States",
@@ -984,11 +998,11 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
-        "newThisRun": 0,
-        "new30d": 0,
-        "lastNewAt": null,
+        "runs": 2,
+        "listedRuns": 2,
+        "newThisRun": 2,
+        "new30d": 2,
+        "lastNewAt": "2026-12-11",
         "resting": false
       }
     },
@@ -996,7 +1010,7 @@
       "id": "board-dell-em",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
-      "checkedAt": "2026-12-11T00:04:31.963Z",
+      "checkedAt": "2026-12-11T18:31:13.914Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
@@ -1030,14 +1044,14 @@
           "text": "Senior Principal Systems Development Engineer TX, United States"
         },
         {
+          "title": "Senior Hardware Engineer",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/302208/?keyword=engineering+manager&location=United+States",
+          "text": "Senior Hardware Engineer El Paso, TX, United States"
+        },
+        {
           "title": "Program Manager, AI Customer Engagement",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/304101/?keyword=engineering+manager&location=United+States",
           "text": "Program Manager, AI Customer Engagement Round Rock, TX, United States and 1 more"
-        },
-        {
-          "title": "Senior Program Manager, AI Customer Engagement",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/304099/?keyword=engineering+manager&location=United+States",
-          "text": "Senior Program Manager, AI Customer Engagement Santa Clara, CA, United States"
         },
         {
           "title": "Senior Program Manager, AI Customer Engagement",
@@ -1045,19 +1059,14 @@
           "text": "Senior Program Manager, AI Customer Engagement Round Rock, TX, United States and 1 more"
         },
         {
-          "title": "Senior Hardware Engineer",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/302208/?keyword=engineering+manager&location=United+States",
-          "text": "Senior Hardware Engineer El Paso, TX, United States"
-        },
-        {
           "title": "Hardware Senior Principal Engineer – System Development",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/295832/?keyword=engineering+manager&location=United+States",
           "text": "Hardware Senior Principal Engineer – System Development Santa Clara, CA, United States and 1 more"
         },
         {
-          "title": "Senior Consultant, Product Management",
+          "title": "Senior Consultant, Product Management SONiC and Fabric Management",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303959/?keyword=engineering+manager&location=United+States",
-          "text": "Senior Consultant, Product Management Austin, TX, United States and 1 more"
+          "text": "Senior Consultant, Product Management SONiC and Fabric Management Austin, TX, United States and 1 more"
         },
         {
           "title": "Senior Electrical Engineer",
@@ -1085,14 +1094,14 @@
           "text": "Consultant, Technical Program Management - AI Development & Agent Ops Hopkinton, MA, United States"
         },
         {
-          "title": "GenAI & High Performance Computing (HPC) Delivery Engineer",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/304016/?keyword=engineering+manager&location=United+States",
-          "text": "GenAI & High Performance Computing (HPC) Delivery Engineer TX, United States and 4 more"
-        },
-        {
           "title": "Mechanical Principal Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301648/?keyword=engineering+manager&location=United+States",
           "text": "Mechanical Principal Engineer Santa Clara, CA, United States"
+        },
+        {
+          "title": "GenAI & High Performance Computing (HPC) Delivery Engineer",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/304016/?keyword=engineering+manager&location=United+States",
+          "text": "GenAI & High Performance Computing (HPC) Delivery Engineer TX, United States and 4 more"
         },
         {
           "title": "Customer Interface - Senior Principal Hardware Engineer",
@@ -1120,22 +1129,27 @@
           "text": "Senior Project Manager - AI Infrastructure Deployment TX, United States"
         },
         {
+          "title": "Technical Marketing Engineer – Rack-Scale Infrastructure & Customer Demonstrations",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301366/?keyword=engineering+manager&location=United+States",
+          "text": "Technical Marketing Engineer – Rack-Scale Infrastructure & Customer Demonstrations Round Rock, TX, United States"
+        },
+        {
           "title": "Senior Technical Program Manager, Infrastructure Solutions",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301212/?keyword=engineering+manager&location=United+States",
           "text": "Senior Technical Program Manager, Infrastructure Solutions Round Rock, TX, United States"
         },
         {
-          "title": "Technical Marketing Engineer – Rack-Scale Infrastructure & Customer Demonstrations",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301366/?keyword=engineering+manager&location=United+States",
-          "text": "Technical Marketing Engineer – Rack-Scale Infrastructure & Customer Demonstrations Round Rock, TX, United States"
+          "title": "Principal Software Engineer - UEFI/BIOS",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301627/?keyword=engineering+manager&location=United+States",
+          "text": "Principal Software Engineer - UEFI/BIOS Hopkinton, MA, United States and 1 more"
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
-        "newThisRun": 0,
-        "new30d": 0,
-        "lastNewAt": null,
+        "runs": 2,
+        "listedRuns": 2,
+        "newThisRun": 1,
+        "new30d": 1,
+        "lastNewAt": "2026-12-11",
         "resting": false
       }
     },
@@ -1143,7 +1157,7 @@
       "id": "board-dtcc-sre",
       "company": "DTCC",
       "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-11T00:04:39.491Z",
+      "checkedAt": "2026-12-11T18:31:21.884Z",
       "finalUrl": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - DTCC Candidate Experience Site Careers",
@@ -1228,8 +1242,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -1240,19 +1254,14 @@
       "id": "board-archer",
       "company": "Archer (GRC software, formerly RSA Archer)",
       "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
-      "checkedAt": "2026-12-11T00:04:47.243Z",
+      "checkedAt": "2026-12-11T18:31:29.733Z",
       "finalUrl": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
       "httpStatus": 200,
       "pageTitle": "My Job Search",
       "outcome": "listed",
-      "evidence": "15 job links listed (see \"jobs\")",
-      "count": 15,
+      "evidence": "12 job links listed (see \"jobs\")",
+      "count": 12,
       "jobs": [
-        {
-          "title": "Quality Engineer 1, Engineering",
-          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=3b83f6c6-42a1-4848-b074-ed6ae102d769",
-          "titleFrom": "page JSON"
-        },
         {
           "title": "Quality Engineer 4",
           "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=085a3aab-1cb2-479f-b4f3-479690733c8a",
@@ -1279,11 +1288,6 @@
           "titleFrom": "page JSON"
         },
         {
-          "title": "Senior Project Administrator",
-          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=b52dd451-d3c2-4313-98c1-b3d4d9cdd8ad",
-          "titleFrom": "page JSON"
-        },
-        {
           "title": "Enterprise Account Manager",
           "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=5df82a82-38ec-41d7-8a5f-9f237d81201a",
           "titleFrom": "page JSON"
@@ -1291,11 +1295,6 @@
         {
           "title": "Principal Consultant, Consulting Services",
           "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=dc1665ec-6cb2-46ef-96c6-3281f59efb8d",
-          "titleFrom": "page JSON"
-        },
-        {
-          "title": "Senior Sales Development Representative",
-          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=2db3e1dd-c1cb-4a2a-97c1-3e8eecd988d4",
           "titleFrom": "page JSON"
         },
         {
@@ -1325,8 +1324,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -1337,7 +1336,7 @@
       "id": "board-startland-kc",
       "company": "Startland News Kansas City Jobs Board (many KC employers)",
       "url": "https://startlandnews.com/jobs/",
-      "checkedAt": "2026-12-11T00:04:54.288Z",
+      "checkedAt": "2026-12-11T18:31:37.246Z",
       "finalUrl": "https://startlandnews.com/jobs/",
       "httpStatus": 200,
       "pageTitle": "Kansas City Startup Jobs Board - Startland News",
@@ -1367,8 +1366,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -1379,13 +1378,13 @@
       "id": "board-abnormal",
       "company": "Abnormal AI (formerly Abnormal Security)",
       "url": "https://abnormal.ai/careers/open-roles",
-      "checkedAt": "2026-12-11T00:04:59.611Z",
+      "checkedAt": "2026-12-11T18:31:42.818Z",
       "finalUrl": "https://abnormal.ai/careers/open-roles",
       "httpStatus": 200,
       "pageTitle": "Open Roles | Abnormal AI",
       "outcome": "listed",
-      "evidence": "79 job links listed (see \"jobs\")",
-      "count": 79,
+      "evidence": "76 job links listed (see \"jobs\")",
+      "count": 76,
       "jobs": [
         {
           "title": "Customer Success Manager, Enterprise (Florida)",
@@ -1406,11 +1405,6 @@
           "title": "Renewals Manager",
           "url": "https://abnormal.ai/careers/jobs/a1cad227-ad6e-4cd4-b993-50f6f32b27bf",
           "text": "Renewals Manager CUSTOMER SUCCESS USA REMOTE →"
-        },
-        {
-          "title": "L1 Technical Support Engineer (Spanish-Speaking)",
-          "url": "https://abnormal.ai/careers/jobs/c72e7f54-f788-4ea6-a7db-cc1a5db7234c",
-          "text": "L1 Technical Support Engineer (Spanish-Speaking) CUSTOMER SUPPORT USA REMOTE →"
         },
         {
           "title": "Technical Support Engineer",
@@ -1563,11 +1557,6 @@
           "text": "Senior Product Marketing Manager - Core Products MARKETING USA REMOTE →"
         },
         {
-          "title": "Senior Strategic Events Manager",
-          "url": "https://abnormal.ai/careers/jobs/97a935d3-9766-48ac-8b48-1a578ce2cfa6",
-          "text": "Senior Strategic Events Manager MARKETING USA REMOTE →"
-        },
-        {
           "title": "Senior Technical Marketing Manager",
           "url": "https://abnormal.ai/careers/jobs/b22001f0-1eb0-4851-a52c-c628cb5245eb",
           "text": "Senior Technical Marketing Manager MARKETING USA REMOTE →"
@@ -1596,6 +1585,11 @@
           "title": "Senior Product Manager - Cloud Email Security",
           "url": "https://abnormal.ai/careers/jobs/365e5443-80f1-4261-8dd5-eaab8f6a1370",
           "text": "Senior Product Manager - Cloud Email Security PRODUCT & DESIGN USA REMOTE →"
+        },
+        {
+          "title": "Staff Product Manager, AI Governance & Control",
+          "url": "https://abnormal.ai/careers/jobs/a70dd7ec-f70c-4d11-975b-4f80cda47ca5",
+          "text": "Staff Product Manager, AI Governance & Control PRODUCT & DESIGN USA REMOTE →"
         },
         {
           "title": "Director, Professional Services",
@@ -1703,11 +1697,6 @@
           "text": "Sales Development Representative SALES USA REMOTE →"
         },
         {
-          "title": "Sales Development Representative, Dutch Speaking",
-          "url": "https://abnormal.ai/careers/jobs/a940f2e5-5b26-4050-aee2-54664101a593",
-          "text": "Sales Development Representative, Dutch Speaking SALES UNITED KINGDOM REMOTE →"
-        },
-        {
           "title": "Sales Development Representative, German Speaking",
           "url": "https://abnormal.ai/careers/jobs/21de7d44-e86b-49f2-aadd-3a4ffa9eb197",
           "text": "Sales Development Representative, German Speaking SALES UNITED KINGDOM REMOTE →"
@@ -1726,11 +1715,6 @@
           "title": "Sales Development Representative, Middle East Market",
           "url": "https://abnormal.ai/careers/jobs/b34de994-52eb-4a23-9163-34eb8633b697",
           "text": "Sales Development Representative, Middle East Market SALES IRELAND REMOTE →"
-        },
-        {
-          "title": "SDR Manager - APJ",
-          "url": "https://abnormal.ai/careers/jobs/3a69c0a8-a46c-44cd-bfeb-44b859776796",
-          "text": "SDR Manager - APJ SALES AUSTRALIA REMOTE →"
         },
         {
           "title": "SDR Manager - APJ",
@@ -1784,11 +1768,11 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
-        "newThisRun": 0,
-        "new30d": 0,
-        "lastNewAt": null,
+        "runs": 2,
+        "listedRuns": 2,
+        "newThisRun": 1,
+        "new30d": 1,
+        "lastNewAt": "2026-12-11",
         "resting": false
       }
     }
@@ -2808,10 +2792,10 @@
   ],
   "counts": {
     "gone": 1,
-    "live": 24,
-    "blocked": 6,
-    "closed_text": 2,
+    "live": 26,
+    "closed_text": 1,
+    "blocked": 5,
     "unclear": 1
   },
-  "seconds": 381
+  "seconds": 371
 }
