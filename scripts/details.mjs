@@ -152,6 +152,32 @@ function signals(text) {
     languages: LANGS.filter(([, re]) => re.test(text)).map(([n]) => n),
   };
 }
+// A stated application deadline (12/10/2026): "anticipated to close on 12/13/2026",
+// "applications accepted until January 5, 2027", "Application Deadline: 2026-12-31" and the
+// like. Returns YYYY-MM-DD or null. Only dates in the future or the last 30 days count,
+// so an old "posted on" date is never taken for a deadline.
+const MONTHS = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, sept: 9, oct: 10, nov: 11, dec: 12 };
+function closesFromText(text) {
+  if (!text) return null;
+  const key = /(anticipated to close|expected to close|will close|closes|closing date|close date|posting end date|end date|application deadline|deadline to apply|apply by|applications? (?:will be )?(?:accepted|received|open) (?:through|until|till)|accepting applications (?:through|until)|application window[^.]{0,40}close)/ig;
+  const date = /(\d{1,2})\/(\d{1,2})\/(\d{4})|(\d{4})-(\d{2})-(\d{2})|(jan|feb|mar|apr|may|jun|jul|aug|sept?|oct|nov|dec)[a-z]*\.?\s+(\d{1,2}),?\s+(\d{4})/i;
+  let m;
+  while ((m = key.exec(text))) {
+    const near = text.slice(m.index + m[0].length, m.index + m[0].length + 60);
+    const d = date.exec(near);
+    if (!d) continue;
+    let y, mo, da;
+    if (d[1]) { mo = +d[1]; da = +d[2]; y = +d[3]; }
+    else if (d[4]) { y = +d[4]; mo = +d[5]; da = +d[6]; }
+    else { mo = MONTHS[d[7].toLowerCase().slice(0, d[7].toLowerCase().startsWith('sept') ? 4 : 3)]; da = +d[8]; y = +d[9]; }
+    if (!mo || mo > 12 || !da || da > 31) continue;
+    const iso = `${y}-${String(mo).padStart(2, '0')}-${String(da).padStart(2, '0')}`;
+    const t = Date.parse(iso);
+    if (Number.isFinite(t) && t > Date.now() - 30 * 864e5 && t < Date.now() + 400 * 864e5) return iso;
+  }
+  return null;
+}
+
 function payFromText(text) {
   const m = text.match(/\$\s?\d{2,3}(?:,\d{3}|\.\d+\s?[kK]|\s?[kK])(?:\.\d{2})?\s*(?:USD)?\s*(?:-|–|—|to)\s*\$?\s?\d{2,3}(?:,\d{3}|\.\d+\s?[kK]|\s?[kK])(?:\.\d{2})?/);
   return m ? m[0].replace(/\s+/g, ' ') : null;
@@ -227,6 +253,7 @@ const readers = {
       canApply: p.canApply ?? null,
       postedOn: p.postedOn ?? null,
       startDate: p.startDate ?? null,
+      endDate: p.endDate ?? null,
     };
   },
   async smartrecruiters(job, co) {
@@ -271,6 +298,7 @@ const readers = {
       out.description = plain(post.description);
       const locs = [].concat(post.jobLocation ?? []).map((l) => [l.address?.addressLocality, l.address?.addressRegion, l.address?.addressCountry?.name ?? l.address?.addressCountry].filter(Boolean).join(', '));
       out.locationDetail = locs.filter(Boolean);
+      if (post.validThrough) out.validThrough = String(post.validThrough).slice(0, 10);
       if (post.jobLocationType) out.workplaceType = post.jobLocationType === 'TELECOMMUTE' ? 'Remote' : post.jobLocationType;
       break;
     }
@@ -376,8 +404,11 @@ async function main() {
       const text = detail.description || '';
       const pay = detail.pay ?? null;
       const textPay = payFromText(text);
+      const structured = [detail.validThrough, detail.endDate].map((x) => /^\d{4}-\d{2}-\d{2}/.test(String(x ?? '')) ? String(x).slice(0, 10) : null).find(Boolean);
+      const closesOn = structured || closesFromText(text);
       return {
         ...rec, ...detail,
+        ...(closesOn ? { closesOn, closesOnSource: structured ? 'posting data' : 'posting text' } : {}),
         pay: pay || textPay ? { ...(pay ?? { ranges: [], source: 'description text' }), textMatch: textPay } : null,
         signals: signals(text),
         description: clip(text, DESCRIPTION_CHARS),
