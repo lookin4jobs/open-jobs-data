@@ -369,8 +369,11 @@ async function main() {
       locations: job.locations, isRemote: job.isRemote, applyUrl: job.applyUrl, postedAt: job.postedAt,
       firstMatchedAt: prev?.firstMatchedAt ?? nowIso(),
     };
-    if (fresh(prev)) out.push({ ...prev, ...base });
-    else queue.push(base);
+    if (fresh(prev)) {
+      // Details read before 12/10/2026 have no closesOn: look for a deadline in the kept text.
+      const c = prev.closesOn ? null : closesFromText(prev.description);
+      out.push({ ...prev, ...base, ...(c ? { closesOn: c, closesOnSource: 'posting text' } : {}) });
+    } else queue.push(base);
   }
 
   let pending = 0;
