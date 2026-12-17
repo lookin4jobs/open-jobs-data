@@ -235,6 +235,27 @@ const WORKDAY_PAUSE_UNTIL = process.env.WORKDAY_PAUSE_UNTIL ?? '2026-12-16';
 // a long pause between tenants, and the paged search only when a site has no
 // sitemap at all (404). Any 429 trips the breaker for the rest of the pass.
 const WORKDAY_SITEMAP_GAP_MS = 8000;
+// Workday rotation trial (Kevin, 12/16/2026). The first night after the pause
+// (12/16) read Alteryx, then CDW answered HTTP 429 and the breaker skipped the
+// other 60 tenants. For about two and a half weeks the feed reads only a few
+// tenants a run, in rotation, and tries a different batch size and spacing in
+// each window, so the results show which permutation Workday tolerates best.
+// Tenants not read in a run keep their last read jobs (marked carriedFrom), so
+// the company stays in the snapshot and new and gone postings still work out
+// once its turn comes. data/workday-rotation.json keeps the cursor and every
+// run's outcome. Set WORKDAY_ROTATION=0 to read every tenant as before.
+const WORKDAY_TRIAL = [
+  { from: '2026-12-17', to: '2026-12-20', name: 'A: 3 tenants a run, 30s apart', perRun: 3, gapMs: 30000 },
+  { from: '2026-12-21', to: '2026-12-24', name: 'B: 6 tenants a run, 20s apart', perRun: 6, gapMs: 20000 },
+  { from: '2026-12-25', to: '2026-12-28', name: 'C: 2 tenants a run, 90s apart', perRun: 2, gapMs: 90000 },
+  { from: '2026-12-29', to: '2027-01-03', name: 'D: 10 tenants a run, 12s apart', perRun: 10, gapMs: 12000 },
+];
+const WORKDAY_AFTER_TRIAL = { name: 'after the trial: 3 tenants a run, 30s apart (until a permutation is chosen)', perRun: 3, gapMs: 30000 };
+function workdayPlanFor(day) {
+  if (process.env.WORKDAY_ROTATION === '0') return null;
+  return WORKDAY_TRIAL.find((p) => day >= p.from && day <= p.to) ?? (day > WORKDAY_TRIAL[WORKDAY_TRIAL.length - 1].to ? WORKDAY_AFTER_TRIAL : null);
+}
+let workdayGapMs = WORKDAY_SITEMAP_GAP_MS;
 function slugWords(s) {
   return decodeURIComponent(s).replace(/_[A-Za-z0-9-]+$/, '').replace(/-+/g, ' ').trim();
 }
@@ -433,7 +454,7 @@ const platforms = {
     if (WORKDAY_PAUSE_UNTIL && new Date().toISOString().slice(0, 10) < WORKDAY_PAUSE_UNTIL)
       throw new Error(`paused until ${WORKDAY_PAUSE_UNTIL} (Workday rate limit cool-off)`);
     if (workday429Streak >= WORKDAY_429_TRIP) throw new Error('HTTP 429 (skipped: Workday rate limit breaker open)');
-    await sleep(WORKDAY_SITEMAP_GAP_MS);
+    await sleep(workdayGapMs);
     const origin = `https://${tenant}.${shard}.myworkdayjobs.com`;
     const reqOpts = {
       retry403: true,
@@ -958,6 +979,42 @@ async function main() {
     return;
   }
 
+  // Workday rotation trial (12/16/2026), see WORKDAY_TRIAL.
+  const WD_STATE = path.join(ROOT, 'data', 'workday-rotation.json');
+  let wdState = { cursor: 0, tenants: {}, runs: [] };
+  try { wdState = { ...wdState, ...JSON.parse(await readFile(WD_STATE, 'utf8')) }; } catch { /* first run */ }
+  const wdPlan = workdayPlanFor(new Date().toISOString().slice(0, 10));
+  const wdAll = companies.filter((c) => c.platform === 'workday').sort((a, b) => a.name.localeCompare(b.name));
+  let wdPick = new Set(wdAll);
+  if (wdPlan && wdAll.length) {
+    const start = (wdState.cursor || 0) % wdAll.length;
+    wdPick = new Set([...wdAll.slice(start), ...wdAll.slice(0, start)].slice(0, wdPlan.perRun));
+    workdayGapMs = wdPlan.gapMs;
+    console.log(`Workday rotation, plan ${wdPlan.name}: ${[...wdPick].map((c) => c.name).join(', ')}`);
+  }
+  // Carried jobs older than WORKDAY_CARRY_MAX_DAYS are dropped, so a tenant that keeps
+  // failing (or left Workday) does not keep closed postings in jobs.json for good.
+  const WORKDAY_CARRY_MAX_DAYS = 21;
+  const carryCutoff = new Date(Date.now() - WORKDAY_CARRY_MAX_DAYS * 86400000).toISOString();
+  const carriedJobs = (company) => {
+    const from = wdState.tenants[company.name]?.lastReadAt ?? previousSnapshotAt;
+    return (previousJobs ?? [])
+      .filter((j) => j.company === company.name && j.platform === 'workday')
+      .map((j) => ({ ...j, carriedFrom: j.carriedFrom ?? from }))
+      .filter((j) => j.carriedFrom && j.carriedFrom >= carryCutoff);
+  };
+  // A tenant read for the first time since the pause has no jobs in the previous snapshot, so its
+  // postings are treated as a new company and left out of new-jobs.json (the usual rule). The daily
+  // check's Monday backlog scan of jobs.json picks them up.
+  const runOneOrCarry = (company, attempt) => {
+    if (company.platform === 'workday' && !wdPick.has(company)) {
+      const jobs = carriedJobs(company);
+      const carriedFrom = jobs[0]?.carriedFrom ?? null;
+      return Promise.resolve({ entry: { company: company.name, platform: 'workday', attempt, status: 'carried', jobs: jobs.length, carriedFrom }, jobs });
+    }
+    return runOne(company, attempt);
+  };
+
   // Workday tenants run one at a time in list order. Small full-list tenants go
   // first and the tenants with the most search terms last (Intel, Salesforce
   // and Adobe page through the most results), so a Workday rate limit late in
@@ -966,13 +1023,14 @@ async function main() {
   const wdWeight = (c) =>
     c.platform !== 'workday' ? 0 : WORKDAY_LAST.includes(c.name.toLowerCase()) ? 100 : (c.workday?.searchTexts?.length ?? 0);
   companies.sort((a, b) => wdWeight(a) - wdWeight(b));
-  const firstPass = await mapWithConcurrency(companies, CONCURRENCY, (company) => runOne(company, 1));
+  const firstPass = await mapWithConcurrency(companies, CONCURRENCY, (company) => runOneOrCarry(company, 1));
   const outcome = new Map(companies.map((c, i) => [c, firstPass[i]]));
 
   // One retry pass for anything that failed or came back partial, after a pause.
   const retry = companies.filter((c) => {
     const st = outcome.get(c).entry.status;
-    return st !== 'ok' && st !== 'unsupported-platform';
+    // During the Workday rotation a refused tenant waits for its next turn instead of a retry.
+    return st !== 'ok' && st !== 'unsupported-platform' && st !== 'carried' && !(wdPlan && c.platform === 'workday');
   });
   if (retry.length) {
     console.log(`Retrying ${retry.length} companies after ${RETRY_PASS_WAIT_MS / 1000}s: ${retry.map((c) => c.name).join(', ')}`);
@@ -989,8 +1047,29 @@ async function main() {
       }
     });
   }
+  // A Workday tenant whose read failed keeps its last read jobs too (status stays the error).
+  for (const c of companies) {
+    const o = outcome.get(c);
+    if (c.platform === 'workday' && !['ok', 'partial', 'carried', 'not-found'].includes(o.entry.status) && !o.jobs.length) {
+      const jobs = carriedJobs(c);
+      if (jobs.length) outcome.set(c, { entry: { ...o.entry, carried: jobs.length, carriedFrom: jobs[0].carriedFrom }, jobs });
+    }
+  }
   for (const c of companies) perCompanyStatus.push(outcome.get(c).entry);
   const results = companies.map((c) => outcome.get(c).jobs);
+  let workdayTrial = null;
+  if (wdPlan && wdAll.length) {
+    const at = nowIso();
+    const tried = companies.filter((c) => c.platform === 'workday' && wdPick.has(c)).map((c) => ({ company: c.name, status: outcome.get(c).entry.status, jobs: outcome.get(c).entry.status === 'ok' ? outcome.get(c).jobs.length : 0 }));
+    for (const t of tried) {
+      const prev = wdState.tenants[t.company] ?? {};
+      wdState.tenants[t.company] = { ...prev, lastTriedAt: at, lastOutcome: t.status, ...(t.status === 'ok' ? { lastReadAt: at } : {}) };
+    }
+    wdState.cursor = ((wdState.cursor || 0) + wdPick.size) % wdAll.length;
+    workdayTrial = { plan: wdPlan.name, perRun: wdPlan.perRun, gapMs: wdPlan.gapMs, tried, ok: tried.filter((t) => t.status === 'ok').length, first429: tried.find((t) => /429/.test(t.status) && !/breaker open/.test(t.status))?.company ?? null };
+    wdState.runs = [...(wdState.runs ?? []), { at, ...workdayTrial }].slice(-90);
+    await writeFile(WD_STATE, JSON.stringify(wdState, null, 2) + '\n');
+  }
 
   const allJobs = results.flat();
   const elapsedMs = Date.now() - startedAt;
@@ -1033,7 +1112,9 @@ async function main() {
   if (!firstRun) {
     const currentKeys = new Set(allJobs.map(jobKey));
     const statusNow = new Map(perCompanyStatus.map((s) => [s.company, s.status]));
-    const statusBefore = new Map((previousSummary?.perCompanyStatus ?? []).map((s) => [s.company, s.status]));
+    // A Workday tenant that was carried in the previous run (rotation, or a failed turn whose jobs
+    // were kept) is compared against those kept jobs, which came from its last good read.
+    const statusBefore = new Map((previousSummary?.perCompanyStatus ?? []).map((s) => [s.company, s.carried > 0 ? 'carried' : s.status]));
     // A board cut off at its job cap is a moving window, not the full list.
     // Snapshots before 12/10 have no capped flag, so a SmartRecruiters board at
     // exactly 500 then counts as capped too.
@@ -1042,11 +1123,11 @@ async function main() {
     const goneAt = nowIso();
     for (const job of previousJobs) {
       if (currentKeys.has(jobKey(job))) continue;
-      if (statusNow.get(job.company) !== 'ok' || cappedNow.has(job.company) || (statusBefore.size && statusBefore.get(job.company) !== 'ok')) {
+      if (statusNow.get(job.company) !== 'ok' || cappedNow.has(job.company) || (statusBefore.size && !['ok', 'carried'].includes(statusBefore.get(job.company)))) {
         if (!goneSkipped.includes(job.company)) goneSkipped.push(job.company);
         continue;
       }
-      goneJobs.push({ ...job, lastSeenAt: previousSnapshotAt, goneDetectedAt: goneAt });
+      goneJobs.push({ ...job, lastSeenAt: job.carriedFrom ?? previousSnapshotAt, goneDetectedAt: goneAt });
     }
   }
   await writeFile(path.join(ROOT, 'data', 'gone-jobs.json'), JSON.stringify(goneJobs, null, 2) + '\n');
@@ -1080,7 +1161,10 @@ async function main() {
     companiesAttempted: companies.length,
     companiesOk: perCompanyStatus.filter((s) => s.status === 'ok').length,
     companiesPartial: perCompanyStatus.filter((s) => s.status === 'partial').length,
-    companiesFailed: perCompanyStatus.filter((s) => s.status !== 'ok' && s.status !== 'partial').length,
+    companiesFailed: perCompanyStatus.filter((s) => s.status !== 'ok' && s.status !== 'partial' && s.status !== 'carried').length,
+    // Workday rotation trial (12/16/2026): tenants not read this run, and the run's trial result.
+    companiesCarried: perCompanyStatus.filter((s) => s.status === 'carried').length,
+    workdayTrial,
     elapsedMs,
     // "new since last snapshot" — see data/README.md for exact semantics
     // (appeared-in-data, not necessarily posted-today; excludes jobs whose
@@ -1113,7 +1197,7 @@ async function main() {
       ? 'New-since-last-snapshot: first run, no previous snapshot to diff against (0 by definition).'
       : `New since last snapshot: ${newJobs.length} (previous snapshot: ${previousSnapshotAt})`
   );
-  const failed = perCompanyStatus.filter((s) => s.status !== 'ok');
+  const failed = perCompanyStatus.filter((s) => s.status !== 'ok' && s.status !== 'carried');
   if (failed.length) {
     console.log('Failed/empty companies:', failed.map((f) => `${f.company}(${f.platform}):${f.status}`).join(', '));
   }

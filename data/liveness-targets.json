@@ -375,18 +375,24 @@
       "why": "Overland Park employer where Kevin has a friend (Kevin 12/09). UKG Pro board renders only in a browser, and the feed has no UKG platform"
     },
     {
-      "id": "board-startland-kc",
-      "company": "Startland News Kansas City Jobs Board (many KC employers)",
-      "url": "https://startlandnews.com/jobs/",
-      "why": "Kansas City tech and startup job board, the local word-of-mouth substitute for Reddit, which the fetch tools refuse (Kevin 12/09). Listings render only with JavaScript. linkPattern set 12/10 from the first night's sampleLinks (?post_type=job_listing&p=<id>)",
-      "linkPattern": "startlandnews\\.com/\\?post_type=job_listing&p=\\d+"
-    },
-    {
       "id": "board-abnormal",
       "company": "Abnormal AI (formerly Abnormal Security)",
       "url": "https://abnormal.ai/careers/open-roles",
       "linkPattern": "abnormal\\.ai/careers/jobs/[0-9a-f-]{8,}",
       "why": "Abnormal's Greenhouse board is not public (every board token probed not-found 12/10), and its own open-roles page lists jobs only with JavaScript. robots.txt allows /careers (Kevin 12/10)"
+    },
+    {
+      "id": "board-kctechcouncil",
+      "company": "KC Tech Council job board (many KC employers)",
+      "url": "https://business.kctechcouncil.com/jobs",
+      "why": "Replaces the Startland News board, which listed nothing in its first 7 nightly runs (Kevin 12/16). The KC Tech Council's member job board; a plain read shows 'Results Found: 0', so it may list only with JavaScript. robots.txt disallows only /jobs*q= (search URLs), so the plain /jobs page is fine. No linkPattern yet: set one from the first night's sampleLinks"
+    },
+    {
+      "id": "board-visa",
+      "company": "Visa",
+      "url": "https://corporate.visa.com/en/jobs/",
+      "linkPattern": "corporate\\.visa\\.com/en/jobs/REF\\w+",
+      "why": "Visa reads 0 jobs on SmartRecruiters (its SmartRecruiters career site says no postings are available), and its own jobs pages (/en/jobs/REF...) are not in its sitemap and render only in a browser. robots.txt disallows only /content_library/modal/ (Kevin 12/16). If this lists jobs, Visa comes out of companies.json"
     }
   ],
   "robotsAudit": [

@@ -118,7 +118,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/jobs.json data/jobs.csv data/summary.json data/new-jobs.json data/new-jobs.xml
-          for f in data/gone-jobs.json data/matches.json; do [ -f "$f" ] && git add "$f"; done
+          for f in data/gone-jobs.json data/matches.json data/workday-rotation.json; do [ -f "$f" ] && git add "$f"; done
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
