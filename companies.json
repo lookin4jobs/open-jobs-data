@@ -3830,5 +3830,26 @@
     "name": "Wellmark Blue Cross and Blue Shield",
     "platform": "smartrecruiters",
     "slug": "wellmarkinc"
+  },
+  {
+    "name": "CareSource",
+    "platform": "workday",
+    "workday": {
+      "tenant": "caresource",
+      "site": "caresource",
+      "shard": "wd1",
+      "searchTexts": [
+        "engineering manager",
+        "software development manager",
+        "site reliability",
+        "devops",
+        "platform engineering",
+        "infrastructure",
+        "cloud engineering",
+        "release management",
+        "technical support",
+        "support engineering"
+      ]
+    }
   }
 ]
