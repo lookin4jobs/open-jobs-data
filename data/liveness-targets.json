@@ -289,25 +289,25 @@
       "why": "Tier 2 mgmt rank 4, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
     },
     {
-      "id": "x-ford-identity-platform-engineering-manager",
-      "company": "Ford",
-      "title": "Identity Platform Engineering Manager (job 68561)",
-      "url": "https://www.careers.ford.com/job/united-states/identity-platform-engineering-manager/48560/99460538848",
-      "why": "Tier 2 mgmt rank 5, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
-    },
-    {
-      "id": "wd-compassion-international-r8783",
-      "company": "Compassion International",
-      "title": "Senior AWS Platform Engineer (R8783)",
-      "url": "https://compassion.wd5.myworkdayjobs.com/compassioncareers/job/remote---usa/senior-aws-platform-engineer_r8783",
-      "why": "Tier 2 ic rank 11, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
-    },
-    {
       "id": "wd-gdit-rq234031-1",
       "company": "General Dynamics Information Technology",
       "title": "Cloud Architecture and Engineering Manager (RQ234031)",
       "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cloud-architecture-and-engineering-manager_rq234031-1",
       "why": "Tier 3 mgmt rank 1, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
+    },
+    {
+      "id": "wd-icf-r2603604",
+      "company": "ICF",
+      "title": "Senior DevOps Engineer - Remote (R2603604)",
+      "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/reston-va/senior-devops-engineer--remote_r2603604",
+      "why": "IC Tier 2 rank 49, needs_check: Workday page the fetch tool could not read (rate limited). Added 12/16 in place of Compassion and Ford, both screened out"
+    },
+    {
+      "id": "wd-cdw-r26-00002412",
+      "company": "CDW",
+      "title": "Principal Consultant - Government Cloud Managed Services (R26_00002412)",
+      "url": "https://cdw.wd5.myworkdayjobs.com/careers/job/Remote--USA/Principal-Consultant---Government-Cloud-Managed-Services_R26_00002412",
+      "why": "IC Tier 2 rank 50, needs_check: Workday page the fetch tool could not read (rate limited). Added 12/16 in place of Compassion and Ford, both screened out"
     }
   ],
   "boards": [
