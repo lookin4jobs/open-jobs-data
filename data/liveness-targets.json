@@ -1,6 +1,6 @@
 {
   "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "targets": [
     {
       "id": "calib-icims-navitus-6474",
@@ -55,14 +55,6 @@
       "title": "Software Engineer, Cloud Infrastructure",
       "url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
       "why": "Ashby body renders only in a browser; requirements read only from the feed record | 11/30: title updated to the current page title (the old Bare Metal title made the page read blocked)",
-      "captureText": true
-    },
-    {
-      "id": "ashby-f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
-      "company": "1Password",
-      "title": "Engineering Manager, Infrastructure (Device Trust)",
-      "url": "https://jobs.ashbyhq.com/1password/f0100f8b-ca22-4cf3-abd8-fda500de8d9e",
-      "why": "Ashby body renders only in a browser; pay and the full requirement list are unread",
       "captureText": true
     },
     {
@@ -178,14 +170,6 @@
       "captureText": true
     },
     {
-      "id": "wd-cvs-health-r0951945",
-      "company": "CVS Health",
-      "title": "Senior Manager - Release Engineering",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Woonsocket/Senior-Manager---Release-Engineering_R0951945",
-      "why": "needs_check 11/30; cxs client_error and endDate 11/30, the page is the closure check",
-      "captureText": true
-    },
-    {
       "id": "wd-humana-r-435201",
       "company": "Humana",
       "title": "Lead Kubernetes Architect (AKS and GKE)",
@@ -205,13 +189,6 @@
       "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
       "why": "rate limited on every daily read since 12/02"
-    },
-    {
-      "id": "wd-empower-r0063413",
-      "company": "Empower",
-      "title": "Lead Site Reliability Engineer",
-      "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Lead-Site-Reliability-Engineer_R0063413",
-      "why": "needs_check since 12/04, past its 12/03 end date, cxs rate limited then client_error"
     },
     {
       "id": "wd-mckesson-jr0158272",
@@ -268,6 +245,69 @@
       "url": "https://jobs.ashbyhq.com/openloophealth/f393eb53-f695-4b43-964e-312df52d9deb",
       "why": "new 12/09: Ashby body renders only in a browser, requirements read from an aggregator",
       "captureText": true
+    },
+    {
+      "id": "wd-crowdstrike-r29970",
+      "company": "CrowdStrike",
+      "title": "Sr. Platform Engineer - Kubernetes (Remote) (R29970)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
+      "why": "Tier 1 ic rank 13, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
+    },
+    {
+      "id": "wd-crowdstrike-r30174",
+      "company": "CrowdStrike",
+      "title": "Infrastructure Engineer III, TechOps CICD Image Management (Remote) (R30174)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
+      "why": "Tier 1 ic rank 4, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
+    },
+    {
+      "id": "wd-pure-insurance-r2818-1",
+      "company": "PURE Insurance",
+      "title": "Senior Platform Engineer (R2818)",
+      "url": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
+      "why": "Tier 1 ic rank 2, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
+    },
+    {
+      "id": "x-lexipol-devops-manager",
+      "company": "Lexipol",
+      "title": "DevOps Manager (Manager of DevOps)",
+      "url": "https://lexipol.applytojob.com/apply/xpsaeuiawr/devops-manager",
+      "why": "Tier 1 management rank 1. The fetch tool gets client_error and the JazzHR board reads \"account no longer active\" (12/16 daily check), so a browser read decides whether it moved or closed"
+    },
+    {
+      "id": "x-revelation-pharma-senior-devops-engineer",
+      "company": "Revelation Pharma",
+      "title": "Senior DevOps Engineer",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
+      "why": "Tier 2 IC rank 3. ADP WorkforceNow page renders only in a browser, requirements so far came from an aggregator copy"
+    },
+    {
+      "id": "wd-ferguson-enterprises-r-138931",
+      "company": "Ferguson Enterprises",
+      "title": "IT Manager - AI Platform Engineering & Data Science (R-138931)",
+      "url": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
+      "why": "Tier 2 mgmt rank 4, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
+    },
+    {
+      "id": "x-ford-identity-platform-engineering-manager",
+      "company": "Ford",
+      "title": "Identity Platform Engineering Manager (job 68561)",
+      "url": "https://www.careers.ford.com/job/united-states/identity-platform-engineering-manager/48560/99460538848",
+      "why": "Tier 2 mgmt rank 5, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
+    },
+    {
+      "id": "wd-compassion-international-r8783",
+      "company": "Compassion International",
+      "title": "Senior AWS Platform Engineer (R8783)",
+      "url": "https://compassion.wd5.myworkdayjobs.com/compassioncareers/job/remote---usa/senior-aws-platform-engineer_r8783",
+      "why": "Tier 2 ic rank 11, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
+    },
+    {
+      "id": "wd-gdit-rq234031-1",
+      "company": "General Dynamics Information Technology",
+      "title": "Cloud Architecture and Engineering Manager (RQ234031)",
+      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cloud-architecture-and-engineering-manager_rq234031-1",
+      "why": "Tier 3 mgmt rank 1, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
     }
   ],
   "boards": [
