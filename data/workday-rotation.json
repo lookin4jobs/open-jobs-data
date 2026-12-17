@@ -1,0 +1,44 @@
+{
+  "cursor": 3,
+  "tenants": {
+    "Allstate": {
+      "lastTriedAt": "2026-12-17T15:53:27.224Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
+    },
+    "Abbott": {
+      "lastTriedAt": "2026-12-17T15:53:27.224Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Adobe": {
+      "lastTriedAt": "2026-12-17T15:53:27.224Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    }
+  },
+  "runs": [
+    {
+      "at": "2026-12-17T15:53:27.224Z",
+      "plan": "A: 3 tenants a run, 30s apart",
+      "perRun": 3,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "Allstate",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        },
+        {
+          "company": "Abbott",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        },
+        {
+          "company": "Adobe",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        }
+      ],
+      "ok": 0,
+      "first429": "Allstate"
+    }
+  ]
+}
