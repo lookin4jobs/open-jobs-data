@@ -1,5 +1,5 @@
 {
-  "cursor": 3,
+  "cursor": 6,
   "tenants": {
     "Allstate": {
       "lastTriedAt": "2026-12-17T15:53:27.224Z",
@@ -11,6 +11,19 @@
     },
     "Adobe": {
       "lastTriedAt": "2026-12-17T15:53:27.224Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Alteryx": {
+      "lastTriedAt": "2026-12-18T15:51:11.756Z",
+      "lastOutcome": "ok",
+      "lastReadAt": "2026-12-18T15:51:11.756Z"
+    },
+    "Autodesk": {
+      "lastTriedAt": "2026-12-18T15:51:11.756Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
+    },
+    "athenahealth": {
+      "lastTriedAt": "2026-12-18T15:51:11.756Z",
       "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
     }
   },
@@ -39,6 +52,31 @@
       ],
       "ok": 0,
       "first429": "Allstate"
+    },
+    {
+      "at": "2026-12-18T15:51:11.756Z",
+      "plan": "A: 3 tenants a run, 30s apart",
+      "perRun": 3,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "Alteryx",
+          "status": "ok",
+          "jobs": 42
+        },
+        {
+          "company": "Autodesk",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        },
+        {
+          "company": "athenahealth",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        }
+      ],
+      "ok": 1,
+      "first429": "Autodesk"
     }
   ]
 }
