@@ -1,5 +1,5 @@
 {
-  "cursor": 6,
+  "cursor": 9,
   "tenants": {
     "Allstate": {
       "lastTriedAt": "2026-12-17T15:53:27.224Z",
@@ -24,6 +24,19 @@
     },
     "athenahealth": {
       "lastTriedAt": "2026-12-18T15:51:11.756Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Bank of America": {
+      "lastTriedAt": "2026-12-19T15:04:06.144Z",
+      "lastOutcome": "ok",
+      "lastReadAt": "2026-12-19T15:04:06.144Z"
+    },
+    "BD": {
+      "lastTriedAt": "2026-12-19T15:04:06.144Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
+    },
+    "BlackRock": {
+      "lastTriedAt": "2026-12-19T15:04:06.144Z",
       "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
     }
   },
@@ -77,6 +90,31 @@
       ],
       "ok": 1,
       "first429": "Autodesk"
+    },
+    {
+      "at": "2026-12-19T15:04:06.144Z",
+      "plan": "A: 3 tenants a run, 30s apart",
+      "perRun": 3,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "Bank of America",
+          "status": "ok",
+          "jobs": 21
+        },
+        {
+          "company": "BD",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        },
+        {
+          "company": "BlackRock",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        }
+      ],
+      "ok": 1,
+      "first429": "BD"
     }
   ]
 }
