@@ -1,6 +1,6 @@
 {
   "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "targets": [
     {
       "id": "calib-icims-navitus-6474",
@@ -15,14 +15,6 @@
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
       "why": "Oracle posting found on the Oracle board; renders only in a browser",
-      "captureText": true
-    },
-    {
-      "id": "wd-nvidia-jr2028678-1",
-      "company": "Nvidia",
-      "title": "Senior Manager, AI and HPC Cluster Engineering Enablement",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--AI-and-HPC-Cluster-Engineering-Enablement_JR2028678-1",
-      "why": "locations unnamed ('6 Locations'); need the page text to settle remote",
       "captureText": true
     },
     {
@@ -82,14 +74,6 @@
       "captureText": true
     },
     {
-      "id": "workable-FE8E2BAA25",
-      "company": "Murmuration",
-      "title": "Senior Manager, Software Engineering",
-      "url": "https://apply.workable.com/murmuration/j/FE8E2BAA25",
-      "why": "needs_check since 11/09; the req was retitled from Senior Engineering Manager, so the 11/09 rerun read blocked on the stale title; requirements text still needed",
-      "captureText": true
-    },
-    {
       "id": "x-priority-technology-holdings-manager-engineering",
       "company": "Priority Technology Holdings",
       "title": "Manager, Engineering",
@@ -111,22 +95,6 @@
       "title": "Langfuse - Senior Cloud Infra Engineer",
       "url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
       "why": "Ashby serves only the title tag; capture the location line (New York vs remote US)",
-      "captureText": true
-    },
-    {
-      "id": "x-hard-rock-digital-senior-manager-devops",
-      "company": "Hard Rock Digital",
-      "title": "Senior Manager - DevOps",
-      "url": "https://hardrockdigital.recruitee.com/o/senior-manager-devops-1",
-      "why": "11/18: Recruitee single-offer API client_error; need liveness and whether remote is Florida only",
-      "captureText": true
-    },
-    {
-      "id": "x-akamai-senior-site-reliability-engineer-4552",
-      "company": "Akamai",
-      "title": "Senior II Site Reliability Engineer",
-      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4552",
-      "why": "needs_check since 11/21; Oracle Recruiting page renders only in a browser (uncalibrated route) | 11/30: title updated to the retitled page heading",
       "captureText": true
     },
     {
@@ -154,27 +122,12 @@
       "captureText": true
     },
     {
-      "id": "x-akamai-senior-site-reliability-engineer-4549",
-      "company": "Akamai",
-      "title": "Senior Site Reliability Engineer",
-      "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4549",
-      "why": "new needs_check 11/29; Oracle Recruiting page renders only in a browser",
-      "captureText": true
-    },
-    {
       "id": "wd-crowdstrike-r30811",
       "company": "CrowdStrike",
-      "title": "The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To le",
+      "title": "Experienced Platform Engineer",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811",
-      "why": "new 11/29; only location is USA - Remote, CA, capture the location list to settle Missouri | 2026-12-17: retitled from \"Experienced Platform Engineer\" by the liveness check",
+      "why": "new 11/29; only location is USA - Remote, CA, capture the location list to settle Missouri | 2026-12-19: title restored after the 12/17 check recorded the cookie banner as a retitle",
       "captureText": true
-    },
-    {
-      "id": "wd-humana-r-435201",
-      "company": "Humana",
-      "title": "Lead Kubernetes Architect (AKS and GKE)",
-      "url": "https://humana.wd5.myworkdayjobs.com/Humana_External_Career_Site/job/Remote-Nationwide/Lead-Kubernetes-Architect--AKS-and-GKE-_R-435201",
-      "why": "needs_check since 12/02, Workday cxs client_error three days running, endDate 12/02 passed"
     },
     {
       "id": "wd-crowdstrike-r30375",
@@ -268,13 +221,6 @@
       "why": "Tier 1 ic rank 2, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list"
     },
     {
-      "id": "x-lexipol-devops-manager",
-      "company": "Lexipol",
-      "title": "DevOps Manager (Manager of DevOps)",
-      "url": "https://lexipol.applytojob.com/apply/xpsaeuiawr/devops-manager",
-      "why": "Tier 1 management rank 1. The fetch tool gets client_error and the JazzHR board reads \"account no longer active\" (12/16 daily check), so a browser read decides whether it moved or closed"
-    },
-    {
       "id": "x-revelation-pharma-senior-devops-engineer",
       "company": "Revelation Pharma",
       "title": "Senior DevOps Engineer",
@@ -308,6 +254,62 @@
       "title": "Principal Consultant - Government Cloud Managed Services (R26_00002412)",
       "url": "https://cdw.wd5.myworkdayjobs.com/careers/job/Remote--USA/Principal-Consultant---Government-Cloud-Managed-Services_R26_00002412",
       "why": "IC Tier 2 rank 50, needs_check: Workday page the fetch tool could not read (rate limited). Added 12/16 in place of Compassion and Ford, both screened out"
+    },
+    {
+      "id": "x-tango-analytics-senior-platform-engineer",
+      "company": "Tango Analytics",
+      "title": "Senior Platform Engineer",
+      "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
+      "why": "2026-12-19: IC Tier 1, Trakstar board not in the feed, fetch rate limits left it unread 12/18",
+      "captureText": true
+    },
+    {
+      "id": "ashby-ccef17d0-772c-40ab-941b-3da95e1a96b8",
+      "company": "Pivotal Health",
+      "title": "Staff Infrastructure Engineer (aggregator lists it as Senior DevOps Engineer)",
+      "url": "https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8",
+      "why": "2026-12-19: IC Tier 2, Pivotal Health is not in companies.json yet (feed candidate)",
+      "captureText": true
+    },
+    {
+      "id": "x-hex-software-engineer-infrastructure",
+      "company": "Hex",
+      "title": "Software Engineer, Infrastructure (Senior)",
+      "url": "https://hex.tech/careers/software-engineer-infrastructure/",
+      "why": "2026-12-19: IC Tier 2, own careers site not in the feed",
+      "captureText": true
+    },
+    {
+      "id": "x-netris-senior-devops-engineer",
+      "company": "Netris",
+      "title": "Senior DevOps Engineer",
+      "url": "https://netris.io/jobs/devops-engineer/",
+      "why": "2026-12-19: IC Tier 2, own careers page not in the feed",
+      "captureText": true
+    },
+    {
+      "id": "x-ascending-staff-sre-aro9clihcn",
+      "company": "ASCENDING",
+      "title": "Staff Site Reliability Engineer (contract)",
+      "url": "https://ascendingdc.applytojob.com/apply/jobs/details/Aro9CLihCN",
+      "why": "2026-12-19: IC Tier 2, contract role, own board not in the feed",
+      "captureText": true
+    },
+    {
+      "id": "x-tango-analytics-principal-platform-engineer",
+      "company": "Tango Analytics",
+      "title": "Principal Platform Engineer",
+      "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zsk6/",
+      "why": "2026-12-19: IC Tier 3, Trakstar board not in the feed",
+      "captureText": true
+    },
+    {
+      "id": "wd-crowdstrike-r30482",
+      "company": "CrowdStrike",
+      "title": "Engineer III - Cloud (Remote) (R30482)",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
+      "why": "2026-12-19: IC Tier 2, Workday read only on its rotation turn, expected close 01/01/2027",
+      "captureText": true
     }
   ],
   "boards": [
