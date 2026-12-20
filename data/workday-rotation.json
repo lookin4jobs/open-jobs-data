@@ -1,5 +1,5 @@
 {
-  "cursor": 9,
+  "cursor": 12,
   "tenants": {
     "Allstate": {
       "lastTriedAt": "2026-12-17T15:53:27.224Z",
@@ -37,6 +37,19 @@
     },
     "BlackRock": {
       "lastTriedAt": "2026-12-19T15:04:06.144Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Capital One": {
+      "lastTriedAt": "2026-12-20T15:19:29.672Z",
+      "lastOutcome": "ok",
+      "lastReadAt": "2026-12-20T15:19:29.672Z"
+    },
+    "Blue Cross and Blue Shield of Kansas City": {
+      "lastTriedAt": "2026-12-20T15:19:29.672Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
+    },
+    "CareSource": {
+      "lastTriedAt": "2026-12-20T15:19:29.672Z",
       "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
     }
   },
@@ -115,6 +128,31 @@
       ],
       "ok": 1,
       "first429": "BD"
+    },
+    {
+      "at": "2026-12-20T15:19:29.672Z",
+      "plan": "A: 3 tenants a run, 30s apart",
+      "perRun": 3,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "Capital One",
+          "status": "ok",
+          "jobs": 103
+        },
+        {
+          "company": "Blue Cross and Blue Shield of Kansas City",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        },
+        {
+          "company": "CareSource",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        }
+      ],
+      "ok": 1,
+      "first429": "Blue Cross and Blue Shield of Kansas City"
     }
   ]
 }
