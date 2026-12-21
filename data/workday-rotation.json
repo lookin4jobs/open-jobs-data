@@ -1,5 +1,5 @@
 {
-  "cursor": 12,
+  "cursor": 18,
   "tenants": {
     "Allstate": {
       "lastTriedAt": "2026-12-17T15:53:27.224Z",
@@ -50,6 +50,30 @@
     },
     "CareSource": {
       "lastTriedAt": "2026-12-20T15:19:29.672Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "CDW": {
+      "lastTriedAt": "2026-12-21T13:21:37.129Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
+    },
+    "Comcast": {
+      "lastTriedAt": "2026-12-21T13:21:37.129Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "CVS Health": {
+      "lastTriedAt": "2026-12-21T13:21:37.129Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "CrowdStrike": {
+      "lastTriedAt": "2026-12-21T13:21:37.129Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Centene": {
+      "lastTriedAt": "2026-12-21T13:21:37.129Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Cisco": {
+      "lastTriedAt": "2026-12-21T13:21:37.129Z",
       "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
     }
   },
@@ -153,6 +177,46 @@
       ],
       "ok": 1,
       "first429": "Blue Cross and Blue Shield of Kansas City"
+    },
+    {
+      "at": "2026-12-21T13:21:37.129Z",
+      "plan": "B: 6 tenants a run, 20s apart",
+      "perRun": 6,
+      "gapMs": 20000,
+      "tried": [
+        {
+          "company": "CDW",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        },
+        {
+          "company": "Comcast",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        },
+        {
+          "company": "CVS Health",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        },
+        {
+          "company": "CrowdStrike",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        },
+        {
+          "company": "Centene",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        },
+        {
+          "company": "Cisco",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        }
+      ],
+      "ok": 0,
+      "first429": "CDW"
     }
   ]
 }
