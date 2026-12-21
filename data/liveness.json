@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:22:35.891Z",
+  "generatedAt": "2026-12-21T13:22:50.272Z",
   "runner": "github-actions",
   "results": [
     {
@@ -7,16 +7,16 @@
       "company": "Navitus Health Solutions",
       "title": "Manager, Platform Engineering and FinOps",
       "url": "https://careers-navitus.icims.com/jobs/6474/manager,-platform-engineering-and-finops/job",
-      "checkedAt": "2026-12-20T15:22:36.447Z",
+      "checkedAt": "2026-12-21T13:22:51.598Z",
       "outcome": "robots_unavailable",
-      "evidence": "robots.txt HTTP 504"
+      "evidence": "robots.txt TypeError: fetch failed"
     },
     {
       "id": "x-oracle-senior-site-reliability-engineer-337734",
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
-      "checkedAt": "2026-12-20T15:22:50.795Z",
+      "checkedAt": "2026-12-21T13:22:56.040Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
       "httpStatus": 200,
@@ -31,13 +31,13 @@
       "company": "ai2io",
       "title": "Manager, Software Engineering, Engineering Tools",
       "url": "https://ats.rippling.com/ai2io/jobs/bd802924-69c3-41bd-98e7-f698f41dc4c8",
-      "checkedAt": "2026-12-20T15:22:59.842Z",
+      "checkedAt": "2026-12-21T13:23:05.036Z",
       "captureText": true,
       "finalUrl": "https://ats.rippling.com/ai2io/jobs/bd802924-69c3-41bd-98e7-f698f41dc4c8",
       "httpStatus": 403,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "ats.rippling.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6cfa54d29515cff Performance and Security by Cloudflare Privacy",
+      "pageText": "ats.rippling.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6d73305c9785126 Performance and Security by Cloudflare Privacy",
       "outcome": "blocked",
       "evidence": "HTTP 403 Just a moment... ats.rippling.com Performing security verification This website uses a security service to protect against malicious bot"
     },
@@ -46,13 +46,13 @@
       "company": "Taivo",
       "title": "Senior Site Reliability Engineer",
       "url": "https://ats.rippling.com/mergeco/jobs/dd088c7a-21b5-4510-905f-ad13c90e207f",
-      "checkedAt": "2026-12-20T15:23:19.514Z",
+      "checkedAt": "2026-12-21T13:23:24.761Z",
       "captureText": true,
       "finalUrl": "https://ats.rippling.com/mergeco/jobs/dd088c7a-21b5-4510-905f-ad13c90e207f",
       "httpStatus": 403,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "ats.rippling.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6cfa5c748a50cf6 Performance and Security by Cloudflare Privacy",
+      "pageText": "ats.rippling.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6d73380384b6587 Performance and Security by Cloudflare Privacy",
       "outcome": "blocked",
       "evidence": "HTTP 403 Just a moment... ats.rippling.com Performing security verification This website uses a security service to protect against malicious bot"
     },
@@ -61,13 +61,13 @@
       "company": "Shippo",
       "title": "closed Rippling req (control)",
       "url": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
-      "checkedAt": "2026-12-20T15:23:38.875Z",
+      "checkedAt": "2026-12-21T13:23:43.945Z",
       "captureText": true,
       "finalUrl": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
       "httpStatus": 403,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "ats.rippling.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6cfa6405d69390e Performance and Security by Cloudflare Privacy",
+      "pageText": "ats.rippling.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6d733f81c9d1b45 Performance and Security by Cloudflare Privacy",
       "outcome": "blocked",
       "evidence": "HTTP 403 Just a moment... ats.rippling.com Performing security verification This website uses a security service to protect against malicious bot"
     },
@@ -76,7 +76,7 @@
       "company": "Render",
       "title": "Software Engineer, Cloud Infrastructure",
       "url": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
-      "checkedAt": "2026-12-20T15:23:58.339Z",
+      "checkedAt": "2026-12-21T13:24:03.216Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/render/a22230e6-803d-4e2e-82f8-ff5f500cdc3d",
       "httpStatus": 200,
@@ -95,7 +95,7 @@
       "company": "Quilter",
       "title": "Senior/Staff Platform Engineer, Enterprise Deployments",
       "url": "https://jobs.ashbyhq.com/quilter/057e613a-e6fa-4445-a6c6-132ddd091c65",
-      "checkedAt": "2026-12-20T15:24:03.260Z",
+      "checkedAt": "2026-12-21T13:24:08.639Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/quilter/057e613a-e6fa-4445-a6c6-132ddd091c65",
       "httpStatus": 200,
@@ -114,7 +114,7 @@
       "company": "Horizon3.ai",
       "title": "Senior/Staff Platform Engineer",
       "url": "https://jobs.ashbyhq.com/horizon3ai/079c71cc-2203-46da-97d2-e39a6e9eb8c9",
-      "checkedAt": "2026-12-20T15:24:07.912Z",
+      "checkedAt": "2026-12-21T13:24:13.820Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/horizon3ai/079c71cc-2203-46da-97d2-e39a6e9eb8c9",
       "httpStatus": 200,
@@ -133,13 +133,13 @@
       "company": "Code for America",
       "title": "Engineering Manager",
       "url": "https://boards.greenhouse.io/codeforamerica/jobs/8188432",
-      "checkedAt": "2026-12-20T15:24:12.561Z",
+      "checkedAt": "2026-12-21T13:24:18.724Z",
       "captureText": true,
       "finalUrl": "https://job-boards.greenhouse.io/codeforamerica?error=true",
       "httpStatus": 200,
       "pageTitle": "Jobs at Code for America",
       "jsonLd": null,
-      "pageText": "The job you are looking for is no longer open. Current openings at Code for America Create a Job Alert Level-up your career by having opportunities at Code for America sent directly to your inbox. Create alert Search 8 jobs Delivery Product Engineering Job Principal Software Engineer Remote (in the U.S.) Staff Software Engineer Remote (in the U.S.) Delivery Product Management Job Director, Product Marketing Remote (in the U.S.) Lead Product Manager Remote (in the U.S.) Principal Product Manager Remote (in the U.S.) Delivery Solutions Engineering Job Staff Solutions Engineer Remote (in the U.S.) Delivery Strategic Operations Job VP, Business Development and Earned Revenue Remote (in the U.S.) Engagement Strategic Partnerships Job Associate Director, Government Partnerships Remote (in the U.S.) Powered by",
+      "pageText": "The job you are looking for is no longer open. Current openings at Code for America Create a Job Alert Level-up your career by having opportunities at Code for America sent directly to your inbox. Create alert Search 7 jobs Delivery Product Engineering Job Principal Software Engineer Remote (in the U.S.) Staff Software Engineer Remote (in the U.S.) Delivery Product Management Job Director, Product Marketing Remote (in the U.S.) Lead Product Manager Remote (in the U.S.) Principal Product Manager Remote (in the U.S.) Delivery Solutions Engineering Job Staff Solutions Engineer Remote (in the U.S.) Delivery Strategic Operations Job VP, Business Development and Earned Revenue Remote (in the U.S.) Powered by",
       "outcome": "closed_text",
       "evidence": "no longer open"
     },
@@ -148,7 +148,7 @@
       "company": "Priority Technology Holdings",
       "title": "Manager, Engineering",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
-      "checkedAt": "2026-12-20T15:24:17.431Z",
+      "checkedAt": "2026-12-21T13:24:23.760Z",
       "captureText": true,
       "finalUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
       "httpStatus": 200,
@@ -163,7 +163,7 @@
       "company": "Honor",
       "title": "Staff Platform Engineer - Infra + DevOps",
       "url": "https://boards.greenhouse.io/honor/jobs/8936789002",
-      "checkedAt": "2026-12-20T15:24:26.346Z",
+      "checkedAt": "2026-12-21T13:24:31.069Z",
       "captureText": true,
       "finalUrl": "https://job-boards.greenhouse.io/honor/jobs/8936789002",
       "httpStatus": 200,
@@ -178,7 +178,7 @@
       "company": "ClickHouse (Langfuse)",
       "title": "Langfuse - Senior Cloud Infra Engineer",
       "url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
-      "checkedAt": "2026-12-20T15:24:30.726Z",
+      "checkedAt": "2026-12-21T13:24:35.526Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
       "httpStatus": 200,
@@ -197,7 +197,7 @@
       "company": "ModMed",
       "title": "Staff Cloud Engineer, ML Ops",
       "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
-      "checkedAt": "2026-12-20T15:24:36.060Z",
+      "checkedAt": "2026-12-21T13:24:40.513Z",
       "captureText": true,
       "finalUrl": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
       "httpStatus": 200,
@@ -216,7 +216,7 @@
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
-      "checkedAt": "2026-12-20T15:24:42.690Z",
+      "checkedAt": "2026-12-21T13:24:46.923Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
       "httpStatus": 200,
@@ -235,7 +235,7 @@
       "company": "Oracle",
       "title": "Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
-      "checkedAt": "2026-12-20T15:24:51.156Z",
+      "checkedAt": "2026-12-21T13:24:54.858Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
       "httpStatus": 200,
@@ -250,67 +250,67 @@
       "company": "CrowdStrike",
       "title": "The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To le",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811",
-      "checkedAt": "2026-12-20T15:24:59.879Z",
+      "checkedAt": "2026-12-21T13:25:02.563Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote-CA/Experienced-Platform-Engineer_R30811",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
+      "httpStatus": 200,
+      "pageTitle": "Careers",
       "jsonLd": null,
-      "pageText": "Security Check Support ID: a6cfa83adfb6f857 – Client IP: 172.190.126.120",
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6cfa83adfb6f857 – Client IP: 172.190.126.120"
+      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself Loading Follow Us CrowdStrike Candidate Privacy Notice © 2026 Workday, Inc. All rights reserved.",
+      "outcome": "live",
+      "evidence": "title \"The CrowdStrike Careers portal uses cookies to optimize the portal functionality\" shown on the page"
     },
     {
       "id": "wd-crowdstrike-r30375",
       "company": "CrowdStrike",
       "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
-      "checkedAt": "2026-12-20T15:25:19.275Z",
+      "checkedAt": "2026-12-21T13:25:08.188Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
-      "jsonLd": null,
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6cfa8b3de31d6f1 – Client IP: 172.190.126.120"
+      "httpStatus": 200,
+      "pageTitle": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
+      "jsonLd": {
+        "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
+        "datePosted": "2026-12-11",
+        "validThrough": null
+      },
+      "outcome": "live",
+      "evidence": "title \"CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)\" shown on the page"
     },
     {
       "id": "wd-crowdstrike-r29897",
       "company": "CrowdStrike",
       "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
-      "checkedAt": "2026-12-20T15:25:38.815Z",
+      "checkedAt": "2026-12-21T13:25:14.285Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6cfa92dfec8f857 – Client IP: 172.190.126.120"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6d7362cc90316df – Client IP: 4.236.92.159"
     },
     {
       "id": "wd-mckesson-jr0158272",
       "company": "McKesson",
       "title": "Platform Engineering Manager",
       "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
-      "checkedAt": "2026-12-20T15:25:58.116Z",
+      "checkedAt": "2026-12-21T13:25:33.898Z",
       "captureText": true,
       "finalUrl": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
-      "httpStatus": 200,
-      "pageTitle": "Platform Engineering Manager",
-      "jsonLd": {
-        "title": "Platform Engineering Manager",
-        "datePosted": "2026-12-01",
-        "validThrough": null
-      },
-      "pageText": "Skip to main content Effective Date: February 22, 2017 We use cookies and similar tracking technologies on www.mckesson.com. What are Cookies? Cookies are small text files that are created when you visit a website and are stored on your device, such as a computer or a smart phone. We use cookies to enhance your user experience by remembering your login and account preference when you visit www.mckesson.com. We also use cookies to collect information about how many users visited the website, what pages accessed, and other browsing history in order to improve the website functionality. In addition, we may use cookies to deliver personalized advertisements. Your Consent By using our website, you agree that we can place cookies and similar tracking technologies on your device. You have the ability to manage your cookies and similar tracking technologies preference. For more information on how to administer your preference, please see “How to Manage Your Cookies” section below. Types of Cookies We Use We use various types of cookies on our website. First-Party and Third-Party Cookies First-party cookies are cookies that are issued from the www.mckesson.com domain. Third-party cookies belong to and are managed by other parties, such as, McKesson business partners or service providers. We use both first-party and third-party cookies on our website. Session Cookies These are temporary cookies that are used to remember you during the course of your visit to the website, for example your login, account preference or shopping cart selection. We use session cookies to enable your moves from one page to another within the website while remembering information you entered. Session cookies expire when you close your web browser. Persistent Cookies These cookies are used to remember you within the website and remain on your device even after you close your browser or restart your computer. We use persistent cookies on our website to remember you and your settings when you return to the website. Besides authentication, we also use these cookies to collect website traffic information for interpreting users’ visit patterns, so that we can improve our website functionality. In addition, by using persistent cookies, we collect and use personal information about you for targeted online advertising. Google Analytics We may use Google Analytics to measure how you interact with our website in order to improve the user experience. To learn more about Google Analytics privacy practices and opt-out, click here. Google Analytics for Remarketing We may also use Google Analytics cookies to advertise online and make advertisements more relevant to you (“Remarketing”). The Remarketing cookies will be used by Google to make our advertising practices more relevant, improve marketing reports and show our ads on websites other than www.mckesson.com and based on your past visits to our website. We may share this personal information with other third parties. Remarketing cookies will expire 90 days from the time that the cookie is set or updated (whichever is later). To-opt out of Remarketing or to control your advertising preferences, click here. Marketo We use Marketo cookies to analyze website traffic as well as online form data collection. We do not share this personal information with other third parties. To learn more about Marketo privacy practices, click here. ServiceTick ServiceTick is a third-party cookie we use on our website for anonymous website traffic identifiers and online customer satisfaction data. We do not share this data with other third parties. To learn more about ServiceTick privacy practices, click here. SessionCam SessionCam is a third-party cookie we use for online customer satisfaction data. We do not share this data with other third parties. To learn more about SessionCam privacy practices, click here. ClickTale ClickTale cookies are third-party cookies we use on our website to collect website traffic as well as other information you may enter while you are on our website. To learn more about ClickTale privacy practices, click here. Pardot Pardot cookies are third-party cookies we use on our website to remember user preferences. Pardot cookies do not store personal information except for a unique identifier. To learn more about Pardot privacy practices, click here. DoubleClick DoubleClick cookies are third-party cookies we use on our website to make our advertising practices more relevant. We do not share this information with other third parties. DoubleClick cookies do not store personal information except a unique identifier that is used to identify an ad campaign to which a user was exposed previously. To learn more about DoubleClick privacy practices, click here. To opt out of DoubleClick or to control your advertising preferences, click here. StatCounter Cookies StatCounter cookies are third-party cookies we use for web analytics services to understand user interaction on our website and improve website design and functionality. We do not share this information with other third parties. StatCounter cookies do not store personal information. To learn more about StatCounter privacy practices or to opt out, click here. BrightCove BrightCove cookies are third-party cookies we use to deliver videos posted on our website to a user’s device. This cookie improves initial rendition selection by detecting the initial bandwidth of a viewer’s device. BrightCove cookies do not store personal information. To learn more about BrightCove privacy practices, click here. Twitter Twitter cookies are third-party cookies we use on our website to share messages you tweet on our blog. We do not collect any personal information from this cookie. To learn more about Twitter privacy practices, click here. HTML5 Storage HTML5 storage, or local storage, are a collection of cookie-like information that may be placed on your hard drive by a website through your browser. They collect information that your browser may store on your device to improve your user experience and website functionality. Please consult your browser’s Help menu to learn more about its use of and options regarding HTML5 storage. Other Tracking Technologies Used We may use other tracking technologies to collect and store personal information about your visit to our website. They may include: Server Logs – used to track the website traffic (i.e. number of website visitors, number of visitor per page, IP address, etc.). We may use this information to analyze the website traffic in order to improve our business and user experience. Web Beacons – used to collect aggregate information (i.e. loading errors, most visited website pages, etc.). We may use web beacons to help display website content that is relevant to you and generate website traffic statistics to enhance our website. ​ Embedded Content and Features Our website embeds content and features from third-party websites. We do not control these third-party websites and associated cookies. We encourage you to read the privacy notices of these sites to understand their privacy practices and your options. Facebook – https://www.facebook.com/about/privacy/ Google – http://www.google.com/intl/en/policies/privacy/ LinkedIn – http://www.linkedin.com/legal/privacy-policy Twitter – https://twitter.com/privacy Web of Trust – https://www.mywot.com/en/privacy YouTube – http://www.google.com/intl/en/policies/privacy/ How We Respond to “Do Not Track” Signals Our website does not respond to web browser “Do No Track” signals. How to Manage Your Cookies Each browser has different ways to manage cookies. Look at your browser’s Help menu to learn the best way to modify how your browser stores cookies. For more information on how to control or delete cookies, we recommend you visit www.aboutcookies.org or www.youronlinechoices.eu for additional guidance. Please note that some features on our website may be impaired if you block all cookies for our website. Read Full Privacy Messag",
-      "outcome": "live",
-      "evidence": "title \"Platform Engineering Manager\" shown on the page"
+      "httpStatus": 429,
+      "pageTitle": "Just a moment...",
+      "jsonLd": null,
+      "pageText": "Security Check Support ID: a6d736aecc4c62e6 – Client IP: 4.236.92.159",
+      "outcome": "blocked",
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6d736aecc4c62e6 – Client IP: 4.236.92.159"
     },
     {
       "id": "wd-alkami-jr-000959-1",
       "company": "Alkami Technology",
       "title": "Alkami Careers",
       "url": "https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/staff-ai-platform-engineer_jr-000959-1",
-      "checkedAt": "2026-12-20T15:26:05.255Z",
+      "checkedAt": "2026-12-21T13:25:54.685Z",
       "captureText": true,
       "finalUrl": "https://alkami.wd12.myworkdayjobs.com/alkami/job/us-remote/staff-ai-platform-engineer_jr-000959-1",
       "httpStatus": 200,
@@ -325,7 +325,7 @@
       "company": "data2 (Data Squared)",
       "title": "Senior Platform Engineer, DevSecOps",
       "url": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
-      "checkedAt": "2026-12-20T15:26:11.467Z",
+      "checkedAt": "2026-12-21T13:26:00.688Z",
       "captureText": true,
       "finalUrl": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
       "httpStatus": 200,
@@ -340,7 +340,7 @@
       "company": "Akamai",
       "title": "Engineering Manager - Linux Performance",
       "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4590",
-      "checkedAt": "2026-12-20T15:26:17.424Z",
+      "checkedAt": "2026-12-21T13:26:06.229Z",
       "captureText": true,
       "finalUrl": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4590",
       "httpStatus": 200,
@@ -355,7 +355,7 @@
       "company": "Astra",
       "title": "Senior Platform Engineer",
       "url": "https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755",
-      "checkedAt": "2026-12-20T15:26:25.261Z",
+      "checkedAt": "2026-12-21T13:26:13.389Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/astra/b1aa864a-a3fe-4be2-af44-42d671f6c755",
       "httpStatus": 200,
@@ -374,7 +374,7 @@
       "company": "harrison.ai",
       "title": "Site Reliability Engineer - Teleradiology",
       "url": "https://jobs.ashbyhq.com/harrison.ai/11b85b41-4b54-4dbf-9f49-52e33693616a",
-      "checkedAt": "2026-12-20T15:26:30.046Z",
+      "checkedAt": "2026-12-21T13:26:18.297Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/harrison.ai/11b85b41-4b54-4dbf-9f49-52e33693616a",
       "httpStatus": 200,
@@ -393,7 +393,7 @@
       "company": "OpenLoop Health",
       "title": "Staff Site Reliability Engineer (DBRE), AWS & Databases",
       "url": "https://jobs.ashbyhq.com/openloophealth/f393eb53-f695-4b43-964e-312df52d9deb",
-      "checkedAt": "2026-12-20T15:26:34.863Z",
+      "checkedAt": "2026-12-21T13:26:23.211Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/openloophealth/f393eb53-f695-4b43-964e-312df52d9deb",
       "httpStatus": 200,
@@ -412,50 +412,50 @@
       "company": "CrowdStrike",
       "title": "Sr. Platform Engineer - Kubernetes (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
-      "checkedAt": "2026-12-20T15:26:39.733Z",
+      "checkedAt": "2026-12-21T13:26:28.182Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
       "httpStatus": 200,
-      "pageTitle": "",
+      "pageTitle": "Sr. Platform Engineer - Kubernetes (Remote)",
       "jsonLd": {
         "title": "Sr. Platform Engineer - Kubernetes (Remote)",
         "datePosted": "2026-12-03",
         "validThrough": null
       },
-      "outcome": "unclear",
-      "evidence": "title not found; page starts:"
+      "outcome": "live",
+      "evidence": "title \"Sr. Platform Engineer - Kubernetes (Remote)\" shown on the page"
     },
     {
       "id": "wd-crowdstrike-r30174",
       "company": "CrowdStrike",
       "title": "Infrastructure Engineer III, TechOps CICD Image Management (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
-      "checkedAt": "2026-12-20T15:26:59.432Z",
+      "checkedAt": "2026-12-21T13:26:34.253Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6cfab25df8bd6f1 – Client IP: 172.190.126.120"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6d73820899b0d83 – Client IP: 4.236.92.159"
     },
     {
       "id": "wd-pure-insurance-r2818-1",
       "company": "PURE Insurance",
       "title": "Senior Platform Engineer (R2818)",
       "url": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
-      "checkedAt": "2026-12-20T15:27:18.987Z",
+      "checkedAt": "2026-12-21T13:26:53.487Z",
       "finalUrl": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6cfaba04d1a5e2d – Client IP: 172.190.126.120"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6d738993e2a6c41 – Client IP: 4.236.92.159"
     },
     {
       "id": "x-revelation-pharma-senior-devops-engineer",
       "company": "Revelation Pharma",
       "title": "Senior DevOps Engineer",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
-      "checkedAt": "2026-12-20T15:27:38.366Z",
+      "checkedAt": "2026-12-21T13:27:13.175Z",
       "finalUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
       "httpStatus": 200,
       "pageTitle": "Career Center | Recruitment",
@@ -468,59 +468,67 @@
       "company": "Ferguson Enterprises",
       "title": "IT Manager - AI Platform Engineering &amp; Data Science",
       "url": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
-      "checkedAt": "2026-12-20T15:27:46.755Z",
+      "checkedAt": "2026-12-21T13:27:20.752Z",
       "finalUrl": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
-      "jsonLd": null,
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6cfac4dfb7cdac4 – Client IP: 172.190.126.120"
+      "httpStatus": 200,
+      "pageTitle": "IT Manager - AI Platform Engineering & Data Science",
+      "jsonLd": {
+        "title": "IT Manager - AI Platform Engineering &amp; Data Science",
+        "datePosted": "2026-11-02",
+        "validThrough": null
+      },
+      "outcome": "live",
+      "evidence": "title \"IT Manager - AI Platform Engineering &amp; Data Science\" shown on the page"
     },
     {
       "id": "wd-gdit-rq234031-1",
       "company": "General Dynamics Information Technology",
       "title": "Cloud Architecture and Engineering Manager",
       "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cloud-architecture-and-engineering-manager_rq234031-1",
-      "checkedAt": "2026-12-20T15:28:06.051Z",
+      "checkedAt": "2026-12-21T13:27:26.959Z",
       "finalUrl": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cloud-architecture-and-engineering-manager_rq234031-1",
-      "httpStatus": 200,
-      "pageTitle": "Careers",
+      "httpStatus": 429,
+      "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "outcome": "unclear",
-      "evidence": "title not found; page starts: Skip to main content Sign In Search and Apply Join our Talent Community! The page you are looking for doesn't exist. Fol"
+      "outcome": "blocked",
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6d7396a5cc80d83 – Client IP: 4.236.92.159"
     },
     {
       "id": "wd-icf-r2603604",
       "company": "ICF",
       "title": "ICF Jobs",
       "url": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/reston-va/senior-devops-engineer--remote_r2603604",
-      "checkedAt": "2026-12-20T15:28:25.709Z",
+      "checkedAt": "2026-12-21T13:27:46.201Z",
       "finalUrl": "https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/reston-va/senior-devops-engineer--remote_r2603604",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
-      "jsonLd": null,
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6cfad417fafc32d – Client IP: 172.190.126.120"
+      "httpStatus": 200,
+      "pageTitle": "ICF Jobs",
+      "jsonLd": {
+        "title": "",
+        "datePosted": null,
+        "validThrough": null
+      },
+      "outcome": "live",
+      "evidence": "title \"ICF Jobs\" shown on the page"
     },
     {
       "id": "wd-cdw-r26-00002412",
       "company": "CDW",
       "title": "Principal Consultant - Government Cloud Managed Services (R26_00002412)",
       "url": "https://cdw.wd5.myworkdayjobs.com/careers/job/Remote--USA/Principal-Consultant---Government-Cloud-Managed-Services_R26_00002412",
-      "checkedAt": "2026-12-20T15:28:45.200Z",
+      "checkedAt": "2026-12-21T13:27:51.789Z",
       "finalUrl": "https://cdw.wd5.myworkdayjobs.com/careers/job/Remote--USA/Principal-Consultant---Government-Cloud-Managed-Services_R26_00002412",
       "httpStatus": 200,
-      "pageTitle": "",
+      "pageTitle": "Careers",
       "jsonLd": null,
       "outcome": "unclear",
-      "evidence": "title not found; page starts:"
+      "evidence": "title not found; page starts: Skip to main content CDW uses cookies and other technologies to make our website function and to make advertising and c"
     },
     {
       "id": "x-tango-analytics-senior-platform-engineer",
       "company": "Tango Analytics",
       "title": "Senior Platform Engineer",
       "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
-      "checkedAt": "2026-12-20T15:29:04.872Z",
+      "checkedAt": "2026-12-21T13:28:11.580Z",
       "captureText": true,
       "finalUrl": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
       "httpStatus": 200,
@@ -535,7 +543,7 @@
       "company": "Pivotal Health",
       "title": "Staff Infrastructure Engineer (aggregator lists it as Senior DevOps Engineer)",
       "url": "https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8",
-      "checkedAt": "2026-12-20T15:29:10.318Z",
+      "checkedAt": "2026-12-21T13:28:17.120Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8",
       "httpStatus": 200,
@@ -554,7 +562,7 @@
       "company": "Hex",
       "title": "Software Engineer, Infrastructure",
       "url": "https://hex.tech/careers/software-engineer-infrastructure/",
-      "checkedAt": "2026-12-20T15:29:29.716Z",
+      "checkedAt": "2026-12-21T13:28:36.533Z",
       "captureText": true,
       "finalUrl": "https://hex.tech/careers/software-engineer-infrastructure/",
       "httpStatus": 200,
@@ -573,7 +581,7 @@
       "company": "Netris",
       "title": "Senior DevOps Engineer",
       "url": "https://netris.io/jobs/devops-engineer/",
-      "checkedAt": "2026-12-20T15:29:34.306Z",
+      "checkedAt": "2026-12-21T13:28:41.110Z",
       "captureText": true,
       "finalUrl": "https://netris.io/jobs/devops-engineer/",
       "httpStatus": 200,
@@ -588,7 +596,7 @@
       "company": "ASCENDING",
       "title": "Staff Site Reliability Engineer (contract)",
       "url": "https://ascendingdc.applytojob.com/apply/jobs/details/Aro9CLihCN",
-      "checkedAt": "2026-12-20T15:29:38.954Z",
+      "checkedAt": "2026-12-21T13:28:45.914Z",
       "captureText": true,
       "finalUrl": "https://ascendingdc.applytojob.com/apply/jobs/details/Aro9CLihCN",
       "httpStatus": 200,
@@ -607,7 +615,7 @@
       "company": "Tango Analytics",
       "title": "Principal Platform Engineer",
       "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zsk6/",
-      "checkedAt": "2026-12-20T15:29:58.507Z",
+      "checkedAt": "2026-12-21T13:29:06.389Z",
       "captureText": true,
       "finalUrl": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zsk6/",
       "httpStatus": 200,
@@ -622,19 +630,19 @@
       "company": "CrowdStrike",
       "title": "Engineer III - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
-      "checkedAt": "2026-12-20T15:30:03.670Z",
+      "checkedAt": "2026-12-21T13:29:11.620Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
       "httpStatus": 200,
-      "pageTitle": "",
+      "pageTitle": "Engineer III - Cloud (Remote)",
       "jsonLd": {
         "title": "Engineer III - Cloud (Remote)",
         "datePosted": "2026-12-03",
         "validThrough": null
       },
-      "pageText": "",
-      "outcome": "unclear",
-      "evidence": "title not found; page starts:"
+      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself Engineer III - Cloud (Remote) page is loaded Engineer III - Cloud (Remote) Apply locations USA - Remote time type Full time posted on Posted 18 Days Ago job requisition id R30482 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: We are looking for talented engineers to help us create, enhance and operate the core systems that turn teams of analysts into a barrier to the actions of adversaries in the wild. The systems we build are relied upon 24/7/365 to identify malicious attacks and STOP BREACHES! As part of the Falcon Complete Core Engineering team, you will work hand in hand with CrowdStrike’s Falcon Complete security analysts and advisors around the globe. Our responsibility is to develop and improve upon novel solutions for Falcon Complete to triage, remediate and protect our customers at scale. We leverage and expand the capabilities of the Falcon Platform in order to empower our Falcon Complete analysts and to provide the best security experience to our customers. As a team member you will share responsibility for everything we build and will be expected to: Take part in implementation of new features and product enhancements that drive our mission Work directly with Falcon Complete stakeholders to build products and systems that solve real world cybersecurity challenges Design and implement reliable and performant solutions to enable continued scalability as we grow Improve the effectiveness of service monitoring and proactively address issues Write automation to reduce operational load within the team Take part in on-call rotations to ensure high quality operations 24/7 About Us: We are a growing team distributed across the United States and the United Kingdom. Slack is our primary communication method and much of our work is done in an asynchronous manner. We try to sync up as a team once daily and everyone on the team is always game to catch up in real-time when needed. We work together under the following set of values: We value quick and proactive support to internal and external customers We value the use of automation to maximize the capabilities and capacity of developers We value the use of software to improve the speed at which analysts can work We value products that are robust, efficient, scalable and maintainable We look for all ways to provide our customers with a superior experience, even if those solutions are not software We value letting the best idea prevail Our ideal candidate will be comfortable working in a team delivering our core products, contributing technically, and working with relevant stakeholders. Our team values a culture of growth, collaboration, transparency and feedback; we want you to be as excited about these things as we are. What You’ll Need: Professional experience with at least one of the following programming languages, Golang, Python, JavaScript, C++, or Java, and a willingness to use Golang. Comfort and experience working within the constraints of existing software applications and architectures Practical experience building web services and data pipelines Practical experience building services within a microservices architecture Operational knowledge of relational, NoSQL and graph databases Operational knowledge of messaging systems such as Kafka or Kinesis Linux programming fundamentals Experience with distributed and scalable systems Experience with cloud native technologies Experience with cloud observability tools Experience with Docker and container orchestration platforms such as K8S You are a self starter and are able to be successful in a highly asynchronous, remote environment Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. Bonus Points: You proactively seek to improve team productivity with automation You have a passion for reliability and quality You have a strong desire to continue to learn and grow Experience with AWS, AZURE, GCP or OCI Experience building with modern AI technologies Experience building products in the security domain Passion to mentor and help others grow #LI-Remote #LI-SN2 Benefits of Working at CrowdStrike: Market leader in compensation and equity awards Comprehensive physical and mental wellness programs Competitive vacation and holidays for recharge Paid parental and adoption leaves Professional development opportunities for all employees regardless of level or role Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections Vibrant office culture with world class amenities Great Place to Work Certified™ across the globe CrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through our affirmative action program. CrowdStrike is committed to providing equal employment opportunity for all employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, creed, ethnicity, religion, sex (including pregnancy or pregnancy-related medical conditions), sexual orientation, gender identity, marital or family status, veteran status, age, national origin, ancestry, physical disability (including HIV and AIDS), mental disability, medical condition, genetic information, membership or activity in a local human rights commission, status with regard to public assistance, or any other characteristic protected by law. We base all employment decisions--including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, return from lay-off, terminations and social/recreational programs--on valid job requirements. If you need assistance accessing or reviewing this website, submitting an application, requesting an accommodation, or providing feedback on the job posting, please contact us at recruiting@crowdstrike.com. Find out more about your rights as an applicant. CrowdStrike participates in the E-Verify program. Notice of E-Verify Participation Right to Work For detailed information about the U.S. benefits package, please click here. The base salary range for this position for all U.S. candidates is $120,000 - $185,000 per year, with eligibility for bonuses, equity grants and a comprehensive benefits package that in",
+      "outcome": "live",
+      "evidence": "title \"Engineer III - Cloud (Remote)\" shown on the page"
     }
   ],
   "boards": [
@@ -642,7 +650,7 @@
       "id": "board-burnsmcd-it",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
-      "checkedAt": "2026-12-20T15:30:23.383Z",
+      "checkedAt": "2026-12-21T13:29:17.669Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Jobs | Burns & McDonnell",
@@ -722,8 +730,8 @@
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
+        "runs": 12,
+        "listedRuns": 12,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -734,7 +742,7 @@
       "id": "board-burnsmcd-programming",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/programming/jobs/",
-      "checkedAt": "2026-12-20T15:30:28.740Z",
+      "checkedAt": "2026-12-21T13:29:23.505Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/programming/jobs/",
       "httpStatus": 200,
       "pageTitle": "Programming Jobs | Burns & McDonnell",
@@ -779,8 +787,8 @@
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
+        "runs": 12,
+        "listedRuns": 12,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-18",
@@ -791,7 +799,7 @@
       "id": "board-hntb-it",
       "company": "HNTB",
       "url": "https://hntb.jobs/job-category/information-technology-group/jobs/",
-      "checkedAt": "2026-12-20T15:30:33.816Z",
+      "checkedAt": "2026-12-21T13:29:28.776Z",
       "finalUrl": "https://hntb.jobs/job-category/information-technology-group/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Group Job | HNTB",
@@ -806,8 +814,8 @@
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
+        "runs": 12,
+        "listedRuns": 12,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-15",
@@ -818,7 +826,7 @@
       "id": "board-oracle-sre",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
-      "checkedAt": "2026-12-20T15:30:38.968Z",
+      "checkedAt": "2026-12-21T13:29:36.171Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -837,6 +845,11 @@
           "text": "Site Reliability Engineer Nashville, TN, United States and 1 more TRENDING Oracle is seeking experienced, hands-on Site Reliability Engineers to support the design, reliability, security and operation"
         },
         {
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354317/?keyword=site+reliability&location=United+States&locationId=300000000149325",
+          "text": "Senior Site Reliability Engineer Nashville, TN, United States and 1 more Oracle America, Inc. is seeking a Senior Site Reliability Engineer for the Oracle Health CWx US Public Client Ops department. T"
+        },
+        {
           "title": "Principal Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/353990/?keyword=site+reliability&location=United+States&locationId=300000000149325",
           "text": "Principal Site Reliability Engineer United States Oracle is seeking an experienced, hands-on Principal Site Reliability Engineer to lead the design, reliability, security, and operational readiness of"
@@ -844,7 +857,7 @@
         {
           "title": "Senior Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/353614/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Senior Site Reliability Engineer Nashville, TN, United States and 1 more Oracle America, Inc. is seeking a Senior Site Reliability Engineer for the Oracle Health CWx US Public Client Ops department. T"
+          "text": "Senior Site Reliability Engineer Nashville, TN, United States and 1 more BE THE FIRST TO APPLY Oracle America, Inc. is seeking a Senior Site Reliability Engineer for the Oracle Health CWx US Public Cl"
         },
         {
           "title": "Principal Site Reliability Engineer",
@@ -890,19 +903,14 @@
           "title": "Senior Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/?keyword=site+reliability&location=United+States&locationId=300000000149325",
           "text": "Senior Site Reliability Engineer United States TRENDING OCI Incident Response is the first line of defense in maintaining the high availability of Oracle’s cloud. We are looking for a Senior Site Reli"
-        },
-        {
-          "title": "Senior Site Reliability Engineer",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/349999/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Senior Site Reliability Engineer Reston, VA, United States and 2 more Takes proactive steps to design and architect infrastructure and service to ensure reliability and functionality."
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
-        "newThisRun": 0,
-        "new30d": 9,
-        "lastNewAt": "2026-12-18",
+        "runs": 12,
+        "listedRuns": 12,
+        "newThisRun": 1,
+        "new30d": 10,
+        "lastNewAt": "2026-12-21",
         "resting": false
       }
     },
@@ -910,7 +918,7 @@
       "id": "board-oracle-em",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
-      "checkedAt": "2026-12-20T15:30:48.328Z",
+      "checkedAt": "2026-12-21T13:29:44.469Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -924,14 +932,34 @@
           "text": "Medical Device Interoperability Engineer - Hybrid in Kansas City MO office) Kansas City, MO, United States and 2 more HOT JOB Oracle Connected Devices is seeking a Medical Device Interoperability Engi"
         },
         {
-          "title": "Supervisor, Customer Service",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354418/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Supervisor, Customer Service Kansas City, MO, United States and 2 more BE THE FIRST TO APPLY Manages a team on resolving incoming service requests and manages the operation of customer service deliver"
-        },
-        {
           "title": "Principal Site Reliability Engineer, Storage Architecture",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/353610/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
           "text": "Principal Site Reliability Engineer, Storage Architecture Kansas City, MO, United States and 2 more Design and improve the enterprise NAS and block storage that supports Oracle Health. Lead storage mo"
+        },
+        {
+          "title": "Support Engineer - Oracle Health",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/349004/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Support Engineer - Oracle Health Kansas City, MO, United States and 2 more TRENDING As a Support Engineer I, your role involves investigating and resolving front-end and back-end application issues th"
+        },
+        {
+          "title": "Senior Systems Engineer, Oracle Health",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/350422/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Systems Engineer, Oracle Health Nashville, TN, United States and 1 more This role combines infrastructure design with systems administration, application deployment, automation, patching, troub"
+        },
+        {
+          "title": "Supervisor, Customer Service",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354418/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Supervisor, Customer Service Kansas City, MO, United States and 2 more Manages a team on resolving incoming service requests and manages the operation of customer service delivery, serving as point of"
+        },
+        {
+          "title": "Configuration Test Analyst - Oracle Health (hybrid Kansas City MO office)",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/349516/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Configuration Test Analyst - Oracle Health (hybrid Kansas City MO office) Kansas City, MO, United States and 3 more HOT JOB The Oracle Health Configuration Center is looking for a Configuration Test A"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/353925/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 3 more TRENDING As an Associate Customer Service Solution Analyst in the Support organization, you will support customers by perfo"
         },
         {
           "title": "Senior Customer Service Specialist",
@@ -942,6 +970,16 @@
           "title": "Senior Customer Service Specialist",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/354386/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
           "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354381/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354383/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 2 more As a Senior Customer Service Specialist in the Support organization, you will support customers by performing high-level Or"
         },
         {
           "title": "Senior Customer Service Specialist",
@@ -957,42 +995,12 @@
           "title": "Senior Customer Service Specialist",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/354401/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
           "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more BE THE FIRST TO APPLY As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer s"
-        },
-        {
-          "title": "Senior Customer Service Specialist",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354408/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more BE THE FIRST TO APPLY As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer s"
-        },
-        {
-          "title": "Senior Customer Service Specialist",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354398/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more BE THE FIRST TO APPLY As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer s"
-        },
-        {
-          "title": "Senior Customer Service Specialist",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354397/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more BE THE FIRST TO APPLY As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer s"
-        },
-        {
-          "title": "Senior Customer Service Specialist",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354405/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more BE THE FIRST TO APPLY As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer s"
-        },
-        {
-          "title": "Senior Customer Service Specialist",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354406/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more BE THE FIRST TO APPLY As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer s"
-        },
-        {
-          "title": "Senior Customer Service Specialist",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354407/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more BE THE FIRST TO APPLY As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer s"
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
-        "newThisRun": 4,
+        "runs": 12,
+        "listedRuns": 12,
+        "newThisRun": 0,
         "new30d": 19,
         "lastNewAt": "2026-12-20",
         "resting": false
@@ -1002,7 +1010,7 @@
       "id": "board-dell-sre",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-20T15:30:56.595Z",
+      "checkedAt": "2026-12-21T13:29:53.982Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
@@ -1010,6 +1018,11 @@
       "evidence": "17 job links listed (see \"jobs\")",
       "count": 17,
       "jobs": [
+        {
+          "title": "Principal Engineer, Field Service - Vega, Texas",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303427/?keyword=site+reliability&location=United+States",
+          "text": "Principal Engineer, Field Service - Vega, Texas TX, United States"
+        },
         {
           "title": "Principal Engineer, Field Service - Brownsville, Texas",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303467/?keyword=site+reliability&location=United+States",
@@ -1044,11 +1057,6 @@
           "title": "Principal Engineer, Field Service - Paul's Valley, Oklahoma",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303468/?keyword=site+reliability&location=United+States",
           "text": "Principal Engineer, Field Service - Paul's Valley, Oklahoma OK, United States"
-        },
-        {
-          "title": "Principal Engineer, Field Service - Vega, Texas",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303427/?keyword=site+reliability&location=United+States",
-          "text": "Principal Engineer, Field Service - Vega, Texas TX, United States"
         },
         {
           "title": "Hardware Senior Principal Systems Lead Engineer",
@@ -1097,8 +1105,8 @@
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
+        "runs": 12,
+        "listedRuns": 12,
         "newThisRun": 0,
         "new30d": 10,
         "lastNewAt": "2026-12-19",
@@ -1109,7 +1117,7 @@
       "id": "board-dell-em",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
-      "checkedAt": "2026-12-20T15:31:04.298Z",
+      "checkedAt": "2026-12-21T13:30:01.420Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
@@ -1228,11 +1236,6 @@
           "text": "Product Manager - Security Planning Round Rock, TX, United States"
         },
         {
-          "title": "Electrical Senior Engineer – Cables & Optics",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/297073/?keyword=engineering+manager&location=United+States",
-          "text": "Electrical Senior Engineer – Cables & Optics Santa Clara, CA, United States"
-        },
-        {
           "title": "System Engineer - Senior Principal Hardware Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301698/?keyword=engineering+manager&location=United+States",
           "text": "System Engineer - Senior Principal Hardware Engineer Austin, TX, United States"
@@ -1241,11 +1244,16 @@
           "title": "System Management PdM",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301175/?keyword=engineering+manager&location=United+States",
           "text": "System Management PdM Round Rock, TX, United States"
+        },
+        {
+          "title": "Software Senior Principal Engineers, Network Security",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303336/?keyword=engineering+manager&location=United+States",
+          "text": "Software Senior Principal Engineers, Network Security Santa Clara, CA, United States"
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
+        "runs": 12,
+        "listedRuns": 12,
         "newThisRun": 0,
         "new30d": 28,
         "lastNewAt": "2026-12-19",
@@ -1256,7 +1264,7 @@
       "id": "board-dtcc-sre",
       "company": "DTCC",
       "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-20T15:31:12.272Z",
+      "checkedAt": "2026-12-21T13:30:08.641Z",
       "finalUrl": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - DTCC Candidate Experience Site Careers",
@@ -1351,8 +1359,8 @@
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
+        "runs": 12,
+        "listedRuns": 12,
         "newThisRun": 0,
         "new30d": 3,
         "lastNewAt": "2026-12-18",
@@ -1363,27 +1371,73 @@
       "id": "board-archer",
       "company": "Archer (GRC software, formerly RSA Archer)",
       "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
-      "checkedAt": "2026-12-20T15:31:20.402Z",
+      "checkedAt": "2026-12-21T13:30:16.477Z",
       "finalUrl": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
       "httpStatus": 200,
-      "pageTitle": "JobBoardView.Index.PageTitle",
-      "outcome": "empty",
-      "evidence": "no job links found; page starts: Layout.Menu.Opportunities U.S. English Layout.Menu.LogIn Archer Job Board Opportunity.Opportunities.WhatSearchbarLabel C",
-      "jobs": [],
-      "sampleLinks": [
-        "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc#",
-        "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=6d9afb40-d435-4895-92a2-4910555eb058"
-      ],
-      "untitledLinks": [
+      "pageTitle": "My Job Search",
+      "outcome": "listed",
+      "evidence": "11 job links listed (see \"jobs\")",
+      "count": 11,
+      "jobs": [
         {
-          "title": "",
-          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=6d9afb40-d435-4895-92a2-4910555eb058"
+          "title": "Pre-Sales Consultant",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=9ea9e2b9-f45e-49a6-9674-52f64013ef31",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Quality Engineer 4",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=085a3aab-1cb2-479f-b4f3-479690733c8a",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Sr Quality Engineer 1, Engineering",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=f6315ef2-66b8-466f-ae4a-6203a5979761",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Customer Technical Support Engineer 3",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=f6c24410-8dc8-450d-940c-82f40ff47dcc",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Senior Account Enterprise Executive",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=98363997-2de3-4154-a71d-bd96c7b65409",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Senior Sales Development Rep.",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=08e397ee-d74c-4eb1-b8ea-8b29daaf8b68",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Principal Consultant, Consulting Services",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=dc1665ec-6cb2-46ef-96c6-3281f59efb8d",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Channel Partner Manager - Italy",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=0ccd7b32-6da9-4f77-a222-873f481390e2",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Sales Development Representative",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=caa9fcf6-7bcc-4338-ab55-0c52c601a6f3",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Channel Partner Manager",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=d84f4231-ace7-45bc-b381-5d5aabc95b9c",
+          "titleFrom": "page JSON"
+        },
+        {
+          "title": "Enterprise Account Manager",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=6d9afb40-d435-4895-92a2-4910555eb058",
+          "titleFrom": "page JSON"
         }
       ],
-      "jsonTitlesSeen": 0,
       "stats": {
-        "runs": 11,
-        "listedRuns": 9,
+        "runs": 12,
+        "listedRuns": 10,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-19",
@@ -1394,13 +1448,13 @@
       "id": "board-abnormal",
       "company": "Abnormal AI (formerly Abnormal Security)",
       "url": "https://abnormal.ai/careers/open-roles",
-      "checkedAt": "2026-12-20T15:31:42.967Z",
+      "checkedAt": "2026-12-21T13:30:24.189Z",
       "finalUrl": "https://abnormal.ai/careers/open-roles",
       "httpStatus": 200,
       "pageTitle": "Open Roles | Abnormal AI",
       "outcome": "listed",
-      "evidence": "77 job links listed (see \"jobs\")",
-      "count": 77,
+      "evidence": "78 job links listed (see \"jobs\")",
+      "count": 78,
       "jobs": [
         {
           "title": "Customer Success Manager, Enterprise - Northeast",
@@ -1443,9 +1497,19 @@
           "text": "Technical Support Engineer CUSTOMER SUPPORT INDIA REMOTE →"
         },
         {
+          "title": "Analytics Engineer II",
+          "url": "https://abnormal.ai/careers/jobs/b92350ad-8d79-498e-ac75-733b35e9b1b6",
+          "text": "Analytics Engineer II ENGINEERING INDIA HYBRID →"
+        },
+        {
           "title": "Director, Enterprise Sales",
           "url": "https://abnormal.ai/careers/jobs/c77ad66a-0dbb-4737-ace4-d858ad251bd6",
           "text": "Director, Enterprise Sales ENGINEERING SWEDEN REMOTE →"
+        },
+        {
+          "title": "Senior Software Engineer - Backend (Inbound Email Security)",
+          "url": "https://abnormal.ai/careers/jobs/f12aa0c1-d02c-4c23-bac2-738f27562e28",
+          "text": "Senior Software Engineer - Backend (Inbound Email Security) ENGINEERING BENGALURU, INDIA - HYBRID HYBRID →"
         },
         {
           "title": "Senior Software Engineer - Backend (ISPM)",
@@ -1466,11 +1530,6 @@
           "title": "Senior Software Engineer - Insider Risk",
           "url": "https://abnormal.ai/careers/jobs/002e4274-6e91-44bf-bc59-afe22a17b971",
           "text": "Senior Software Engineer - Insider Risk ENGINEERING BAY AREA, CA - HYBRID HYBRID →"
-        },
-        {
-          "title": "Senior Software Engineer - Message Security Detection",
-          "url": "https://abnormal.ai/careers/jobs/f12aa0c1-d02c-4c23-bac2-738f27562e28",
-          "text": "Senior Software Engineer - Message Security Detection ENGINEERING BENGALURU, INDIA - HYBRID HYBRID →"
         },
         {
           "title": "Senior Software Engineer - Multi-Product Platform",
@@ -1789,11 +1848,11 @@
         }
       ],
       "stats": {
-        "runs": 11,
-        "listedRuns": 11,
-        "newThisRun": 0,
-        "new30d": 15,
-        "lastNewAt": "2026-12-19",
+        "runs": 12,
+        "listedRuns": 12,
+        "newThisRun": 1,
+        "new30d": 16,
+        "lastNewAt": "2026-12-21",
         "resting": false
       }
     },
@@ -1801,7 +1860,7 @@
       "id": "board-kctechcouncil",
       "company": "KC Tech Council job board (many KC employers)",
       "url": "https://business.kctechcouncil.com/jobs",
-      "checkedAt": "2026-12-20T15:31:47.937Z",
+      "checkedAt": "2026-12-21T13:30:29.354Z",
       "finalUrl": "https://business.kctechcouncil.com/jobs",
       "httpStatus": 403,
       "pageTitle": "Just a moment...",
@@ -1809,7 +1868,7 @@
       "evidence": "HTTP 403 Just a moment... business.kctechcouncil.com Performing security verification This website uses a security service to protect against mal",
       "jobs": [],
       "stats": {
-        "runs": 4,
+        "runs": 5,
         "listedRuns": 0,
         "newThisRun": 0,
         "new30d": 0,
@@ -1821,15 +1880,41 @@
       "id": "board-visa",
       "company": "Visa",
       "url": "https://corporate.visa.com/en/jobs/",
-      "checkedAt": "2026-12-20T15:32:07.271Z",
+      "checkedAt": "2026-12-21T13:30:49.300Z",
       "finalUrl": "https://visa.wd5.myworkdayjobs.com/Visa",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6cfb2aa7cccda96 – Client IP: 172.190.126.120",
+      "httpStatus": 200,
+      "pageTitle": "Search for Jobs",
+      "outcome": "empty",
+      "evidence": "no job links found; page starts: Skip to main content Welcome to our new career portal! Create your new profile today to ensure your information is cur",
       "jobs": [],
+      "sampleLinks": [
+        "https://visa.wd5.myworkdayjobs.com/Visa",
+        "https://visa.wd5.myworkdayjobs.com/Visa/page/d48eccdc23121000bb4da1e2b8f30000",
+        "https://corporate.visa.com/en/careers.html",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/US---Ashburn-VA/Sr-Manager-Visa-Consulting-and-Analytics--Community_REF089382W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Manager--Software-Engineering_REF091932W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/AE---Dubai-United-Arab-Emirates/Sr-Consultant_REF091985W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/EG---Cairo-Egypt/Sr-Manager--Risk_REF091683W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Senior-Manager--Client-Consulting_REF091356W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/CO---Bogota-Colombia/Client-Care-Consultant_REF091823W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/CO---Bogota-Colombia/Client-Care-Analyst_REF091857W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/CO---Bogota-Colombia/Client-Care-Consultant_REF091858W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/CO---Bogota-Colombia/Elite-Care-Escalated-Support-Analyst_REF091863W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Software-Engineer---Sr-Consultant-level-Mainframe-12-yrs_REF091941W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Director--AI-Practice--Visa-Consulting---Analytics_REF091097W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Job-Profile-Sr-SW-Engineer--Software-Engineering--Devops_REF092028W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PH---Pasay-Philippines---Manila/Analyst--Client-Success_REF090734W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/SG---Singapore/Sr-CSR-Manager--Risk-Management_REF091509W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/BG---Sofia-Bulgaria/Consulting-Senior-Manager_REF091265W-1",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Director--Software-Engineering_REF091940W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Director--Software-Engineering-Mainframe_REF091942W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/PL---Warsaw-Poland/Warsaw-Workstation-Associate_REF089954W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Staff-SW-Engineer--Software-Engineering---Mainframe-Skill--6-yrs_REF091927W",
+        "https://visa.wd5.myworkdayjobs.com/en-US/Visa/job/IN---Bengaluru-India/Sr-Systems-Analyst--Semantic-Data-Modeling--Databricks---dbt--Data-Governance--Financial-Analysis---6-9-years-_REF091617W",
+        "https://visa.wd5.myworkdayjobs.com/Visa/page/537e919487d51000bec274841f190000"
+      ],
       "stats": {
-        "runs": 4,
+        "runs": 5,
         "listedRuns": 0,
         "newThisRun": 0,
         "new30d": 0,
@@ -1958,75 +2043,7 @@
         "/jobs/1/job"
       ],
       "why": "fetch tool reported robots_disallowed on 10/24",
-      "status": 504,
-      "finalUrl": "https://careers-hrblock.icims.com/robots.txt",
-      "text": "",
-      "verdicts": {
-        "/jobs/search?ss=1&searchKeyword=engineer&in_iframe=1": {
-          "open-jobs-data-liveness": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "*": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "Claude-User": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "ClaudeBot": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "anthropic-ai": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "Googlebot": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          }
-        },
-        "/jobs/1/job": {
-          "open-jobs-data-liveness": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "*": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "Claude-User": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "ClaudeBot": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "anthropic-ai": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "Googlebot": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          }
-        }
-      }
+      "error": "TypeError: fetch failed"
     },
     {
       "host": "https://careers.hrblock.com",
@@ -2038,7 +2055,7 @@
       "why": "H&R Block careers site; refused the browser check with HTTP 403 on 10/23",
       "status": 200,
       "finalUrl": "https://careers.hrblock.com/robots.txt",
-      "text": "<!doctype html> <html lang=\"en\" data-beasties-container> <head> <meta charset=\"utf-8\"> <title>Temporarily unavailable | H&amp;R Block</title> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <style>@layer properties;@layer theme,base,primeng,components,utilities;@layer theme,base,components,utilities;@layer theme{:root{--font-sans:-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\";--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace;--color-white:#fff;--spacing:.25rem;--text-sm:.875rem;--text-sm--line-height:calc(1.25 / .875);--text-base:1rem;--text-base--line-height:1.5 ;--text-lg:1.125rem;--text-lg--line-height:calc(1.75 / 1.125);--text-3xl:1.875rem;--text-3xl--line-height:1.2 ;--text-5xl:3rem;--text-5xl--line-height:1;--font-weight-bold:700;--tracking-tight:-.025em;--leading-tight:1.25;--leading-snug:1.375;--leading-normal:1.5;--leading-relaxed:1.625;--radius-md:.375rem;--radius-lg:.5rem;--radius-xl:.75rem;--default-font-family:var(--font-sans);--default-mono-font-family:var(--font-mono)}}@layer base{*,:after,:before{box-sizing:border-box;margin:0;padding:0;border:0 solid}html{line-height:1.5;-webkit-text-size-adjust:100%;tab-size:4;font-family:var(--default-font-family, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\");font-feature-settings:var(--default-font-feature-settings, normal);font-variation-settings:var(--default-font-variation-settings, normal);-webkit-tap-highlight-color:transparent}}@layer utilities{.font-\\[Arial\\,Helvetica\\,sans-serif\\]{font-family:Arial,Helvetica,sans-serif}}@property --tw-space-y-reverse{syntax:\"*\";inherits:false;initial-value:0;}@property --tw-border-style{syntax:\"*\";inherits:false;initial-value:solid;}@property --tw-leading{syntax:\"*\";inherits:false;}@property --tw-font-weight{syntax:\"*\";inherits:false;}@property --tw-tracking{syntax:\"*\";inherits:false;}@property --tw-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-shadow-color{syntax:\"*\";inherits:false;}@property --tw-shadow-alpha{syntax:\"<percentage>\";inherits:false;initial-value:100%;}@property --tw-inset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-inset-shadow-color{syntax:\"*\";inherits:false;}@property --tw-inset-shadow-alpha{syntax:\"<percentage>\";inherits:false;initial-value:100%;}@property --tw-ring-color{syntax:\"*\";inherits:false;}@property --tw-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-inset-ring-color{syntax:\"*\";inherits:false;}@property --tw-inset-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-ring-inset{syntax:\"*\";inherits:false;}@property --tw-ring-offset-width{syntax:\"<length>\";inherits:false;initial-value:0px;}@property --tw-ring-offset-color{syntax:\"*\";inherits:false;initial-value:#fff;}@property --tw-ring-offset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@layer properties{@supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))){*,:before,:after{--tw-space-y-reverse:0;--tw-border-style:solid;--tw-leading:initial;--tw-font-weight:initial;--tw-tracking:initial;--tw-shadow:0 0 #0000;--tw-shadow-color:initial;--tw-shadow-alpha:100%;--tw-inset-shadow:0 0 #0000;--tw-inset-shadow-color:initial;--tw-inset-shadow-alpha:100%;--tw-ring-color:initial;--tw-ring-shadow:0 0 #0000;--tw-inset-ring-color:initial;--tw-inset-ring-shadow:0 0 #0000;--tw-ring-inset:initial;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-offset-shadow:0 0 #0000}}}</style><link rel=\"stylesheet\" href=\"styles-UAMGZI6B.css\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"styles-UAMGZI6B.css\"></noscript></head> <body class=\"font-[Arial,Helvetica,sans-serif]\"> <app-root></app-root> <link rel=\"modulepreload\" href=\"chunk-UJPIONZB.js\"><link rel=\"modulepreload\" href=\"chunk-RB5XSSOI.js\"><script src=\"main-WH7NIWFE.js\" type=\"module\"></script></body> </html>",
+      "text": "<!doctype html> <html lang=\"en\" data-beasties-container> <head> <meta charset=\"utf-8\"> <title>Temporarily unavailable | H&amp;R Block</title> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <style>@layer properties;@layer theme,base,primeng,components,utilities;@layer theme,base,components,utilities;@layer theme{:root{--font-sans:-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\";--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace;--color-red-700:oklch(50.5% .213 27.518);--color-white:#fff;--spacing:.25rem;--text-sm:.875rem;--text-sm--line-height:calc(1.25 / .875);--text-base:1rem;--text-base--line-height:1.5 ;--text-lg:1.125rem;--text-lg--line-height:calc(1.75 / 1.125);--text-3xl:1.875rem;--text-3xl--line-height:1.2 ;--text-5xl:3rem;--text-5xl--line-height:1;--font-weight-normal:400;--font-weight-bold:700;--tracking-tight:-.025em;--leading-tight:1.25;--leading-snug:1.375;--leading-normal:1.5;--leading-relaxed:1.625;--radius-md:.375rem;--radius-lg:.5rem;--radius-xl:.75rem;--default-font-family:var(--font-sans);--default-mono-font-family:var(--font-mono)}}@layer base{*,:after,:before{box-sizing:border-box;margin:0;padding:0;border:0 solid}html{line-height:1.5;-webkit-text-size-adjust:100%;tab-size:4;font-family:var(--default-font-family, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\");font-feature-settings:var(--default-font-feature-settings, normal);font-variation-settings:var(--default-font-variation-settings, normal);-webkit-tap-highlight-color:transparent}}@layer utilities{.font-\\[Arial\\,Helvetica\\,sans-serif\\]{font-family:Arial,Helvetica,sans-serif}}@property --tw-space-y-reverse{syntax:\"*\";inherits:false;initial-value:0;}@property --tw-border-style{syntax:\"*\";inherits:false;initial-value:solid;}@property --tw-leading{syntax:\"*\";inherits:false;}@property --tw-font-weight{syntax:\"*\";inherits:false;}@property --tw-tracking{syntax:\"*\";inherits:false;}@property --tw-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-shadow-color{syntax:\"*\";inherits:false;}@property --tw-shadow-alpha{syntax:\"<percentage>\";inherits:false;initial-value:100%;}@property --tw-inset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-inset-shadow-color{syntax:\"*\";inherits:false;}@property --tw-inset-shadow-alpha{syntax:\"<percentage>\";inherits:false;initial-value:100%;}@property --tw-ring-color{syntax:\"*\";inherits:false;}@property --tw-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-inset-ring-color{syntax:\"*\";inherits:false;}@property --tw-inset-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-ring-inset{syntax:\"*\";inherits:false;}@property --tw-ring-offset-width{syntax:\"<length>\";inherits:false;initial-value:0px;}@property --tw-ring-offset-color{syntax:\"*\";inherits:false;initial-value:#fff;}@property --tw-ring-offset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@layer properties{@supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))){*,:before,:after{--tw-space-y-reverse:0;--tw-border-style:solid;--tw-leading:initial;--tw-font-weight:initial;--tw-tracking:initial;--tw-shadow:0 0 #0000;--tw-shadow-color:initial;--tw-shadow-alpha:100%;--tw-inset-shadow:0 0 #0000;--tw-inset-shadow-color:initial;--tw-inset-shadow-alpha:100%;--tw-ring-color:initial;--tw-ring-shadow:0 0 #0000;--tw-inset-ring-color:initial;--tw-inset-ring-shadow:0 0 #0000;--tw-ring-inset:initial;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-offset-shadow:0 0 #0000}}}</style><link rel=\"stylesheet\" href=\"styles-BXHNWP64.css\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"styles-BXHNWP64.css\"></noscript></head> <body class=\"font-[Arial,Helvetica,sans-serif]\"> <app-root></app-root> <link rel=\"modulepreload\" href=\"chunk-DHANCWYL.js\"><link rel=\"modulepreload\" href=\"chunk-ZX57IO42.js\"><script src=\"main-RY7CRQYE.js\" type=\"module\"></script></body> </html>",
       "verdicts": {
         "/": {
           "open-jobs-data-liveness": {
@@ -2812,51 +2829,15 @@
         "/jobs/search?ss=1&searchKeyword=devops&in_iframe=1"
       ],
       "why": "comparison: an iCIMS site that reads",
-      "status": 504,
-      "finalUrl": "https://careers-libertymutual.icims.com/robots.txt",
-      "text": "",
-      "verdicts": {
-        "/jobs/search?ss=1&searchKeyword=devops&in_iframe=1": {
-          "open-jobs-data-liveness": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "*": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "Claude-User": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "ClaudeBot": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "anthropic-ai": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          },
-          "Googlebot": {
-            "allowed": true,
-            "rule": null,
-            "group": "none"
-          }
-        }
-      }
+      "error": "TypeError: fetch failed"
     }
   ],
   "counts": {
     "robots_unavailable": 1,
-    "live": 21,
-    "blocked": 12,
+    "live": 26,
+    "blocked": 10,
     "closed_text": 2,
-    "unclear": 4
+    "unclear": 1
   },
-  "seconds": 623
+  "seconds": 511
 }
