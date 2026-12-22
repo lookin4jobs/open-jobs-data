@@ -1,5 +1,5 @@
 {
-  "cursor": 18,
+  "cursor": 24,
   "tenants": {
     "Allstate": {
       "lastTriedAt": "2026-12-17T15:53:27.224Z",
@@ -74,6 +74,31 @@
     },
     "Cisco": {
       "lastTriedAt": "2026-12-21T13:21:37.129Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Experity": {
+      "lastTriedAt": "2026-12-22T00:21:40.904Z",
+      "lastOutcome": "ok",
+      "lastReadAt": "2026-12-22T00:21:40.904Z"
+    },
+    "Federal Reserve System": {
+      "lastTriedAt": "2026-12-22T00:21:40.904Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
+    },
+    "Equifax": {
+      "lastTriedAt": "2026-12-22T00:21:40.904Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Deckers Brands": {
+      "lastTriedAt": "2026-12-22T00:21:40.904Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Ferguson": {
+      "lastTriedAt": "2026-12-22T00:21:40.904Z",
+      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "Elevance Health": {
+      "lastTriedAt": "2026-12-22T00:21:40.904Z",
       "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
     }
   },
@@ -217,6 +242,46 @@
       ],
       "ok": 0,
       "first429": "CDW"
+    },
+    {
+      "at": "2026-12-22T00:21:40.904Z",
+      "plan": "B: 6 tenants a run, 20s apart",
+      "perRun": 6,
+      "gapMs": 20000,
+      "tried": [
+        {
+          "company": "Experity",
+          "status": "ok",
+          "jobs": 23
+        },
+        {
+          "company": "Federal Reserve System",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        },
+        {
+          "company": "Equifax",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        },
+        {
+          "company": "Deckers Brands",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        },
+        {
+          "company": "Ferguson",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        },
+        {
+          "company": "Elevance Health",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        }
+      ],
+      "ok": 1,
+      "first429": "Federal Reserve System"
     }
   ]
 }
