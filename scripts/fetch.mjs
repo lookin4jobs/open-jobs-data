@@ -235,25 +235,39 @@ const WORKDAY_PAUSE_UNTIL = process.env.WORKDAY_PAUSE_UNTIL ?? '2026-12-16';
 // a long pause between tenants, and the paged search only when a site has no
 // sitemap at all (404). Any 429 trips the breaker for the rest of the pass.
 const WORKDAY_SITEMAP_GAP_MS = 8000;
-// Workday rotation trial (Kevin, 12/16/2026). The first night after the pause
-// (12/16) read Alteryx, then CDW answered HTTP 429 and the breaker skipped the
-// other 60 tenants. For about two and a half weeks the feed reads only a few
-// tenants a run, in rotation, and tries a different batch size and spacing in
-// each window, so the results show which permutation Workday tolerates best.
-// Tenants not read in a run keep their last read jobs (marked carriedFrom), so
-// the company stays in the snapshot and new and gone postings still work out
-// once its turn comes. data/workday-rotation.json keeps the cursor and every
-// run's outcome. Set WORKDAY_ROTATION=0 to read every tenant as before.
-const WORKDAY_TRIAL = [
-  { from: '2026-12-17', to: '2026-12-20', name: 'A: 3 tenants a run, 30s apart', perRun: 3, gapMs: 30000 },
-  { from: '2026-12-21', to: '2026-12-24', name: 'B: 6 tenants a run, 20s apart', perRun: 6, gapMs: 20000 },
-  { from: '2026-12-25', to: '2026-12-28', name: 'C: 2 tenants a run, 90s apart', perRun: 2, gapMs: 90000 },
-  { from: '2026-12-29', to: '2027-01-03', name: 'D: 10 tenants a run, 12s apart', perRun: 10, gapMs: 12000 },
-];
-const WORKDAY_AFTER_TRIAL = { name: 'after the trial: 3 tenants a run, 30s apart (until a permutation is chosen)', perRun: 3, gapMs: 30000 };
-function workdayPlanFor(day) {
-  if (process.env.WORKDAY_ROTATION === '0') return null;
-  return WORKDAY_TRIAL.find((p) => day >= p.from && day <= p.to) ?? (day > WORKDAY_TRIAL[WORKDAY_TRIAL.length - 1].to ? WORKDAY_AFTER_TRIAL : null);
+// Workday daily plan (Kevin, 12/21/2026). It replaces the rotation trial of
+// 12/16, ended early after three independent reviews of its results: in nine
+// runs since 12/08 the first request was usually answered and the second was
+// refused every time, whatever the spacing, and wd1 and wd5 sites refused far
+// more often than the others. So each run reads at most two tenants, 30
+// seconds apart: one on the shards that answer, then one on wd1 or wd5. The
+// priority names go first, and every fifth run gives the second read to the
+// other wd1 and wd5 tenants. Any refusal ends Workday for the run, and three
+// refused runs in a row rest wd1 and wd5 for a week. One batch per refresh
+// only: extra runs are never used to get more reads. Tenants not read keep
+// their last read jobs (marked carriedFrom). data/workday-rotation.json keeps
+// the record. Set WORKDAY_ROTATION=0 to read every tenant as before.
+const WORKDAY_PLAN = { name: 'daily: one open-shard tenant, then one wd1 or wd5 tenant, 30s apart, priority first', gapMs: 30000 };
+const WORKDAY_STRICT_SHARDS = ['wd1', 'wd5'];
+const WORKDAY_PRIORITY = ['Centene', 'Humana', 'The Cigna Group', 'CVS Health', 'CrowdStrike', 'CareSource', 'WellSky',
+  'Blue Cross and Blue Shield of Kansas City', 'CDW', 'Elevance Health', 'McKesson', 'Teladoc Health'];
+const WORKDAY_MIN_HOURS = 5; // a run dispatched by hand soon after another reads no Workday
+const WORKDAY_REST_AFTER = 3;
+const WORKDAY_REST_DAYS = 7;
+const workdayStrict = (c) => WORKDAY_STRICT_SHARDS.includes(c.workday?.shard);
+function pickWorkday(all, state, now = Date.now()) {
+  const last = Date.parse((state.runs ?? []).at(-1)?.at ?? '') || 0;
+  if (now - last < WORKDAY_MIN_HOURS * 3600000) return [];
+  // Skipped turns are not tries: before 12/21 they were stamped like one.
+  const tried = (c) => { const t = state.tenants?.[c.name]; return !t || /breaker open/.test(t.lastOutcome ?? '') ? '' : t.lastTriedAt ?? ''; };
+  const rank = (c) => { const i = WORKDAY_PRIORITY.indexOf(c.name); return i < 0 ? WORKDAY_PRIORITY.length : i; };
+  const oldest = (list) => [...list].sort((a, b) => tried(a).localeCompare(tried(b)) || rank(a) - rank(b) || a.name.localeCompare(b.name))[0];
+  const strictAll = all.filter(workdayStrict);
+  const wanted = strictAll.filter((c) => WORKDAY_PRIORITY.includes(c.name));
+  const others = strictAll.filter((c) => !WORKDAY_PRIORITY.includes(c.name));
+  const pool = (state.strict?.turns ?? 0) % 5 === 4 && others.length ? others : wanted.length ? wanted : others;
+  const resting = Date.parse(state.strict?.restUntil ?? '') > now;
+  return [oldest(all.filter((c) => !workdayStrict(c))), resting ? undefined : oldest(pool)].filter(Boolean);
 }
 let workdayGapMs = WORKDAY_SITEMAP_GAP_MS;
 function slugWords(s) {
@@ -263,6 +277,7 @@ async function workdaySitemapJobs(company, origin, site, searches, reqOpts) {
   const headers = { ...reqOpts.headers, Accept: 'application/xml,text/xml,*/*' };
   const read = async (url) => {
     const r = await fetchWithRetryText(url, { retry403: true, maxRetries: 0, headers });
+    if (r.status === 403) throw new Error('HTTP 403'); // a refusal, like 429
     if (r.notFound) return r.status === 404 ? { missing: true } : null;
     return r.text;
   };
@@ -468,7 +483,7 @@ const platforms = {
         // A refused or broken sitemap is reported as an error. Falling back to
         // the paged search here would send far more requests to a site that is
         // already refusing us.
-        if (/429/.test(String(err?.message))) workday429Streak = WORKDAY_429_TRIP;
+        if (/429|403/.test(String(err?.message))) workday429Streak = WORKDAY_429_TRIP;
         throw new Error(`sitemap: ${err?.message ?? err}`);
       });
       if (viaSitemap) return viaSitemap;
@@ -914,6 +929,50 @@ async function readPreviousSummary() {
   }
 }
 
+// Moved-board search (Kevin, 12/21/2026). A board that reads not-found, or
+// answers but lists no jobs, often means the company changed job platform. A
+// few such companies a run are looked up by name on the other board platforms.
+// Finds are candidates for a person to confirm (another company can own the
+// same slug): companies.json is never changed here. Each company is looked up
+// again after two weeks. The record is data/moved-boards.json.
+const MOVED_PER_RUN = 4;
+const MOVED_RECHECK_DAYS = 14;
+const MOVED_PLATFORMS = ['greenhouse', 'lever', 'ashby', 'workable', 'recruitee', 'rippling'];
+async function findMovedBoards(companies, statuses) {
+  const FILE = path.join(ROOT, 'data', 'moved-boards.json');
+  let state = {};
+  try { state = JSON.parse(await readFile(FILE, 'utf8')); } catch { /* first run */ }
+  try {
+    const missing = new Map(statuses.filter((s) => MOVED_PLATFORMS.concat('smartrecruiters').includes(s.platform)
+      && ((s.status === 'not-found' && s.httpStatus !== 403) || (s.status === 'ok' && !s.jobs))).map((s) => [s.company, s.status === 'ok' ? 'empty' : 'not-found']));
+    for (const name of Object.keys(state)) if (!missing.has(name)) delete state[name]; // fixed, or listing jobs again
+    const due = companies.filter((c) => missing.has(c.name) && !(Date.now() - Date.parse(state[c.name]?.checkedAt ?? '') < MOVED_RECHECK_DAYS * 86400000))
+      .sort((a, b) => (missing.get(a.name) === 'empty') - (missing.get(b.name) === 'empty') || (state[a.name]?.checkedAt ?? '').localeCompare(state[b.name]?.checkedAt ?? ''))
+      .slice(0, MOVED_PER_RUN);
+    for (const c of due) {
+      const words = c.name.toLowerCase().replace(/\(.*?\)/g, ' ').replace(/\.(com|ai|io)\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().split(' ');
+      const slugs = [...new Set([String(c.slug ?? '').toLowerCase(), words.join(''), words.join('-')].filter((s) => s.length > 2))];
+      const found = [];
+      for (const platform of MOVED_PLATFORMS) {
+        for (const slug of slugs) {
+          if (platform === c.platform && slug === String(c.slug ?? '').toLowerCase()) continue;
+          await sleep(500);
+          try {
+            const r = await platforms[platform]({ name: c.name, platform, slug });
+            if (!r.notFound && r.jobs?.length) { found.push({ platform, slug, jobs: r.jobs.length, sample: r.jobs[0].title, sampleUrl: r.jobs[0].applyUrl }); break; }
+          } catch { /* a refused or failed lookup is simply no find */ }
+        }
+      }
+      state[c.name] = { from: `${c.platform} ${c.slug}`, reason: missing.get(c.name), checkedAt: nowIso(), found };
+      console.log(`Moved-board search, ${c.name}: ${found.map((f) => `${f.platform} ${f.slug} (${f.jobs})`).join(', ') || 'nothing found'}`);
+    }
+    await writeFile(FILE, JSON.stringify(state, null, 2) + '\n');
+  } catch (err) {
+    console.error('Moved-board search failed:', err.message);
+  }
+  return Object.entries(state).filter(([, v]) => v.found?.length).map(([company, v]) => ({ company, ...v }));
+}
+
 async function main() {
   const companiesRaw = await readFile(path.join(ROOT, 'companies.json'), 'utf8');
   const companies = JSON.parse(companiesRaw);
@@ -979,18 +1038,17 @@ async function main() {
     return;
   }
 
-  // Workday rotation trial (12/16/2026), see WORKDAY_TRIAL.
+  // Workday daily plan (12/21/2026), see WORKDAY_PLAN.
   const WD_STATE = path.join(ROOT, 'data', 'workday-rotation.json');
   let wdState = { cursor: 0, tenants: {}, runs: [] };
   try { wdState = { ...wdState, ...JSON.parse(await readFile(WD_STATE, 'utf8')) }; } catch { /* first run */ }
-  const wdPlan = workdayPlanFor(new Date().toISOString().slice(0, 10));
+  const wdPlan = process.env.WORKDAY_ROTATION === '0' ? null : WORKDAY_PLAN;
   const wdAll = companies.filter((c) => c.platform === 'workday').sort((a, b) => a.name.localeCompare(b.name));
   let wdPick = new Set(wdAll);
   if (wdPlan && wdAll.length) {
-    const start = (wdState.cursor || 0) % wdAll.length;
-    wdPick = new Set([...wdAll.slice(start), ...wdAll.slice(0, start)].slice(0, wdPlan.perRun));
+    wdPick = new Set(pickWorkday(wdAll, wdState));
     workdayGapMs = wdPlan.gapMs;
-    console.log(`Workday rotation, plan ${wdPlan.name}: ${[...wdPick].map((c) => c.name).join(', ')}`);
+    console.log(`Workday ${wdPlan.name}: ${[...wdPick].map((c) => c.name).join(', ') || 'none this run'}`);
   }
   // Carried jobs older than WORKDAY_CARRY_MAX_DAYS are dropped, so a tenant that keeps
   // failing (or left Workday) does not keep closed postings in jobs.json for good.
@@ -1021,7 +1079,7 @@ async function main() {
   // the pass costs the least. Other platforms keep their order.
   const WORKDAY_LAST = ['intel', 'salesforce', 'adobe'];
   const wdWeight = (c) =>
-    c.platform !== 'workday' ? 0 : WORKDAY_LAST.includes(c.name.toLowerCase()) ? 100 : (c.workday?.searchTexts?.length ?? 0);
+    c.platform !== 'workday' ? 0 : wdPlan ? (workdayStrict(c) ? 200 : 100) : WORKDAY_LAST.includes(c.name.toLowerCase()) ? 100 : (c.workday?.searchTexts?.length ?? 0);
   companies.sort((a, b) => wdWeight(a) - wdWeight(b));
   const firstPass = await mapWithConcurrency(companies, CONCURRENCY, (company) => runOneOrCarry(company, 1));
   const outcome = new Map(companies.map((c, i) => [c, firstPass[i]]));
@@ -1058,15 +1116,23 @@ async function main() {
   for (const c of companies) perCompanyStatus.push(outcome.get(c).entry);
   const results = companies.map((c) => outcome.get(c).jobs);
   let workdayTrial = null;
-  if (wdPlan && wdAll.length) {
+  if (wdPlan && wdPick.size) {
     const at = nowIso();
     const tried = companies.filter((c) => c.platform === 'workday' && wdPick.has(c)).map((c) => ({ company: c.name, status: outcome.get(c).entry.status, jobs: outcome.get(c).entry.status === 'ok' ? outcome.get(c).jobs.length : 0 }));
-    for (const t of tried) {
+    const asked = tried.filter((t) => !/breaker open/.test(t.status)); // a skipped tenant keeps its turn
+    for (const t of asked) {
       const prev = wdState.tenants[t.company] ?? {};
       wdState.tenants[t.company] = { ...prev, lastTriedAt: at, lastOutcome: t.status, ...(t.status === 'ok' ? { lastReadAt: at } : {}) };
     }
-    wdState.cursor = ((wdState.cursor || 0) + wdPick.size) % wdAll.length;
-    workdayTrial = { plan: wdPlan.name, perRun: wdPlan.perRun, gapMs: wdPlan.gapMs, tried, ok: tried.filter((t) => t.status === 'ok').length, first429: tried.find((t) => /429/.test(t.status) && !/breaker open/.test(t.status))?.company ?? null };
+    const strictAsked = asked.find((t) => wdAll.some((c) => c.name === t.company && workdayStrict(c)));
+    if (strictAsked) {
+      const st = { turns: 0, refused: 0, ...(wdState.strict ?? {}) };
+      st.turns += 1;
+      st.refused = /429|403/.test(strictAsked.status) ? st.refused + 1 : 0;
+      st.restUntil = st.refused >= WORKDAY_REST_AFTER ? new Date(Date.now() + WORKDAY_REST_DAYS * 86400000).toISOString() : null;
+      wdState.strict = st;
+    }
+    workdayTrial = { plan: wdPlan.name, perRun: wdPick.size, gapMs: wdPlan.gapMs, tried, ok: tried.filter((t) => t.status === 'ok').length, first429: tried.find((t) => /429/.test(t.status) && !/breaker open/.test(t.status))?.company ?? null };
     wdState.runs = [...(wdState.runs ?? []), { at, ...workdayTrial }].slice(-90);
     await writeFile(WD_STATE, JSON.stringify(wdState, null, 2) + '\n');
   }
@@ -1153,7 +1219,10 @@ async function main() {
     byCompany[job.company] = (byCompany[job.company] ?? 0) + 1;
   }
 
+  const movedBoards = await findMovedBoards(companies, perCompanyStatus);
+
   const summary = {
+    movedBoards,
     generatedAt: nowIso(),
     total: allJobs.length,
     byPlatform,
@@ -1162,7 +1231,7 @@ async function main() {
     companiesOk: perCompanyStatus.filter((s) => s.status === 'ok').length,
     companiesPartial: perCompanyStatus.filter((s) => s.status === 'partial').length,
     companiesFailed: perCompanyStatus.filter((s) => s.status !== 'ok' && s.status !== 'partial' && s.status !== 'carried').length,
-    // Workday rotation trial (12/16/2026): tenants not read this run, and the run's trial result.
+    // Workday daily plan (12/21/2026): tenants not read this run, and what the read tenants answered.
     companiesCarried: perCompanyStatus.filter((s) => s.status === 'carried').length,
     workdayTrial,
     elapsedMs,

@@ -69,9 +69,9 @@ function matchKind(job) {
 // ---------------------------------------------------------------------------
 // HTTP
 // ---------------------------------------------------------------------------
-async function getJson(url, headers = {}, retry403 = false) {
+async function getJson(url, headers = {}, retry403 = false, maxRetries = MAX_RETRIES) {
   let status = null;
-  for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
+  for (let attempt = 0; attempt <= maxRetries; attempt++) {
     const controller = new AbortController();
     const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS);
     try {
@@ -91,7 +91,7 @@ async function getJson(url, headers = {}, retry403 = false) {
       }
     } catch (err) {
       clearTimeout(timer);
-      if (attempt < MAX_RETRIES) await sleep((status === 403 ? 5000 : 800) * 2 ** attempt);
+      if (attempt < maxRetries) await sleep((status === 403 ? 5000 : 800) * 2 ** attempt);
       else return { status: status ?? `error: ${err.message}` };
     }
   }
@@ -241,7 +241,7 @@ const readers = {
     if (!tenant) return { detailStatus: 'bad-config' };
     const origin = `https://${tenant}.${shard}.myworkdayjobs.com`;
     const { data, status } = await getJson(`${origin}/wday/cxs/${tenant}/${site}${job.jobId}`,
-      { 'Accept-Language': 'en-US', Origin: origin, Referer: `${origin}/${site}` }, true);
+      { 'Accept-Language': 'en-US', Origin: origin, Referer: `${origin}/${site}` }, true, 0);
     await sleep(WORKDAY_DELAY_MS);
     const p = data?.jobPostingInfo;
     if (!p) return { detailStatus: `http ${status}` };
@@ -387,6 +387,7 @@ async function main() {
   // are read on later nights.
   let sitemapChain = Promise.resolve();
   const sitemapRefused = new Set();
+  const workdayRefused = new Set();
   const SITEMAP_GAP_MS = 4000;
   async function readOne(rec) {
     const co = byName.get(rec.company);
@@ -394,7 +395,7 @@ async function main() {
     if (!reader) return { ...rec, detailStatus: 'no reader for this platform' };
     try {
       const run = () => reader(rec, co);
-      const host = rec.platform === 'sitemap' ? (() => { try { return new URL(rec.applyUrl).host; } catch { return ''; } })() : '';
+      const host = rec.platform === 'sitemap' || rec.platform === 'workday' ? (() => { try { return new URL(rec.applyUrl).host; } catch { return ''; } })() : '';
       const runSitemap = async () => {
         if (sitemapRefused.has(host)) return { detailStatus: 'skipped: host refused a read earlier this run' };
         await sleep(SITEMAP_GAP_MS);
@@ -402,7 +403,14 @@ async function main() {
         if (/^http (403|429)/.test(d.detailStatus || '')) sitemapRefused.add(host);
         return d;
       };
-      const detail = rec.platform === 'workday' ? await (workdayChain = workdayChain.then(run, run))
+      // Workday (12/21/2026): a refused read is not retried, and that tenant is left alone for the rest of the run.
+      const runWorkday = async () => {
+        if (workdayRefused.has(host)) return { detailStatus: 'skipped: host refused a read earlier this run' };
+        const d = await run();
+        if (/^http (403|429)/.test(d.detailStatus || '')) workdayRefused.add(host);
+        return d;
+      };
+      const detail = rec.platform === 'workday' ? await (workdayChain = workdayChain.then(runWorkday, runWorkday))
         : rec.platform === 'sitemap' ? await (sitemapChain = sitemapChain.then(runSitemap, runSitemap)) : await run();
       const text = detail.description || '';
       const pay = detail.pay ?? null;
