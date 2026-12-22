@@ -100,6 +100,10 @@
     "Elevance Health": {
       "lastTriedAt": "2026-12-22T00:21:40.904Z",
       "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+    },
+    "McKesson": {
+      "lastTriedAt": "2026-12-22T09:10:41.661Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
     }
   },
   "runs": [
@@ -282,6 +286,26 @@
       ],
       "ok": 1,
       "first429": "Federal Reserve System"
+    },
+    {
+      "at": "2026-12-22T09:10:41.661Z",
+      "plan": "daily: one open-shard tenant, then one wd1 or wd5 tenant, 30s apart, priority first",
+      "perRun": 2,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "McKesson",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        },
+        {
+          "company": "Centene",
+          "status": "error: HTTP 429 (skipped: Workday rate limit breaker open)",
+          "jobs": 0
+        }
+      ],
+      "ok": 0,
+      "first429": "McKesson"
     }
   ]
 }
