@@ -1146,7 +1146,7 @@
   },
   {
     "name": "Speechmatics",
-    "platform": "greenhouse",
+    "platform": "ashby",
     "slug": "speechmatics"
   },
   {
@@ -3468,7 +3468,7 @@
   },
   {
     "name": "Fluxx",
-    "platform": "greenhouse",
+    "platform": "rippling",
     "slug": "fluxx"
   },
   {
@@ -3503,7 +3503,7 @@
   },
   {
     "name": "Defense Unicorns",
-    "platform": "greenhouse",
+    "platform": "ashby",
     "slug": "defenseunicorns"
   },
   {
@@ -3851,5 +3851,15 @@
         "support engineering"
       ]
     }
+  },
+  {
+    "name": "Pivotal Health",
+    "platform": "ashby",
+    "slug": "pivotal-health"
+  },
+  {
+    "name": "Anaconda",
+    "platform": "rippling",
+    "slug": "anaconda"
   }
 ]
