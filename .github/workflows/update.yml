@@ -44,10 +44,11 @@ concurrency:
 jobs:
   # Decides whether a scheduled run should refresh. Manual runs always go
   # ahead. A scheduled run skips (update and liveness) when data/summary.json
-  # on the branch was generated after the most recent 12:00 UTC, the start of
-  # the cycle that feeds the owner's 7am Central check (12:00 or 13:00 UTC).
-  # So the first slot after 12:00 UTC refreshes, however late GitHub starts
-  # it, and later slots in the same cycle skip.
+  # on the branch was generated after the most recent 06:00 UTC. GitHub starts
+  # the evening slots around 08:00 and 11:00 UTC, so the first of them now
+  # refreshes in time for the owner's 6:46am Central check (11:46 or 12:46
+  # UTC), and later slots in the same cycle skip. The old 12:00 UTC cutoff made
+  # those two skip, so every refresh 12/11 to 12/21 landed after the check.
   gate:
     runs-on: ubuntu-24.04
     timeout-minutes: 5
@@ -69,7 +70,7 @@ jobs:
               let gen = '';
               try { gen = String(require('./data/summary.json').generatedAt || ''); } catch (e) {}
               const now = new Date();
-              const cut = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 12));
+              const cut = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), 6));
               if (now < cut) cut.setUTCDate(cut.getUTCDate() - 1);
               const t = Date.parse(gen);
               console.error('summary generatedAt: ' + (gen || 'none') + ', cycle start (UTC): ' + cut.toISOString());

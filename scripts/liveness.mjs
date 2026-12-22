@@ -89,6 +89,8 @@ const CLOSED_PATTERNS = [
   /sorry,? (?:this|the) (?:job|position|posting)[^.]{0,40}(?:removed|closed|filled|unavailable|no longer)/i,
   /applications? (?:for this (?:job|position|role) )?(?:are|is) (?:now )?closed/i,
   /the (?:job|position|posting) you are looking for (?:may have|has) (?:been )?closed/i,
+  // Workday's answer for a removed req, served with HTTP 200 (12/21/2026).
+  /the page you are looking for (?:doesn.?t|does not) exist/i,
 ];
 const CHALLENGE_TEXT = [
   /just a moment\.\.\./i, /attention required/i, /verify (?:that )?you are (?:a )?human/i,
@@ -310,6 +312,10 @@ async function loadPage(browser, t, want) {
 
 // A heading that reads like a page or board name, not a job title.
 const GENERIC_HEADING = /^(?:careers?|jobs?|job search|search jobs|open (?:roles|positions)|current openings|join us|page not found|not found|error|oops)\b/i;
+// A site name or cookie banner is not a job title either. "Alkami Careers", "ICF Jobs" and the
+// CrowdStrike cookie notice were saved as retitles, and then read live every night (12/21/2026).
+const NOT_A_TITLE = /\bcookies?\b|\b(?:careers?|jobs|job listings|job openings)$/i;
+const usableTitle = s => { const t = clip(s, 200); return t.length >= 6 && t.length < 120 && !GENERIC_HEADING.test(t) && !NOT_A_TITLE.test(t) && !ERROR_HEADING.test(t); };
 const ERROR_HEADING = /page you (?:are|were) looking for|doesn.?t exist|does not exist|no longer|not found|something went wrong|unavailable|expired/i;
 
 function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, h1, retried }) {
@@ -343,22 +349,26 @@ function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, 
     return { ...out, outcome: 'redirected', evidence: clip(`landed on ${finalUrl}`) };
   }
 
-  if (CHALLENGE_HTML.some(r => r.test(html)) && !norm(text).includes(want)) {
+  // A posting whose own JobPosting title is in the visible text has rendered, so
+  // an apply form's CAPTCHA script is not a block (Ashby, JazzHR, 12/21/2026).
+  const rendered = jsonLd && usableTitle(jsonLd.title) && norm(text).includes(norm(jsonLd.title));
+  if (CHALLENGE_HTML.some(r => r.test(html)) && !norm(text).includes(want) && !rendered) {
     return { ...out, outcome: 'blocked', evidence: clip(`HTTP ${status} ${pageTitle} ${text.slice(0, 120)}`) };
   }
 
-  if (jsonLd && jsonLd.validThrough && Date.parse(jsonLd.validThrough) < Date.now()) {
+  // A bare date counts as open through the end of that day in US time zones (12/21/2026).
+  if (jsonLd && jsonLd.validThrough && Date.parse(jsonLd.validThrough) + (/^\d{4}-\d{2}-\d{2}$/.test(jsonLd.validThrough) ? 36 * 3600000 : 0) < Date.now()) {
     return { ...out, outcome: 'closed_text', evidence: `JobPosting validThrough ${jsonLd.validThrough} is past` };
   }
-  if (want && norm(text).includes(want)) {
+  if (want && usableTitle(base.title) && norm(text).includes(want)) {
     return { ...out, outcome: 'live', evidence: `title "${clip(base.title, 80)}" shown on the page` };
   }
   const landedElsewhere = new URL(finalUrl).host !== u.host || new URL(finalUrl).pathname !== u.pathname;
   if (landedElsewhere) return { ...out, outcome: 'redirected', evidence: clip(`landed on ${finalUrl}`) };
   // Same URL, no closed wording, a job title on the page that is not the one
   // on file: the employer retitled the posting (11/2026).
-  const heading = (jsonLd && jsonLd.title) || h1;
-  if (heading && heading.length >= 6 && !GENERIC_HEADING.test(heading) && !ERROR_HEADING.test(heading) && norm(heading) !== want && norm(text).includes(norm(heading))) {
+  const heading = ((jsonLd && jsonLd.title) || h1 || '').replace(/&amp;/g, '&');
+  if (usableTitle(heading) && norm(heading) !== want && norm(text).includes(norm(heading))) {
     return { ...out, outcome: 'retitled', newTitle: heading, evidence: clip(`page title now "${heading}"`) };
   }
   return { ...out, outcome: 'unclear', evidence: clip(`title not found; page starts: ${text.slice(0, 120)}`) };
