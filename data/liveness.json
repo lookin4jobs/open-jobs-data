@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T09:11:58.158Z",
+  "generatedAt": "2026-12-23T08:57:33.232Z",
   "runner": "github-actions",
   "results": [
     {
@@ -7,7 +7,7 @@
       "company": "Navitus Health Solutions",
       "title": "Manager, Platform Engineering and FinOps",
       "url": "https://careers-navitus.icims.com/jobs/6474/manager,-platform-engineering-and-finops/job",
-      "checkedAt": "2026-12-22T09:11:58.518Z",
+      "checkedAt": "2026-12-23T08:57:33.790Z",
       "outcome": "robots_unavailable",
       "evidence": "robots.txt TypeError: fetch failed"
     },
@@ -16,7 +16,7 @@
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
-      "checkedAt": "2026-12-22T09:12:02.641Z",
+      "checkedAt": "2026-12-23T08:57:37.950Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
       "httpStatus": 200,
@@ -31,13 +31,13 @@
       "company": "Shippo",
       "title": "closed Rippling req (control)",
       "url": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
-      "checkedAt": "2026-12-22T09:12:11.566Z",
+      "checkedAt": "2026-12-23T08:57:46.898Z",
       "captureText": true,
       "finalUrl": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
       "httpStatus": 403,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "ats.rippling.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6de00e1cb2d2aaa Performance and Security by Cloudflare Privacy",
+      "pageText": "ats.rippling.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6e629253de9b9f2 Performance and Security by Cloudflare Privacy",
       "outcome": "blocked",
       "evidence": "HTTP 403 Just a moment... ats.rippling.com Performing security verification This website uses a security service to protect against malicious bot"
     },
@@ -46,7 +46,7 @@
       "company": "Priority Technology Holdings",
       "title": "Manager, Engineering",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
-      "checkedAt": "2026-12-22T09:12:30.987Z",
+      "checkedAt": "2026-12-23T08:58:06.438Z",
       "captureText": true,
       "finalUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
       "httpStatus": 200,
@@ -61,7 +61,7 @@
       "company": "ModMed",
       "title": "Staff Cloud Engineer, ML Ops",
       "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
-      "checkedAt": "2026-12-22T09:12:37.926Z",
+      "checkedAt": "2026-12-23T08:58:15.571Z",
       "captureText": true,
       "finalUrl": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
       "httpStatus": 200,
@@ -71,7 +71,7 @@
         "datePosted": "2026-11-18",
         "validThrough": null
       },
-      "pageText": "Skip to main content By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts. Cookie Policy Decline Accept Cookies Sign In Home Page Search for Jobs Introduce Yourself Staff Cloud Engineer, ML Ops page is loaded Staff Cloud Engineer, ML Ops Apply remote type Remote US locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago job requisition id R5143 Join the Team Modernizing Medicine At ModMed, we’re not just building software—we’re reimagining the healthcare experience. Founded in 2010 by a practicing physician and a successful tech entrepreneur, we took a radically different approach: we hired doctors and taught them how to code. This \"for doctors, by doctors\" philosophy has allowed us to create an AI-enabled, specialty-specific cloud platform that places patients at the center of care. A Culture of Excellence When you join ModMed, you’re joining an award-winning team recognized for innovation and employee satisfaction. From our global headquarters in Boca Raton Florida, and extensive employee base in Hyderabad India, we are a team of 4,500+ passionate problem-solvers on a mission to increase medical practice success and improve patient outcomes: Consistently ranked as a Top Place to Work 2025 Globee Business Awards: Gold Globee for “Technology Team of the Year” 2025 Black Book Awards: Ranked #1 EHR in 11 Specialties Florida Venture Forum: Venture-Backed Company of the Year We are growing fast, thinking big, and we are just getting started. Ready to modernize medicine with us? Job Description Summary: As a Staff MLOps Engineer at Modernizing Medicine, you’ll help bridge the gap between data science, machine learning engineering, and production systems. You’ll lead efforts to establish architecture and tooling that make it fast, reliable, and secure for our developers to build, deploy, and operate AI-enabled applications at scale. You will drive core architectural patterns for model training, deployment, and lifecycle management, empowering self-service capabilities across product and platform teams. Your work will directly shape the enterprise platform driving our next generation of AI-driven clinical and operational products. What You’ll Do Architect and help build and operate a scalable developer enablement platform for deploying AI/ML models into high-throughput production applications, accelerating the end-to-end lifecycle of AI-enabled applications. Define reusable patterns for model training, feature store integration, batch/real-time inference, and pipeline orchestration using Databricks, Airflow, and cloud-native services. Ensure ML infrastructure is built on standardized IaC to ensure repeatable, multi-environment deployments across AWS accounts. Lead the evolution of serverless and containerized ML execution environments, migrating high-scale serverless pipelines (AWS Lambda) to Kubernetes (EKS) microservices where appropriate. Drive CI/CD and GitOps standards for automated model delivery, champion deployment strategies, and infrastructure-as-code automation. Design comprehensive observability and monitoring capabilities using DataDog to track model drift, latency, error rates, and system health in production. Implement LLMOps and AIOps frameworks to manage, deploy, evaluate, and monitor Large Language Models (LLMs) and generative AI solutions, leveraging MLflow for tracking, experiment management, and model registry. Partner closely with Data Science, Product Development, and Security teams to ensure models and AI applications are secure, compliant, and cost-efficient. Apply security best practices to protect sensitive data and ensure compliance. Provide technical leadership and mentorship across MLOps and engineering teams, codifying best practices in system architecture and operational excellence. What We’re Looking For 8+ years of experience in DevOps, MLOps, Software Engineering, or Cloud Architecture with proven experience delivering and operating AI/ML systems at scale. Deep expertise in Python and software engineering principles for production-grade microservices, SDKs, and data pipelines. Proven architectural experience with patterns across the full ML lifecycle: training, batch/real-time inference, model registration, and application integration. Strong proficiency with container orchestration (Kubernetes/EKS), serverless architectures (Lambda), and cloud infrastructure (AWS). Hands-on experience with ML and LLM frameworks such as MLflow, SageMaker, PyTorch, or Spark; experience with Databricks is a plus. Mastery of Infrastructure as Code (Terraform) and CI/CD/GitOps tooling. Demonstrated capability in establishing enterprise observability standards using DataDog or similar platforms. Strong leadership, communication, and cross-functional collaboration skills with a focus on developer enablement and mentoring. On-call participation may be required to support production systems. If you're excited about bringing machine learning to life through clean code, automation, and infrastructure excellence, we want to talk. ModMed Benefits Highlight: At ModMed, we believe it’s important to offer a competitive benefits package designed to meet the diverse needs of our growing workforce. Eligible Modernizers can enroll in a wide range of benefits: United States Comprehensive medical, dental, and vision benefits, including a company Health Savings Account contribution, 401(k): ModMed provides a matching contribution each payday of 50% of your contribution deferred on up to 6% of your compensation. After one year of employment with ModMed, 100% of any matching contribution you receive is yours to keep. Generous Paid Time Off and Paid Parental Leave programs, Company paid Life and Disability benefits, Flexible Spending Account, and Employee Assistance Programs, Company-sponsored Business Resource & Special Interest Groups that provide engaged and supportive communities within ModMed, Professional development opportunities, including tuition reimbursement programs and unlimited access to LinkedIn Learning, Global presence and in-person collaboration opportunities; dog-friendly HQ (US), Hybrid office-based roles and remote availability for some roles, Weekly catered breakfast and lunch, treadmill workstations, Zen, and wellness rooms within our BRIC headquarters. PHISHING SCAM WARNING: ModMed is among several companies recently made aware of a phishing scam involving imposters posing as hiring managers recruiting via email, text and social media. The imposters are creating misleading email accounts, conducting remote \"interviews,\" and making fake job offers in order to collect personal and financial information from unsuspecting individuals. Please be aware that no job offers will be made from ModMed without a formal interview process, and valid communications from our hiring team will come from our employees with a ModMed email address (first.lastname@modmed.com). Please check senders’ email addresses carefully. Additionally, ModMed will not ask you to purchase equipment or supplies as part of your onboarding process. If you are receiving communications as described above, please report them to the FTC website. Similar Jobs (5) Engineering Manager, Cloud Platform remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago Senior Software Architect remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago Software Engineering Manager remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago View All 5 Jobs Loading Follow Us Privacy Policy © 2026 Workday, Inc. All rights reserved.",
+      "pageText": "Skip to main content By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts. Cookie Policy Decline Accept Cookies Sign In Home Page Search for Jobs Introduce Yourself Staff Cloud Engineer, ML Ops page is loaded Staff Cloud Engineer, ML Ops Apply remote type Remote US locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago job requisition id R5143 Join the Team Modernizing Medicine At ModMed, we’re not just building software—we’re reimagining the healthcare experience. Founded in 2010 by a practicing physician and a successful tech entrepreneur, we took a radically different approach: we hired doctors and taught them how to code. This \"for doctors, by doctors\" philosophy has allowed us to create an AI-enabled, specialty-specific cloud platform that places patients at the center of care. A Culture of Excellence When you join ModMed, you’re joining an award-winning team recognized for innovation and employee satisfaction. From our global headquarters in Boca Raton Florida, and extensive employee base in Hyderabad India, we are a team of 4,500+ passionate problem-solvers on a mission to increase medical practice success and improve patient outcomes: Consistently ranked as a Top Place to Work 2025 Globee Business Awards: Gold Globee for “Technology Team of the Year” 2025 Black Book Awards: Ranked #1 EHR in 11 Specialties Florida Venture Forum: Venture-Backed Company of the Year We are growing fast, thinking big, and we are just getting started. Ready to modernize medicine with us? Job Description Summary: As a Staff MLOps Engineer at Modernizing Medicine, you’ll help bridge the gap between data science, machine learning engineering, and production systems. You’ll lead efforts to establish architecture and tooling that make it fast, reliable, and secure for our developers to build, deploy, and operate AI-enabled applications at scale. You will drive core architectural patterns for model training, deployment, and lifecycle management, empowering self-service capabilities across product and platform teams. Your work will directly shape the enterprise platform driving our next generation of AI-driven clinical and operational products. What You’ll Do Architect and help build and operate a scalable developer enablement platform for deploying AI/ML models into high-throughput production applications, accelerating the end-to-end lifecycle of AI-enabled applications. Define reusable patterns for model training, feature store integration, batch/real-time inference, and pipeline orchestration using Databricks, Airflow, and cloud-native services. Ensure ML infrastructure is built on standardized IaC to ensure repeatable, multi-environment deployments across AWS accounts. Lead the evolution of serverless and containerized ML execution environments, migrating high-scale serverless pipelines (AWS Lambda) to Kubernetes (EKS) microservices where appropriate. Drive CI/CD and GitOps standards for automated model delivery, champion deployment strategies, and infrastructure-as-code automation. Design comprehensive observability and monitoring capabilities using DataDog to track model drift, latency, error rates, and system health in production. Implement LLMOps and AIOps frameworks to manage, deploy, evaluate, and monitor Large Language Models (LLMs) and generative AI solutions, leveraging MLflow for tracking, experiment management, and model registry. Partner closely with Data Science, Product Development, and Security teams to ensure models and AI applications are secure, compliant, and cost-efficient. Apply security best practices to protect sensitive data and ensure compliance. Provide technical leadership and mentorship across MLOps and engineering teams, codifying best practices in system architecture and operational excellence. What We’re Looking For 8+ years of experience in DevOps, MLOps, Software Engineering, or Cloud Architecture with proven experience delivering and operating AI/ML systems at scale. Deep expertise in Python and software engineering principles for production-grade microservices, SDKs, and data pipelines. Proven architectural experience with patterns across the full ML lifecycle: training, batch/real-time inference, model registration, and application integration. Strong proficiency with container orchestration (Kubernetes/EKS), serverless architectures (Lambda), and cloud infrastructure (AWS). Hands-on experience with ML and LLM frameworks such as MLflow, SageMaker, PyTorch, or Spark; experience with Databricks is a plus. Mastery of Infrastructure as Code (Terraform) and CI/CD/GitOps tooling. Demonstrated capability in establishing enterprise observability standards using DataDog or similar platforms. Strong leadership, communication, and cross-functional collaboration skills with a focus on developer enablement and mentoring. On-call participation may be required to support production systems. If you're excited about bringing machine learning to life through clean code, automation, and infrastructure excellence, we want to talk. ModMed Benefits Highlight: At ModMed, we believe it’s important to offer a competitive benefits package designed to meet the diverse needs of our growing workforce. Eligible Modernizers can enroll in a wide range of benefits: United States Comprehensive medical, dental, and vision benefits, including a company Health Savings Account contribution, 401(k): ModMed provides a matching contribution each payday of 50% of your contribution deferred on up to 6% of your compensation. After one year of employment with ModMed, 100% of any matching contribution you receive is yours to keep. Generous Paid Time Off and Paid Parental Leave programs, Company paid Life and Disability benefits, Flexible Spending Account, and Employee Assistance Programs, Company-sponsored Business Resource & Special Interest Groups that provide engaged and supportive communities within ModMed, Professional development opportunities, including tuition reimbursement programs and unlimited access to LinkedIn Learning, Global presence and in-person collaboration opportunities; dog-friendly HQ (US), Hybrid office-based roles and remote availability for some roles, Weekly catered breakfast and lunch, treadmill workstations, Zen, and wellness rooms within our BRIC headquarters. PHISHING SCAM WARNING: ModMed is among several companies recently made aware of a phishing scam involving imposters posing as hiring managers recruiting via email, text and social media. The imposters are creating misleading email accounts, conducting remote \"interviews,\" and making fake job offers in order to collect personal and financial information from unsuspecting individuals. Please be aware that no job offers will be made from ModMed without a formal interview process, and valid communications from our hiring team will come from our employees with a ModMed email address (first.lastname@modmed.com). Please check senders’ email addresses carefully. Additionally, ModMed will not ask you to purchase equipment or supplies as part of your onboarding process. If you are receiving communications as described above, please report them to the FTC website. Similar Jobs (5) Engineering Manager, Cloud Platform remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago Software Engineering Manager remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago Senior Software Architect remote type Hybrid locations Boca Raton, FL time type Full time posted on Posted 30+ Days Ago View All 5 Jobs We are Modernizing Medicine (WAMM)! It takes more than just a great product to modernize medicine. It takes a great team. Get In Touch Introduce yourself to our recruiters and we'll get in touch if there's a role that seems like a good match. Get Started Why ModMed? The work we do makes a difference. Our web an",
       "outcome": "live",
       "evidence": "title \"Staff Cloud Engineer, ML Ops\" shown on the page"
     },
@@ -80,16 +80,12 @@
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
-      "checkedAt": "2026-12-22T09:12:44.975Z",
+      "checkedAt": "2026-12-23T08:58:22.108Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
       "httpStatus": 200,
       "pageTitle": "Senior Site Reliability Engineer - Oracle Careers",
-      "jsonLd": {
-        "title": "Senior Site Reliability Engineer",
-        "datePosted": "2026-11-24T19:11:44.000Z",
-        "validThrough": null
-      },
+      "jsonLd": null,
       "pageText": "Skip to main content. View More Jobs Senior Site Reliability Engineer United States TRENDING Job Identification 351358 Job Category Product and Research Posting Date 11/24/2026, 07:11 PM Role Individual Contributor Job Type Regular Employee Does this position require a security clearance? No Years 3 to 5+ years Applicants are required to read, write, and speak the following languages English Job Description OCI Incident Response is the first line of defense in maintaining the high availability of Oracle’s cloud. We minimize customer-impacting events by making them shorter, less frequent, and less impactful through large-scale incident management. We are at the forefront of reducing event duration by leveraging our operational experience, knowledge of best practices, and ability to develop tools that automate incident management. Description We are looking for a Senior Site Reliability Engineer to join our OCI team. This role is part of a globally distributed team responsible for detecting, triaging, and mitigating OCI service-impacting events as quickly as possible. You will be part of one of these regional teams and will be responsible for minimizing the downtime of OCI services. You will achieve this by delivering excellent major incident management and operating systems with high scalability, performance, and security that help prevent incidents from occurring. Oracle’s Cloud is state-of-the-art and constantly evolving. When issues arise, your team will respond within minutes to ensure customer impact is minimized. This role will expose you to the inner workings of OCI’s systems and organization. You will interact with and influence leaders across Oracle and drive broad, cross-organization programs aimed at iteratively improving OCI-wide service availability. We are an agile team with significant impact. If you want to be part of a fast-moving team breaking new ground, we would love to speak with you! We are looking for candidates who are flexible to work AMER shift hours (9:30 AM to 5:30 PM PST) on a rotating roster, including occasional weekends and public holidays. Career Level - IC3 Responsibilities Responsibilities: Solve complex problems related to infrastructure cloud services and automate common tasks to ensure continuous availability with minimal human intervention. Command and coordinate SMEs and service leaders to restore services as quickly as possible during major incidents, while keeping accurate and timely data on the progress of such incidents. Utilize a deep understanding of cloud computing design patterns and their dependencies to mitigate complex major incidents. Embed a methodical approach to troubleshoot large, complex, interconnected systems used in incident detection and orchestration. Document pertinent information related to incidents that aids process improvement, identifies deviations, and enables the creation of an incident knowledge base. Monitor and evaluate high-level service and infrastructure dashboards, taking action to address identified anomalies. Identify opportunities and take ownership of automation and/or continuous improvement of incident management process steps and best practices. Define and document the technical architecture of large-scale distributed systems. Understand the end-to-end configuration, technical dependencies, and overall behavioral characteristics of production services. Be responsible for the design and delivery of the mission-critical stack, with a focus on security, resiliency, scalability, and performance. Partner with development teams to define operational requirements for product roadmaps. Articulate the technical characteristics of services and technology areas, and guide development teams to engineer and add premier capabilities to the Oracle Cloud service portfolio. Act as the ultimate escalation point for complex or critical issues that have not yet been documented as Standard Operating Procedures (SOPs). Minimum Qualifications: Bachelor’s degree or higher in Computer Science or relevant work experience.. 3+ years’ experience in Site Reliability Engineering, DevOps, or System Engineering. Must have public cloud operations experience (e.g., AWS, Azure, GCP, OCI). Extensive experience with Major Incident Management in a cloud-based environment. Demonstrate clear understanding of automation and orchestration principles. Experience having worked in at least one modern object-oriented programming language. Experience with professional software engineering standard methodologies such as Agile project management, coding standards, code reviews, source control management, build processes, testing, and operations. Familiarity with infrastructure automation tools such as Chef, Ansible, Jenkins, Terraform Excellent expertise with several of following technologies: Infrastructure-as-a-Service, CI/CD systems, Docker, RESTful APIs, log analysis tools, debugging tools #LI-AH4 Qualifications Disclaimer: Certain U.S. based or U.S. customer or client-facing roles may be required to comply with applicable requirements, such as immunization/occupational health mandates, and/or drug testing requirements. Range and benefit information provided in this posting are specific to the stated locations only US: Hiring Range in USD from: $81,100 to $187,000 per annum. May be eligible for bonus and equity. Oracle maintains broad salary ranges for its roles in order to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflect Oracle's differing products, industries and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity. Oracle US offers a comprehensive benefits package which includes the following: 1. Medical, dental, and vision insurance, including expert medical opinion 2. Short term disability and long term disability 3. Life insurance and AD&D 4. Supplemental life insurance (Employee/Spouse/Child) 5. Health care and dependent care Flexible Spending Accounts 6. Pre-tax commuter and parking benefits 7. 401(k) Savings and Investment Plan with company match 8. Paid time off: Flexible Vacation is provided to all eligible employees assigned to a salaried (non-overtime eligible) position. Accrued Vacation is provided to all other employees eligible for vacation benefits. For employees working at least 35 hours per week, the vacation accrual rate is 13 days annually for the first three years of employment and 18 days annually for subsequent years of employment. Vacation accrual is prorated for employees working between 20 and 34 hours per week. Employees working fewer than 20 hours per week are not eligible for vacation. 9. 11 paid holidays 10. Paid sick leave: 72 hours of paid sick leave upon date of hire. Refreshes each calendar year. Unused balance will carry over each year up to a maximum cap of 112 hours. 11. Paid parental leave 12. Adoption assistance 13. Employee Stock Purchase Plan 14. Financial planning and group legal 15. Voluntary benefits including auto, homeowner and pet insurance The role will generally accept applications for at least three calendar days from the posting date or as long as the job remains posted. As part of Oracle's onboarding process and consistent with applicable law, US-based employees are required to complete identity verification, which involves the collection and processing of their biometric information. Accommodations to this requirement may be granted following an individualized assessment. About Us Only Oracle brings together the data, infrastructure, applications, and expertise to power everything from industry innovations to life-saving care. And with AI embedded across our products and services, we help customers turn that promise into a better future for all. Discover your potential at a company leading the way in AI and cloud solutions that impact billions of lives. True innovation starts when everyone is empowered to contribute. That’s w",
       "outcome": "live",
       "evidence": "title \"Senior Site Reliability Engineer\" shown on the page"
@@ -99,22 +95,22 @@
       "company": "Oracle",
       "title": "Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
-      "checkedAt": "2026-12-22T09:12:53.041Z",
+      "checkedAt": "2026-12-23T08:58:30.212Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/350843/",
       "httpStatus": 200,
-      "pageTitle": "Principal Site Reliability Engineer - Oracle Health - Oracle Careers",
+      "pageTitle": "Oracle Careers",
       "jsonLd": null,
-      "pageText": "Skip to main content. View More Jobs Principal Site Reliability Engineer - Oracle Health United States HOT JOB Job Identification 350843 Job Category Product and Research Posting Date 12/10/2026, 01:08 PM Role Individual Contributor Job Type Regular Employee Does this position require a security clearance? No Years See Job Description Additional Info Visa / work permit sponsorship is not available for this position Applicants are required to read, write, and speak the following languages English Job Description Site Reliability Engineer — IC4 Oracle Health | RTHS DevOps | CareAware Cloud About the role Oracle Health is seeking an experienced Site Reliability Engineer to support the reliability, availability, security, and performance of the CareAware Cloud SaaS platform across internal and client-facing cloud regions. As an IC4 individual contributor on the RTHS DevOps team, you will combine deep operational expertise with software engineering and automation to improve how we build, deploy, monitor, and operate cloud services. You will independently drive complex reliability initiatives, resolve production issues, and partner with engineering, security, networking, and implementation teams to deliver dependable services for our clients. You will also play a key role in Oracle Cloud Infrastructure (OCI) region buildouts and client migrations, establishing reliable, scalable, and repeatable operational practices from the start. Responsibilities Responsibilities Own and improve the reliability, availability, performance, and operational readiness of CareAware Cloud services across multiple cloud regions. Monitor production environments, troubleshoot complex incidents, restore service, and drive root cause analysis and corrective actions. Develop automation and infrastructure as code to reduce manual work, improve consistency, and prevent recurring issues. Define and improve service health metrics, dashboards, alerting, and service level objectives that support client service level agreements. Administer and troubleshoot Linux systems and Kubernetes environments, including resource utilization, workload health, scaling, and connectivity. Diagnose networking issues affecting application performance, service communication, and availability. Plan and execute application deployments, infrastructure upgrades, client onboarding, and new solution implementations. Contribute to OCI architecture, new region buildouts, and client migrations, incorporating resilience, observability, security, and operational support requirements. Partner with security teams to remediate vulnerabilities, maintain secure configurations, and support compliance requirements. Improve capacity planning, recovery procedures, operational documentation, and incident response practices. Provide technical leadership on complex initiatives, mentor team members, and influence engineering decisions that improve production reliability. Participate in on-call support and planned maintenance activities as required. Required qualifications Deep knowledge of Linux administration and troubleshooting in production environments. Strong hands-on experience operating and troubleshooting Kubernetes environments. Experience supporting production infrastructure in an Infrastructure as a Service (IaaS) cloud environment, such as OCI, AWS, Azure, or Google Cloud Platform (GCP). Strong system monitoring, performance analysis, and troubleshooting skills. Strong networking fundamentals and experience diagnosing connectivity, DNS, routing, load balancing, and related service issues. Proficiency in a scripting or programming language, such as Python, Bash, or Go, to automate operational tasks. Experience with infrastructure as code, configuration management, and automated deployment practices. Experience managing production incidents and implementing improvements that prevent recurrence. Ability to independently lead complex technical work, evaluate tradeoffs, and collaborate across teams. Clear communication skills and the ability to document technical decisions, operational procedures, and incident findings. Preferred qualifications Experience supporting healthcare technology or other highly available, regulated SaaS environments. Experience with cloud migrations, multi-region deployments, and new cloud region implementations. Familiarity with service level indicators, service level objectives, error budgets, and other SRE practices. Experience with CI/CD pipelines, container platforms, and observability tools. Experience with disaster recovery planning, recovery testing, and capacity management. Experience supporting environments subject to federal security and compliance requirements. Federal requirements This role supports work performed for the U.S. Federal Government and requires U.S. citizenship. The selected candidate must undergo a federal background investigation and satisfy the requirements for a Public Trust determination. Qualifications Disclaimer: Certain U.S. based or U.S. customer or client-facing roles may be required to comply with applicable requirements, such as immunization/occupational health mandates, and/or drug testing requirements. Range and benefit information provided in this posting are specific to the stated locations only US: Hiring Range in USD from: $84,900 to $209,500 per annum. May be eligible for bonus and equity. Oracle maintains broad salary ranges for its roles in order to account for variations in knowledge, skills, experience, market conditions and locations, as well as reflect Oracle's differing products, industries and lines of business. Candidates are typically placed into the range based on the preceding factors as well as internal peer equity. Oracle US offers a comprehensive benefits package which includes the following: 1. Medical, dental, and vision insurance, including expert medical opinion 2. Short term disability and long term disability 3. Life insurance and AD&D 4. Supplemental life insurance (Employee/Spouse/Child) 5. Health care and dependent care Flexible Spending Accounts 6. Pre-tax commuter and parking benefits 7. 401(k) Savings and Investment Plan with company match 8. Paid time off: Flexible Vacation is provided to all eligible employees assigned to a salaried (non-overtime eligible) position. Accrued Vacation is provided to all other employees eligible for vacation benefits. For employees working at least 35 hours per week, the vacation accrual rate is 13 days annually for the first three years of employment and 18 days annually for subsequent years of employment. Vacation accrual is prorated for employees working between 20 and 34 hours per week. Employees working fewer than 20 hours per week are not eligible for vacation. 9. 11 paid holidays 10. Paid sick leave: 72 hours of paid sick leave upon date of hire. Refreshes each calendar year. Unused balance will carry over each year up to a maximum cap of 112 hours. 11. Paid parental leave 12. Adoption assistance 13. Employee Stock Purchase Plan 14. Financial planning and group legal 15. Voluntary benefits including auto, homeowner and pet insurance The role will generally accept applications for at least three calendar days from the posting date or as long as the job remains posted. As part of Oracle's onboarding process and consistent with applicable law, US-based employees are required to complete identity verification, which involves the collection and processing of their biometric information. Accommodations to this requirement may be granted following an individualized assessment. About Us Only Oracle brings together the data, infrastructure, applications, and expertise to power everything from industry innovations to life-saving care. And with AI embedded across our products and services, we help customers turn that promise into a better future for all. Discover your potential at a company leading the way in AI and cloud solutions that impact billions of lives. True innovation starts when everyon",
-      "outcome": "live",
-      "evidence": "title \"Principal Site Reliability Engineer\" shown on the page"
+      "pageText": "Skip to main content. If you require accessibility assistance or accommodation for a disability at any point, let us know by emailing accommodation-request_mb@oracle.com or by calling +1 888 404 2494 in the U.S. Oracle’s U.S. affirmative action plan for people with disabilities and military veterans is available by contacting +1 888 404 2494. Need Help? Contact us and include a detailed description of the issue. Oracle's Pre-employment Screening Process Oracle's Equal Employment Opportunity and Pay Transparency © 2026 Oracle Privacy / Do Not Sell My Info Ad Choices Careers Policy",
+      "outcome": "unclear",
+      "evidence": "title not found; page starts: Skip to main content. If you require accessibility assistance or accommodation for a disability at any point, let us kno"
     },
     {
       "id": "wd-crowdstrike-r30375",
       "company": "CrowdStrike",
       "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
-      "checkedAt": "2026-12-22T09:13:01.437Z",
+      "checkedAt": "2026-12-23T08:58:50.906Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
       "httpStatus": 200,
       "pageTitle": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
@@ -131,35 +127,35 @@
       "company": "CrowdStrike",
       "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
-      "checkedAt": "2026-12-22T09:13:07.768Z",
+      "checkedAt": "2026-12-23T08:58:57.311Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6de02401d613393 – Client IP: 20.163.39.232"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6e62adcbcc876a8 – Client IP: 4.155.252.120"
     },
     {
       "id": "wd-mckesson-jr0158272",
       "company": "McKesson",
       "title": "Platform Engineering Manager",
       "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
-      "checkedAt": "2026-12-22T09:13:27.110Z",
+      "checkedAt": "2026-12-23T08:59:16.933Z",
       "captureText": true,
       "finalUrl": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "Security Check Support ID: a6de02bfb924d0c3 – Client IP: 20.163.39.232",
+      "pageText": "Security Check Support ID: a6e62b5e1e377cc7 – Client IP: 4.155.252.120",
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6de02bfb924d0c3 – Client IP: 20.163.39.232"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6e62b5e1e377cc7 – Client IP: 4.155.252.120"
     },
     {
       "id": "x-data2-senior-platform-engineer-devsecops",
       "company": "data2 (Data Squared)",
       "title": "Senior Platform Engineer, DevSecOps",
       "url": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
-      "checkedAt": "2026-12-22T09:13:47.823Z",
+      "checkedAt": "2026-12-23T08:59:37.478Z",
       "captureText": true,
       "finalUrl": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
       "httpStatus": 200,
@@ -174,46 +170,50 @@
       "company": "CrowdStrike",
       "title": "Sr. Platform Engineer - Kubernetes (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
-      "checkedAt": "2026-12-22T09:13:53.423Z",
+      "checkedAt": "2026-12-23T08:59:42.694Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6de035d6fddcb83 – Client IP: 20.163.39.232"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6e62bf849ab7530 – Client IP: 4.155.252.120"
     },
     {
       "id": "wd-crowdstrike-r30174",
       "company": "CrowdStrike",
       "title": "Infrastructure Engineer III, TechOps CICD Image Management (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
-      "checkedAt": "2026-12-22T09:14:12.752Z",
+      "checkedAt": "2026-12-23T09:00:02.055Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
-      "jsonLd": null,
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6de03d638713393 – Client IP: 20.163.39.232"
+      "httpStatus": 200,
+      "pageTitle": "Infrastructure Engineer III, TechOps CICD Image Management (Remote)",
+      "jsonLd": {
+        "title": "Infrastructure Engineer III, TechOps CICD Image Management (Remote)",
+        "datePosted": "2026-12-03",
+        "validThrough": null
+      },
+      "outcome": "live",
+      "evidence": "title \"Infrastructure Engineer III, TechOps CICD Image Management (Remote)\" shown on the page"
     },
     {
       "id": "wd-pure-insurance-r2818-1",
       "company": "PURE Insurance",
       "title": "Senior Platform Engineer (R2818)",
       "url": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
-      "checkedAt": "2026-12-22T09:14:32.112Z",
+      "checkedAt": "2026-12-23T09:00:08.283Z",
       "finalUrl": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6de044fac098612 – Client IP: 20.163.39.232"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6e62c98cecdb9ee – Client IP: 4.155.252.120"
     },
     {
       "id": "x-revelation-pharma-senior-devops-engineer",
       "company": "Revelation Pharma",
       "title": "Senior DevOps Engineer",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
-      "checkedAt": "2026-12-22T09:14:51.422Z",
+      "checkedAt": "2026-12-23T09:00:27.572Z",
       "finalUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
       "httpStatus": 200,
       "pageTitle": "Career Center | Recruitment",
@@ -226,7 +226,7 @@
       "company": "Ferguson Enterprises",
       "title": "IT Manager - AI Platform Engineering & Data Science",
       "url": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
-      "checkedAt": "2026-12-22T09:14:57.747Z",
+      "checkedAt": "2026-12-23T09:00:36.393Z",
       "finalUrl": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
       "httpStatus": 200,
       "pageTitle": "IT Manager - AI Platform Engineering & Data Science",
@@ -243,20 +243,20 @@
       "company": "General Dynamics Information Technology",
       "title": "Cloud Architecture and Engineering Manager",
       "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cloud-architecture-and-engineering-manager_rq234031-1",
-      "checkedAt": "2026-12-22T09:15:03.926Z",
-      "finalUrl": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cloud-architecture-and-engineering-manager_rq234031-1",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
+      "checkedAt": "2026-12-23T09:00:43.279Z",
+      "finalUrl": "https://community.workday.com/maintenance-page",
+      "httpStatus": 500,
+      "pageTitle": "Workday is currently unavailable.",
       "jsonLd": null,
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6de05168809d098 – Client IP: 20.163.39.232"
+      "outcome": "redirected",
+      "evidence": "landed on https://community.workday.com/maintenance-page"
     },
     {
       "id": "x-tango-analytics-senior-platform-engineer",
       "company": "Tango Analytics",
       "title": "Senior Platform Engineer",
       "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
-      "checkedAt": "2026-12-22T09:15:23.564Z",
+      "checkedAt": "2026-12-23T09:01:03.363Z",
       "captureText": true,
       "finalUrl": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
       "httpStatus": 200,
@@ -271,7 +271,7 @@
       "company": "Pivotal Health",
       "title": "Staff Infrastructure Engineer",
       "url": "https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8",
-      "checkedAt": "2026-12-22T09:15:29.007Z",
+      "checkedAt": "2026-12-23T09:01:09.306Z",
       "captureText": true,
       "finalUrl": "https://jobs.ashbyhq.com/pivotal-health/ccef17d0-772c-40ab-941b-3da95e1a96b8",
       "httpStatus": 200,
@@ -290,7 +290,7 @@
       "company": "Hex",
       "title": "Software Engineer, Infrastructure",
       "url": "https://hex.tech/careers/software-engineer-infrastructure/",
-      "checkedAt": "2026-12-22T09:15:34.075Z",
+      "checkedAt": "2026-12-23T09:01:14.384Z",
       "captureText": true,
       "finalUrl": "https://hex.tech/careers/software-engineer-infrastructure/",
       "httpStatus": 200,
@@ -309,7 +309,7 @@
       "company": "Netris",
       "title": "Senior DevOps Engineer",
       "url": "https://netris.io/jobs/devops-engineer/",
-      "checkedAt": "2026-12-22T09:15:38.564Z",
+      "checkedAt": "2026-12-23T09:01:19.109Z",
       "captureText": true,
       "finalUrl": "https://netris.io/jobs/devops-engineer/",
       "httpStatus": 200,
@@ -324,16 +324,12 @@
       "company": "ASCENDING",
       "title": "Staff Site Reliability Engineer",
       "url": "https://ascendingdc.applytojob.com/apply/jobs/details/Aro9CLihCN",
-      "checkedAt": "2026-12-22T09:15:43.200Z",
+      "checkedAt": "2026-12-23T09:01:23.889Z",
       "captureText": true,
       "finalUrl": "https://ascendingdc.applytojob.com/apply/jobs/details/Aro9CLihCN",
       "httpStatus": 200,
       "pageTitle": "JazzHR » Job Listings",
-      "jsonLd": {
-        "title": "Staff Site Reliability Engineer",
-        "datePosted": "2026-09-23",
-        "validThrough": "2026-12-22"
-      },
+      "jsonLd": null,
       "pageText": "« Back to Jobs ASCENDING Staff Site Reliability Engineer IT - Fairfax, VA - Full Time Required U.S. Citizenship / No clearance needed / 100% remote within the US Staff Site Reliability Engineer / Cloud SME Location: 100% remote in the continental US Type: Long-term contract (3+ years) Our client, a premier national healthcare provider, is currently looking for a Senior SRE on their Cloud Infrastructure team. You will be helping to maintain, add new features and operate our client's cloud platform that supports the entire organization. The ideal candidate will have strong experience in AWS and Azure, and most of those associated services. The client is looking for strong Terraform experience and knowledge of networking within an AWS or Azure environment. Our client is looking for someone who truly has expertise in cloud engineering and building cloud platforms. Terraform is heavily used for IaC and that experience is a must have. Since our client is multi- cloud and this team also supports an Azure platform. Any type of a Computer Science or Object Oriented Coding background is also a preferred skill to have. Job Responsibilities: Build, maintain, and operate IaaS and PaaS infrastructure in AWS and Azure commercial and government clouds Engineer and maintain deployment automation/tooling (CI/CD pipelines, scripting, deployment platforms), converting repeat manual work into durable automation. Own reliability of non-prod and production delivery environments: keep release environments healthy, respond to operational issues impacting delivery, and coordinate environment refresh/restore activities Utilize Kubernetes for container orchestration and management, ensuring scalability, reliability, and high availability of the system. Implement robust monitoring, logging, and alerting mechanisms to ensure system performance and availability. Mentor and provide technical guidance to junior team members, fostering a culture of continuous learning and professional growth. Support software and/or cloud-infrastructure in an on-call rotation basis when needed. Qualifications: United States Citizenship. Strong experience working within the AWS or Azure cloud as a cloud engineer or DevOps engineer. FedRAMP experience is a big plus. Must have hands-on Terraform skills since it is a heavy Terraform environment. Strong experience with Infrastructure as Code (Terraform). Expert knowledge of deploying Production grade applications in AWS and Azure Familiarity with IDEs and Source Control tools like Github or Gitlab. Solid awareness of networking and internet protocols. 8+ years of experience in automated cloud infrastructure. Bachelor's or Master's degree in Computer Science, Software Engineering, or a related field 8+ years of experience with cloud computing platforms with Azure including experience with serverless architectures, containers, and orchestration Thanks for applying! Apply Now Share Job",
       "outcome": "live",
       "evidence": "title \"Staff Site Reliability Engineer\" shown on the page"
@@ -343,7 +339,7 @@
       "company": "Tango Analytics",
       "title": "Principal Platform Engineer",
       "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zsk6/",
-      "checkedAt": "2026-12-22T09:15:48.325Z",
+      "checkedAt": "2026-12-23T09:01:29.237Z",
       "captureText": true,
       "finalUrl": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zsk6/",
       "httpStatus": 200,
@@ -358,7 +354,7 @@
       "company": "CrowdStrike",
       "title": "Engineer III - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
-      "checkedAt": "2026-12-22T09:15:53.497Z",
+      "checkedAt": "2026-12-23T09:01:34.834Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
       "httpStatus": 200,
@@ -368,7 +364,7 @@
         "datePosted": "2026-12-03",
         "validThrough": null
       },
-      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself Engineer III - Cloud (Remote) page is loaded Engineer III - Cloud (Remote) Apply locations USA - Remote time type Full time posted on Posted 19 Days Ago job requisition id R30482 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: We are looking for talented engineers to help us create, enhance and operate the core systems that turn teams of analysts into a barrier to the actions of adversaries in the wild. The systems we build are relied upon 24/7/365 to identify malicious attacks and STOP BREACHES! As part of the Falcon Complete Core Engineering team, you will work hand in hand with CrowdStrike’s Falcon Complete security analysts and advisors around the globe. Our responsibility is to develop and improve upon novel solutions for Falcon Complete to triage, remediate and protect our customers at scale. We leverage and expand the capabilities of the Falcon Platform in order to empower our Falcon Complete analysts and to provide the best security experience to our customers. As a team member you will share responsibility for everything we build and will be expected to: Take part in implementation of new features and product enhancements that drive our mission Work directly with Falcon Complete stakeholders to build products and systems that solve real world cybersecurity challenges Design and implement reliable and performant solutions to enable continued scalability as we grow Improve the effectiveness of service monitoring and proactively address issues Write automation to reduce operational load within the team Take part in on-call rotations to ensure high quality operations 24/7 About Us: We are a growing team distributed across the United States and the United Kingdom. Slack is our primary communication method and much of our work is done in an asynchronous manner. We try to sync up as a team once daily and everyone on the team is always game to catch up in real-time when needed. We work together under the following set of values: We value quick and proactive support to internal and external customers We value the use of automation to maximize the capabilities and capacity of developers We value the use of software to improve the speed at which analysts can work We value products that are robust, efficient, scalable and maintainable We look for all ways to provide our customers with a superior experience, even if those solutions are not software We value letting the best idea prevail Our ideal candidate will be comfortable working in a team delivering our core products, contributing technically, and working with relevant stakeholders. Our team values a culture of growth, collaboration, transparency and feedback; we want you to be as excited about these things as we are. What You’ll Need: Professional experience with at least one of the following programming languages, Golang, Python, JavaScript, C++, or Java, and a willingness to use Golang. Comfort and experience working within the constraints of existing software applications and architectures Practical experience building web services and data pipelines Practical experience building services within a microservices architecture Operational knowledge of relational, NoSQL and graph databases Operational knowledge of messaging systems such as Kafka or Kinesis Linux programming fundamentals Experience with distributed and scalable systems Experience with cloud native technologies Experience with cloud observability tools Experience with Docker and container orchestration platforms such as K8S You are a self starter and are able to be successful in a highly asynchronous, remote environment Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. Bonus Points: You proactively seek to improve team productivity with automation You have a passion for reliability and quality You have a strong desire to continue to learn and grow Experience with AWS, AZURE, GCP or OCI Experience building with modern AI technologies Experience building products in the security domain Passion to mentor and help others grow #LI-Remote #LI-SN2 Benefits of Working at CrowdStrike: Market leader in compensation and equity awards Comprehensive physical and mental wellness programs Competitive vacation and holidays for recharge Paid parental and adoption leaves Professional development opportunities for all employees regardless of level or role Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections Vibrant office culture with world class amenities Great Place to Work Certified™ across the globe CrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through our affirmative action program. CrowdStrike is committed to providing equal employment opportunity for all employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, creed, ethnicity, religion, sex (including pregnancy or pregnancy-related medical conditions), sexual orientation, gender identity, marital or family status, veteran status, age, national origin, ancestry, physical disability (including HIV and AIDS), mental disability, medical condition, genetic information, membership or activity in a local human rights commission, status with regard to public assistance, or any other characteristic protected by law. We base all employment decisions--including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, return from lay-off, terminations and social/recreational programs--on valid job requirements. If you need assistance accessing or reviewing this website, submitting an application, requesting an accommodation, or providing feedback on the job posting, please contact us at recruiting@crowdstrike.com. Find out more about your rights as an applicant. CrowdStrike participates in the E-Verify program. Notice of E-Verify Participation Right to Work For detailed information about the U.S. benefits package, please click here. The base salary range for this position for all U.S. candidates is $120,000 - $185,000 per year, with eligibility for bonuses, equity grants and a comprehensive benefits package that in",
+      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself Engineer III - Cloud (Remote) page is loaded Engineer III - Cloud (Remote) Apply locations USA - Remote time type Full time posted on Posted 20 Days Ago job requisition id R30482 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: We are looking for talented engineers to help us create, enhance and operate the core systems that turn teams of analysts into a barrier to the actions of adversaries in the wild. The systems we build are relied upon 24/7/365 to identify malicious attacks and STOP BREACHES! As part of the Falcon Complete Core Engineering team, you will work hand in hand with CrowdStrike’s Falcon Complete security analysts and advisors around the globe. Our responsibility is to develop and improve upon novel solutions for Falcon Complete to triage, remediate and protect our customers at scale. We leverage and expand the capabilities of the Falcon Platform in order to empower our Falcon Complete analysts and to provide the best security experience to our customers. As a team member you will share responsibility for everything we build and will be expected to: Take part in implementation of new features and product enhancements that drive our mission Work directly with Falcon Complete stakeholders to build products and systems that solve real world cybersecurity challenges Design and implement reliable and performant solutions to enable continued scalability as we grow Improve the effectiveness of service monitoring and proactively address issues Write automation to reduce operational load within the team Take part in on-call rotations to ensure high quality operations 24/7 About Us: We are a growing team distributed across the United States and the United Kingdom. Slack is our primary communication method and much of our work is done in an asynchronous manner. We try to sync up as a team once daily and everyone on the team is always game to catch up in real-time when needed. We work together under the following set of values: We value quick and proactive support to internal and external customers We value the use of automation to maximize the capabilities and capacity of developers We value the use of software to improve the speed at which analysts can work We value products that are robust, efficient, scalable and maintainable We look for all ways to provide our customers with a superior experience, even if those solutions are not software We value letting the best idea prevail Our ideal candidate will be comfortable working in a team delivering our core products, contributing technically, and working with relevant stakeholders. Our team values a culture of growth, collaboration, transparency and feedback; we want you to be as excited about these things as we are. What You’ll Need: Professional experience with at least one of the following programming languages, Golang, Python, JavaScript, C++, or Java, and a willingness to use Golang. Comfort and experience working within the constraints of existing software applications and architectures Practical experience building web services and data pipelines Practical experience building services within a microservices architecture Operational knowledge of relational, NoSQL and graph databases Operational knowledge of messaging systems such as Kafka or Kinesis Linux programming fundamentals Experience with distributed and scalable systems Experience with cloud native technologies Experience with cloud observability tools Experience with Docker and container orchestration platforms such as K8S You are a self starter and are able to be successful in a highly asynchronous, remote environment Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. Bonus Points: You proactively seek to improve team productivity with automation You have a passion for reliability and quality You have a strong desire to continue to learn and grow Experience with AWS, AZURE, GCP or OCI Experience building with modern AI technologies Experience building products in the security domain Passion to mentor and help others grow #LI-Remote #LI-SN2 Benefits of Working at CrowdStrike: Market leader in compensation and equity awards Comprehensive physical and mental wellness programs Competitive vacation and holidays for recharge Paid parental and adoption leaves Professional development opportunities for all employees regardless of level or role Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections Vibrant office culture with world class amenities Great Place to Work Certified™ across the globe CrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through our affirmative action program. CrowdStrike is committed to providing equal employment opportunity for all employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, creed, ethnicity, religion, sex (including pregnancy or pregnancy-related medical conditions), sexual orientation, gender identity, marital or family status, veteran status, age, national origin, ancestry, physical disability (including HIV and AIDS), mental disability, medical condition, genetic information, membership or activity in a local human rights commission, status with regard to public assistance, or any other characteristic protected by law. We base all employment decisions--including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, return from lay-off, terminations and social/recreational programs--on valid job requirements. If you need assistance accessing or reviewing this website, submitting an application, requesting an accommodation, or providing feedback on the job posting, please contact us at recruiting@crowdstrike.com. Find out more about your rights as an applicant. CrowdStrike participates in the E-Verify program. Notice of E-Verify Participation Right to Work For detailed information about the U.S. benefits package, please click here. The base salary range for this position for all U.S. candidates is $120,000 - $185,000 per year, with eligibility for bonuses, equity grants and a comprehensive benefits package that in",
       "outcome": "live",
       "evidence": "title \"Engineer III - Cloud (Remote)\" shown on the page"
     },
@@ -377,28 +373,28 @@
       "company": "CrowdStrike",
       "title": "Sr. Engineer - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Engineer---Cloud--Remote-_R30483",
-      "checkedAt": "2026-12-22T09:15:59.424Z",
+      "checkedAt": "2026-12-23T09:01:41.054Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Engineer---Cloud--Remote-_R30483",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "Security Check Support ID: a6de0670ebe92b7e – Client IP: 20.163.39.232",
+      "pageText": "Security Check Support ID: a6e62edc0ac3a44c – Client IP: 4.155.252.120",
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6de0670ebe92b7e – Client IP: 20.163.39.232"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6e62edc0ac3a44c – Client IP: 4.155.252.120"
     },
     {
       "id": "x-servicenow-jbr0005261",
       "company": "ServiceNow",
       "title": "Staff AI-Native DevOps Engineer",
       "url": "https://careers.servicenow.com/jobs/jbr0005261/staff-ai-native-devops-engineer/",
-      "checkedAt": "2026-12-22T09:16:18.728Z",
+      "checkedAt": "2026-12-23T09:02:00.342Z",
       "captureText": true,
       "finalUrl": "https://careers.servicenow.com/jobs/jbr0005261/staff-ai-native-devops-engineer/",
       "httpStatus": 403,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "careers.servicenow.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6de06eab9a4170b Performance and Security by Cloudflare Privacy",
+      "pageText": "careers.servicenow.com Performing security verification This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot. Ray ID: a6e62f559f8702e4 Performance and Security by Cloudflare Privacy",
       "outcome": "blocked",
       "evidence": "HTTP 403 Just a moment... careers.servicenow.com Performing security verification This website uses a security service to protect against malicio"
     },
@@ -407,7 +403,7 @@
       "company": "CVS Health",
       "title": "Lead Engineer - Observability Platform",
       "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Lead-Engineer---Observability-Platform_R1007982",
-      "checkedAt": "2026-12-22T09:16:38.435Z",
+      "checkedAt": "2026-12-23T09:02:19.893Z",
       "captureText": true,
       "finalUrl": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Lead-Engineer---Observability-Platform_R1007982",
       "httpStatus": 200,
@@ -417,7 +413,7 @@
         "datePosted": "2026-08-17",
         "validThrough": "2026-12-31"
       },
-      "pageText": "Skip to main content Sign In CVS Health Home Search for Jobs Lead Engineer - Observability Platform page is loaded Lead Engineer - Observability Platform Apply remote type Remote locations RI - Work from home MS - Work from home MT - Work from home NC - Work from home LA - Work from home View All 49 Locations time type Full time posted on Posted 30+ Days Ago time left to apply End Date: December 31, 2026 (8 days left to apply) job requisition id R1007982 We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. POSITION SUMMARY Join CVS Health Enterprise Technology and put your engineering skills to use shaping the future of developer platforms for software engineers at Fortune 6 scale. The CVS Observability Platform gives engineers at CVS frictionless access to application instrumentation no matter where their applications run. As a Lead Cloud Engineer on the Observability Platform team, you will be architecting and scaling the data pipelines for billions of logs, metrics, and traces produced by thousands of workloads spanning multiple public cloud providers and datacenters. You will leverage open standards, open source technologies, and in-house custom software to extend and create new platform features. You will work closely with the SRE team and engage with application teams across the company to inform the direction of the platform as it grows. Successful candidates will combine deep technical acumen with a willingness to collaborate and mentor teammates across teams. A keen understanding of distributed systems and operational thinking will help you excel in the role. KEY RESPONSIBILITIES Design, build, and operate core observability platform services using Go, Python, Java (Spring Boot) Lead enterprise-wide adoption of OpenTelemetry, including client libraries, semantic conventions, instrumentation patterns, and Collector/agent strategy Architect and scale high‑throughput, fault‑tolerant telemetry pipelines (logs, metrics, traces) with a focus on performance, reliability, and cost efficiency Develop self-service observability capabilities that simplify onboarding, troubleshooting, and adoption for application teams Implement end-to-end monitoring of the observability platform itself, defining SLOs, health checks, and alerting Collaborate with SRE, Platform, and Cloud teams to establish reliability standards, error budgets, and incident response practices Participate in on‑call rotations and lead incident mitigation, root‑cause analysis, and post‑incident reviews Automate operational workflows and eliminate manual toil through tooling, CI/CD enhancements, and platform automation Ensure secure telemetry pipelines through mTLS, secrets management, and zero‑trust design patterns Produce and maintain high-quality technical documentation, standards, and best practices Engage with internal engineering teams to gather requirements, influence roadmap prioritization, and deliver platform improvements Provide technical leadership through mentorship, design reviews, architectural guidance, and cross‑team collaboration with principal engineers and engineering leadership REQUIRED QUALIFICATIONS 7+ years of experience in Software Engineering 5+ years of experience with observability practices, including SLIs/SLOs/SLAs, alerting, and incident management 5+ years building production-grade backend services in Go and/or Java 5+ years implementing and operating OpenTelemetry, including OTLP, semantic conventions, and instrumentation patterns 5+ years with cloud-native and containerized platforms (Docker, Kubernetes, Argo CD) 5+ years working with public cloud platforms (AWS, GCP, or Azure) 3+ years designing and scaling distributed, high‑volume data pipelines 3+ years of experience with Helmcharts, Kustomize etc. 3+ years working with Grafana OSS or comparable observability backends (e.g., Grafana, Loki, Tempo, Mimir) 3+ years of experience with Infrastructure as Code tools such as Terraform or CloudFormation 3+ years with relational databases (PostgreSQL, MySQL) PREFERRED QUALIFICATIONS Experience with service meshes and networking technologies such as Envoy and Istio Experience integrating or operating commercial observability platforms (Datadog, New Relic, AppDynamics, etc.) Experience with On-Call Scheduling tools such OpsGenie, PagerDuty, GoAlert etc. Experience with streaming and data platforms such as Kafka, Pulsar, or similar technologies Familiarity with time-series, NoSQL, or analytical databases (ClickHouse, Bigtable, Cassandra, etc.) Experience with cost optimization and capacity planning for large-scale telemetry systems Experience with chaos engineering, resiliency testing, or fault injection Background in security‑aware platform design, including secure service‑to‑service communication Experience mentoring senior engineers and influencing platform standards across organizations Strong operational experience supporting 24x7 production systems, including on‑call responsibilities Strong technical communication and cross‑team collaboration skills Experience operating in regulated or compliance‑heavy environments (e.g., healthcare, finance) EDUCATION Bachelor’s degree from accredited university or equivalent work experience (HS diploma + 4 years relevant experience) BUSINESS OVERVIEW Bring your heart to CVS Health Every one of us at CVS Health shares a single, clear purpose: Bringing our heart to every moment of your health. This purpose guides our commitment to deliver enhanced human-centric health care for a rapidly changing world. Anchored in our brand - with heart at its center - our purpose sends a personal message that how we deliver our services is just as important as what we deliver. Our Heart At Work Behaviors™ support this purpose. We want everyone who works at CVS Health to feel empowered by the role they play in transforming our culture and accelerating our ability to innovate and deliver solutions to make health care more personal, convenient and affordable. We strive to promote and sustain a culture of diversity, inclusion and belonging every day. CVS Health is an affirmative action employer, and is an equal opportunity employer, as are the physician-owned businesses for which CVS Health provides management services. We do not discriminate in recruiting, hiring, promotion, or any other personnel action based on race, ethnicity, color, national origin, sex/gender, sexual orientation, gender identity or expression, religion, age, disability, protected veteran status, or any other characteristic protected by applicable federal, state, or local law. We proudly support and encourage people with military experience (active, veterans, reservists and National Guard) as well as military spouses to apply for CVS Health job opportunities. Anticipated Weekly Hours 40 Time Type Full time Pay Range The typical pay range for this role is: $106,605.00 - $284,280.00 This pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls. The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors. This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. Our people fuel our future. Our teams reflect the customers, patients, members and communities we serve and we are committed to fostering a workplace where every colleague feels valued and that they belong. Great benefits for great people We take pride in offering a comprehensive and competitive mi",
+      "pageText": "Skip to main content Sign In CVS Health Home Search for Jobs Lead Engineer - Observability Platform page is loaded Lead Engineer - Observability Platform Apply remote type Remote locations RI - Work from home MS - Work from home MT - Work from home NC - Work from home LA - Work from home View All 49 Locations time type Full time posted on Posted 30+ Days Ago time left to apply End Date: December 31, 2026 (7 days left to apply) job requisition id R1007982 We’re building a world of health around every individual — shaping a more connected, convenient and compassionate health experience. At CVS Health®, you’ll be surrounded by passionate colleagues who care deeply, innovate with purpose, hold ourselves accountable and prioritize safety and quality in everything we do. Join us and be part of something bigger – helping to simplify health care one person, one family and one community at a time. POSITION SUMMARY Join CVS Health Enterprise Technology and put your engineering skills to use shaping the future of developer platforms for software engineers at Fortune 6 scale. The CVS Observability Platform gives engineers at CVS frictionless access to application instrumentation no matter where their applications run. As a Lead Cloud Engineer on the Observability Platform team, you will be architecting and scaling the data pipelines for billions of logs, metrics, and traces produced by thousands of workloads spanning multiple public cloud providers and datacenters. You will leverage open standards, open source technologies, and in-house custom software to extend and create new platform features. You will work closely with the SRE team and engage with application teams across the company to inform the direction of the platform as it grows. Successful candidates will combine deep technical acumen with a willingness to collaborate and mentor teammates across teams. A keen understanding of distributed systems and operational thinking will help you excel in the role. KEY RESPONSIBILITIES Design, build, and operate core observability platform services using Go, Python, Java (Spring Boot) Lead enterprise-wide adoption of OpenTelemetry, including client libraries, semantic conventions, instrumentation patterns, and Collector/agent strategy Architect and scale high‑throughput, fault‑tolerant telemetry pipelines (logs, metrics, traces) with a focus on performance, reliability, and cost efficiency Develop self-service observability capabilities that simplify onboarding, troubleshooting, and adoption for application teams Implement end-to-end monitoring of the observability platform itself, defining SLOs, health checks, and alerting Collaborate with SRE, Platform, and Cloud teams to establish reliability standards, error budgets, and incident response practices Participate in on‑call rotations and lead incident mitigation, root‑cause analysis, and post‑incident reviews Automate operational workflows and eliminate manual toil through tooling, CI/CD enhancements, and platform automation Ensure secure telemetry pipelines through mTLS, secrets management, and zero‑trust design patterns Produce and maintain high-quality technical documentation, standards, and best practices Engage with internal engineering teams to gather requirements, influence roadmap prioritization, and deliver platform improvements Provide technical leadership through mentorship, design reviews, architectural guidance, and cross‑team collaboration with principal engineers and engineering leadership REQUIRED QUALIFICATIONS 7+ years of experience in Software Engineering 5+ years of experience with observability practices, including SLIs/SLOs/SLAs, alerting, and incident management 5+ years building production-grade backend services in Go and/or Java 5+ years implementing and operating OpenTelemetry, including OTLP, semantic conventions, and instrumentation patterns 5+ years with cloud-native and containerized platforms (Docker, Kubernetes, Argo CD) 5+ years working with public cloud platforms (AWS, GCP, or Azure) 3+ years designing and scaling distributed, high‑volume data pipelines 3+ years of experience with Helmcharts, Kustomize etc. 3+ years working with Grafana OSS or comparable observability backends (e.g., Grafana, Loki, Tempo, Mimir) 3+ years of experience with Infrastructure as Code tools such as Terraform or CloudFormation 3+ years with relational databases (PostgreSQL, MySQL) PREFERRED QUALIFICATIONS Experience with service meshes and networking technologies such as Envoy and Istio Experience integrating or operating commercial observability platforms (Datadog, New Relic, AppDynamics, etc.) Experience with On-Call Scheduling tools such OpsGenie, PagerDuty, GoAlert etc. Experience with streaming and data platforms such as Kafka, Pulsar, or similar technologies Familiarity with time-series, NoSQL, or analytical databases (ClickHouse, Bigtable, Cassandra, etc.) Experience with cost optimization and capacity planning for large-scale telemetry systems Experience with chaos engineering, resiliency testing, or fault injection Background in security‑aware platform design, including secure service‑to‑service communication Experience mentoring senior engineers and influencing platform standards across organizations Strong operational experience supporting 24x7 production systems, including on‑call responsibilities Strong technical communication and cross‑team collaboration skills Experience operating in regulated or compliance‑heavy environments (e.g., healthcare, finance) EDUCATION Bachelor’s degree from accredited university or equivalent work experience (HS diploma + 4 years relevant experience) BUSINESS OVERVIEW Bring your heart to CVS Health Every one of us at CVS Health shares a single, clear purpose: Bringing our heart to every moment of your health. This purpose guides our commitment to deliver enhanced human-centric health care for a rapidly changing world. Anchored in our brand - with heart at its center - our purpose sends a personal message that how we deliver our services is just as important as what we deliver. Our Heart At Work Behaviors™ support this purpose. We want everyone who works at CVS Health to feel empowered by the role they play in transforming our culture and accelerating our ability to innovate and deliver solutions to make health care more personal, convenient and affordable. We strive to promote and sustain a culture of diversity, inclusion and belonging every day. CVS Health is an affirmative action employer, and is an equal opportunity employer, as are the physician-owned businesses for which CVS Health provides management services. We do not discriminate in recruiting, hiring, promotion, or any other personnel action based on race, ethnicity, color, national origin, sex/gender, sexual orientation, gender identity or expression, religion, age, disability, protected veteran status, or any other characteristic protected by applicable federal, state, or local law. We proudly support and encourage people with military experience (active, veterans, reservists and National Guard) as well as military spouses to apply for CVS Health job opportunities. Anticipated Weekly Hours 40 Time Type Full time Pay Range The typical pay range for this role is: $106,605.00 - $284,280.00 This pay range represents the base hourly rate or base annual full-time salary for all positions in the job grade within which this position falls. The actual base salary offer will depend on a variety of factors including experience, education, geography and other relevant factors. This position is eligible for a CVS Health bonus, commission or short-term incentive program in addition to the base pay range listed above. Our people fuel our future. Our teams reflect the customers, patients, members and communities we serve and we are committed to fostering a workplace where every colleague feels valued and that they belong. Great benefits for great people We take pride in offering a comprehensive and competitive mi",
       "outcome": "live",
       "evidence": "title \"Lead Engineer - Observability Platform\" shown on the page"
     },
@@ -426,7 +422,7 @@
       "company": "Advocate Health",
       "title": "Manager IT Engineering - Infrastructure Shared Services",
       "url": "https://aah.wd115.myworkdayjobs.com/external/job/remote/manager-it-engineering--infrastructure-shared-services_r259988",
-      "checkedAt": "2026-12-22T09:16:44.623Z",
+      "checkedAt": "2026-12-23T09:02:26.335Z",
       "captureText": true,
       "finalUrl": "https://aah.wd115.myworkdayjobs.com/external/job/remote/manager-it-engineering--infrastructure-shared-services_r259988",
       "httpStatus": 200,
@@ -436,7 +432,7 @@
         "datePosted": "2026-12-04",
         "validThrough": null
       },
-      "pageText": "Skip to main content Careers Sign In careers.advocatehealth.org Manager IT Engineering- Infrastructure Shared Services page is loaded Manager IT Engineering- Infrastructure Shared Services Apply locations Remote time type Full time posted on Posted 18 Days Ago job requisition id R259988 Department: 12232 Enterprise Corporate - Data Centers & Disaster Recovery Status: Full time Benefits Eligible: Yes Hours Per Week: 40 Schedule Details/Additional Information: This position will need experience in Hypervisor, Storage, Backups, Citrix and Certificate Management. Pay Range: $63.45 - $95.20 Major Responsibilities Participates in solution development and system repair tasks, including identification of requirements, design specifications, developing solutions, testing, training, implementation coordination and issue management. Provides regular and comprehensive status reports to management. Leads cross-functional teams through all aspects of project planning, implementation and completion Manages project implementation schedules. Analyzes plan variances and takes appropriate action to ensure successful completion Establishes detailed work plans and estimates for all project phases. Monitors progress against baseline plans. Facilitates timely resolution of issues Assists with the appropriate integration of technology and ensures that initiatives are aligned to key business drivers/goals of the customer. Creates, monitors and manages staffing levels and production expectations to meet needs Works with vendors to resolve all product issues, provides product development guidance and escalates major vendor service issues. Establishes service level agreements, and quickly resolves all deficiencies Provides status and issue updates to end user management and key stakeholders Promotes independent and team continued research and investigation into new technologies and solutions in order to offer solutions to requirements presented for a solution Performs human resources responsibilities for staff which include interviewing and selection of new employees, promotions, staff development, performance evaluations, compensation changes, resolution of employee concerns, corrective actions, terminations, and overall employee morale. Develops and recommends operating and capital budgets and controls expenditures within approved budget objectives. Responsible for understanding and adhering to the organization's Code of Ethical Conduct and for ensuring that personal actions, and the actions of employees supervised, comply with the policies, regulations, and laws applicable to the organization's business. Minimum Job Requirements Education Bachelor's Degree in Information Technology or related field Certification / License Work Experience 3 years in solution development and support. Includes 1 year of supervisory experience in a multi-discipline environment (including matrix management.) Preferred remote locations in IL, WI, NC, GA Fully Remote Role from these states: AL, AK, AR, AZ, DE, FL, GA, IA, ID, IL, IN, LA, KS, KY, ME, MI, MO, MS, MT, NC, ND, NE, NH, NM, NV, OH, OK, PA, SC, SD, TN, TX, UT, VA, WI, WV, WY. No relocation, No Sponsorship or transfer of visa for this position now or in the future Knowledge / Skills / Abilities Demonstrated knowledge of enterprise organization structures/workflow and business system architecture and technology Ability to interact and work through technical requirements with clients to formulate project design and implementation requirements. Demonstrated negotiation and facilitation skills and ability to explain/communicate technical design decisions to users Demonstrated strong written and verbal communications skills when consulting with internal and external partners Demonstrated leadership abilities to include project/staff coordination, motivating staff toward common goals, and mentoring new and existing staff Ability to handle multiple tasks, set appropriate priorities and accomplish assignments in a thorough and timely manner Strong organizational and analytical skills. Ability to gather, organize and present data. Strong problem and issue resolution skills Ability to handle multiple tasks, set appropriate priorities and accomplish assignments in a thorough and timely manner Physical Requirements and Working Conditions This position requires travel, therefore, will be exposed to weather and road conditions. Operates all equipment necessary to perform the job. Exposed to a normal office environment. Preferred Job Requirements Education Certification / License Experience Knowledge / Skills / Abilities DISCLAIMER All responsibilities and requirements are subject to possible modification to reasonably accommodate individuals with disabilities. This job description in no way states or implies that these are the only responsibilities to be performed by an employee occupying this job or position. Employees must follow any other job-related instructions and perform any other job-related duties requested by their leaders. Our Commitment to You: Advocate Health offers a comprehensive suite of Total Rewards: benefits and well-being programs, competitive compensation, generous retirement offerings, programs that invest in your career development and so much more – so you can live fully at and away from work, including: Compensation Base compensation listed within the listed pay range based on factors such as qualifications, skills, relevant experience, and/or training Premium pay such as shift, on call, and more based on a teammate's job Incentive pay for select positions Opportunity for annual increases based on performance Benefits and more Paid Time Off programs Health and welfare benefits such as medical, dental, vision, life, and Short- and Long-Term Disability Flexible Spending Accounts for eligible health care and dependent care expenses Family benefits such as adoption assistance and paid parental leave Defined contribution retirement plans with employer match and other financial wellness programs Educational Assistance Program Note: Eligibility for programs listed above may depend on your FTE or status (e.g., full-time, part-time, per diem, temporary, etc.); please ask a Recruiter for more information during an interview. About Advocate Health Advocate Health is the third-largest nonprofit, integrated health system in the United States, created from the combination of Advocate Aurora Health and Atrium Health. Providing care under the names Advocate Health Care in Illinois; Atrium Health in the Carolinas, Georgia and Alabama; and Aurora Health Care in Wisconsin, Advocate Health is a national leader in clinical innovation, health outcomes, consumer experience and value-based care. Headquartered in Charlotte, North Carolina, Advocate Health services nearly 6 million patients and is engaged in hundreds of clinical trials and research studies, with Wake Forest University School of Medicine serving as the academic core of the enterprise. It is nationally recognized for its expertise in cardiology, neurosciences, oncology, pediatrics and rehabilitation, as well as organ transplants, burn treatments and specialized musculoskeletal programs. Advocate Health employs 155,000 teammates across 69 hospitals and over 1,000 care locations, and offers one of the nation’s largest graduate medical education programs with over 2,000 residents and fellows across more than 200 programs. Committed to providing equitable care for all, Advocate Health provides more than $6 billion in annual community benefits. About Us This is Transformation One shared purpose brought us together. Now, as one of the 10 largest not-for-profit, integrated health systems in the United States, our combined strength and stability drives us forward. Starting with You Caring for nearly 3 million people has inspired a transformation. One in which the patient’s experience guides our vision and empowers us to offer new possibilities in our communities. Reshaping Access What is access?",
+      "pageText": "Skip to main content Careers Sign In careers.advocatehealth.org Manager IT Engineering- Infrastructure Shared Services page is loaded Manager IT Engineering- Infrastructure Shared Services Apply locations Remote time type Full time posted on Posted 19 Days Ago job requisition id R259988 Department: 12232 Enterprise Corporate - Data Centers & Disaster Recovery Status: Full time Benefits Eligible: Yes Hours Per Week: 40 Schedule Details/Additional Information: This position will need experience in Hypervisor, Storage, Backups, Citrix and Certificate Management. Pay Range: $63.45 - $95.20 Major Responsibilities Participates in solution development and system repair tasks, including identification of requirements, design specifications, developing solutions, testing, training, implementation coordination and issue management. Provides regular and comprehensive status reports to management. Leads cross-functional teams through all aspects of project planning, implementation and completion Manages project implementation schedules. Analyzes plan variances and takes appropriate action to ensure successful completion Establishes detailed work plans and estimates for all project phases. Monitors progress against baseline plans. Facilitates timely resolution of issues Assists with the appropriate integration of technology and ensures that initiatives are aligned to key business drivers/goals of the customer. Creates, monitors and manages staffing levels and production expectations to meet needs Works with vendors to resolve all product issues, provides product development guidance and escalates major vendor service issues. Establishes service level agreements, and quickly resolves all deficiencies Provides status and issue updates to end user management and key stakeholders Promotes independent and team continued research and investigation into new technologies and solutions in order to offer solutions to requirements presented for a solution Performs human resources responsibilities for staff which include interviewing and selection of new employees, promotions, staff development, performance evaluations, compensation changes, resolution of employee concerns, corrective actions, terminations, and overall employee morale. Develops and recommends operating and capital budgets and controls expenditures within approved budget objectives. Responsible for understanding and adhering to the organization's Code of Ethical Conduct and for ensuring that personal actions, and the actions of employees supervised, comply with the policies, regulations, and laws applicable to the organization's business. Minimum Job Requirements Education Bachelor's Degree in Information Technology or related field Certification / License Work Experience 3 years in solution development and support. Includes 1 year of supervisory experience in a multi-discipline environment (including matrix management.) Preferred remote locations in IL, WI, NC, GA Fully Remote Role from these states: AL, AK, AR, AZ, DE, FL, GA, IA, ID, IL, IN, LA, KS, KY, ME, MI, MO, MS, MT, NC, ND, NE, NH, NM, NV, OH, OK, PA, SC, SD, TN, TX, UT, VA, WI, WV, WY. No relocation, No Sponsorship or transfer of visa for this position now or in the future Knowledge / Skills / Abilities Demonstrated knowledge of enterprise organization structures/workflow and business system architecture and technology Ability to interact and work through technical requirements with clients to formulate project design and implementation requirements. Demonstrated negotiation and facilitation skills and ability to explain/communicate technical design decisions to users Demonstrated strong written and verbal communications skills when consulting with internal and external partners Demonstrated leadership abilities to include project/staff coordination, motivating staff toward common goals, and mentoring new and existing staff Ability to handle multiple tasks, set appropriate priorities and accomplish assignments in a thorough and timely manner Strong organizational and analytical skills. Ability to gather, organize and present data. Strong problem and issue resolution skills Ability to handle multiple tasks, set appropriate priorities and accomplish assignments in a thorough and timely manner Physical Requirements and Working Conditions This position requires travel, therefore, will be exposed to weather and road conditions. Operates all equipment necessary to perform the job. Exposed to a normal office environment. Preferred Job Requirements Education Certification / License Experience Knowledge / Skills / Abilities DISCLAIMER All responsibilities and requirements are subject to possible modification to reasonably accommodate individuals with disabilities. This job description in no way states or implies that these are the only responsibilities to be performed by an employee occupying this job or position. Employees must follow any other job-related instructions and perform any other job-related duties requested by their leaders. Our Commitment to You: Advocate Health offers a comprehensive suite of Total Rewards: benefits and well-being programs, competitive compensation, generous retirement offerings, programs that invest in your career development and so much more – so you can live fully at and away from work, including: Compensation Base compensation listed within the listed pay range based on factors such as qualifications, skills, relevant experience, and/or training Premium pay such as shift, on call, and more based on a teammate's job Incentive pay for select positions Opportunity for annual increases based on performance Benefits and more Paid Time Off programs Health and welfare benefits such as medical, dental, vision, life, and Short- and Long-Term Disability Flexible Spending Accounts for eligible health care and dependent care expenses Family benefits such as adoption assistance and paid parental leave Defined contribution retirement plans with employer match and other financial wellness programs Educational Assistance Program Note: Eligibility for programs listed above may depend on your FTE or status (e.g., full-time, part-time, per diem, temporary, etc.); please ask a Recruiter for more information during an interview. About Advocate Health Advocate Health is the third-largest nonprofit, integrated health system in the United States, created from the combination of Advocate Aurora Health and Atrium Health. Providing care under the names Advocate Health Care in Illinois; Atrium Health in the Carolinas, Georgia and Alabama; and Aurora Health Care in Wisconsin, Advocate Health is a national leader in clinical innovation, health outcomes, consumer experience and value-based care. Headquartered in Charlotte, North Carolina, Advocate Health services nearly 6 million patients and is engaged in hundreds of clinical trials and research studies, with Wake Forest University School of Medicine serving as the academic core of the enterprise. It is nationally recognized for its expertise in cardiology, neurosciences, oncology, pediatrics and rehabilitation, as well as organ transplants, burn treatments and specialized musculoskeletal programs. Advocate Health employs 155,000 teammates across 69 hospitals and over 1,000 care locations, and offers one of the nation’s largest graduate medical education programs with over 2,000 residents and fellows across more than 200 programs. Committed to providing equitable care for all, Advocate Health provides more than $6 billion in annual community benefits. About Us This is Transformation One shared purpose brought us together. Now, as one of the 10 largest not-for-profit, integrated health systems in the United States, our combined strength and stability drives us forward. Starting with You Caring for nearly 3 million people has inspired a transformation. One in which the patient’s experience guides our vision and empowers us to offer new possibilities in our communities. Reshaping Access What is access?",
       "outcome": "live",
       "evidence": "title \"Manager IT Engineering - Infrastructure Shared Services\" shown on the page"
     },
@@ -445,37 +441,37 @@
       "company": "C.H. Robinson",
       "title": "Manager Software Engineering - AI Platform",
       "url": "https://chrobinson.wd5.myworkdayjobs.com/chrobinson/job/minnesota-remote/manager-software-engineering---ai-platform_r49969-1",
-      "checkedAt": "2026-12-22T09:16:50.691Z",
+      "checkedAt": "2026-12-23T09:02:32.937Z",
       "captureText": true,
       "finalUrl": "https://chrobinson.wd5.myworkdayjobs.com/chrobinson/job/minnesota-remote/manager-software-engineering---ai-platform_r49969-1",
-      "httpStatus": 200,
-      "pageTitle": "Careers",
+      "httpStatus": 429,
+      "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "Skip to main content C.H. Robinson uses cookies, pixel tags, and other technologies (“Cookies”) to collect information about your interactions, such as browser type, pages viewed, links clicked, and other actions you take in connection with our websites, online ads, and email. Only Required Cookies that enable core site functionality will function until you click “I Agree. View our Cookie Statement to learn more. Read Full Privacy Message Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself The page you are looking for doesn't exist. Search for Jobs C.H. Robinson Job Applicant Privacy Policy © 2026 Workday, Inc. All rights reserved.",
-      "outcome": "closed_text",
-      "evidence": "The page you are looking for doesn't exist"
+      "pageText": "Security Check Support ID: a6e63020bceda44c – Client IP: 4.155.252.120",
+      "outcome": "blocked",
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6e63020bceda44c – Client IP: 4.155.252.120"
     },
     {
       "id": "wd-crowdstrike-r29744",
       "company": "CrowdStrike",
       "title": "Engineer II - CICD Code Signing Automation (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Engineer-III---CICD-Code-Signing-Automation--Remote-_R29744",
-      "checkedAt": "2026-12-22T09:16:56.871Z",
+      "checkedAt": "2026-12-23T09:02:52.306Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Austin-TX/Engineer-III---CICD-Code-Signing-Automation--Remote-_R29744",
-      "httpStatus": 200,
-      "pageTitle": "Careers",
+      "httpStatus": 429,
+      "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself The page you are looking for doesn't exist. Search for Jobs Follow Us CrowdStrike Candidate Privacy Notice © 2026 Workday, Inc. All rights reserved.",
-      "outcome": "closed_text",
-      "evidence": "The page you are looking for doesn't exist"
+      "pageText": "Security Check Support ID: a6e630995cd292a6 – Client IP: 4.155.252.120",
+      "outcome": "blocked",
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a6e630995cd292a6 – Client IP: 4.155.252.120"
     },
     {
       "id": "x-healthedge-manager-engineering-8224",
       "company": "HealthEdge",
       "title": "Manager, Engineering",
       "url": "https://careers-healthedge.icims.com/jobs/8224/manager%2C-engineering/job",
-      "checkedAt": "2026-12-22T09:17:02.846Z",
+      "checkedAt": "2026-12-23T09:03:11.782Z",
       "captureText": true,
       "outcome": "robots_unavailable",
       "evidence": "robots.txt TypeError: fetch failed"
@@ -485,7 +481,7 @@
       "company": "Abnormal AI",
       "title": "Software Engineer 2 - Development Infrastructure",
       "url": "https://abnormal.ai/careers/jobs/3028f557-6064-4796-9964-c93be403d2d4",
-      "checkedAt": "2026-12-22T09:17:06.925Z",
+      "checkedAt": "2026-12-23T09:03:15.845Z",
       "captureText": true,
       "finalUrl": "https://abnormal.ai/careers/jobs/3028f557-6064-4796-9964-c93be403d2d4",
       "httpStatus": 200,
@@ -500,7 +496,7 @@
       "company": "Oracle",
       "title": "Lead Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/352215/",
-      "checkedAt": "2026-12-22T09:17:12.894Z",
+      "checkedAt": "2026-12-23T09:03:21.411Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/352215/",
       "httpStatus": 200,
@@ -515,7 +511,7 @@
       "company": "Oracle",
       "title": "Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/351585/",
-      "checkedAt": "2026-12-22T09:17:19.869Z",
+      "checkedAt": "2026-12-23T09:03:30.599Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/351585/",
       "httpStatus": 200,
@@ -530,7 +526,7 @@
       "company": "Oracle",
       "title": "Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/352059/",
-      "checkedAt": "2026-12-22T09:17:27.389Z",
+      "checkedAt": "2026-12-23T09:03:39.680Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/352059/",
       "httpStatus": 200,
@@ -549,7 +545,7 @@
       "company": "Oracle",
       "title": "Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/352438/",
-      "checkedAt": "2026-12-22T09:17:34.897Z",
+      "checkedAt": "2026-12-23T09:03:48.309Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/352438/",
       "httpStatus": 200,
@@ -564,7 +560,7 @@
       "company": "Oracle",
       "title": "Principal Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/353619/",
-      "checkedAt": "2026-12-22T09:17:42.523Z",
+      "checkedAt": "2026-12-23T09:03:56.402Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/353619/",
       "httpStatus": 200,
@@ -579,16 +575,12 @@
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350874/",
-      "checkedAt": "2026-12-22T09:17:50.620Z",
+      "checkedAt": "2026-12-23T09:04:05.615Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/350874/",
       "httpStatus": 200,
       "pageTitle": "Senior Site Reliability Engineer - Oracle Careers",
-      "jsonLd": {
-        "title": "Senior Site Reliability Engineer",
-        "datePosted": "2026-11-18T16:32:43.000Z",
-        "validThrough": null
-      },
+      "jsonLd": null,
       "pageText": "Skip to main content. View More Jobs Senior Site Reliability Engineer United States Job Identification 350874 Job Category Product and Research Posting Date 11/18/2026, 04:32 PM Role Individual Contributor Job Type Regular Employee Does this position require a security clearance? No Years 3 to 5+ years Additional Info Visa / work permit sponsorship is not available for this position Applicants are required to read, write, and speak the following languages English Job Description Building off our Cloud momentum, Oracle has formed a new organization - Health Data Intelligence Platform. This team will focus on product development and product strategy for Oracle Health, while building out a complete platform supporting modernized, automated healthcare. This is a net new line of business, constructed with an entrepreneurial spirit that promotes an upbeat and creative environment. We are unencumbered and will need your contribution to make it a special engineering center with the focus on excellence. Health Data Intelligence Platform has a rare opportunity to play a critical role in how Oracle Health products impact and redefine the healthcare industry by redefining how healthcare and technology intersect. You will have the opportunity to: · Reach billions of people with our products & services · Create technology in which truly impacts the world · Ability to have immediate impact on developing technology · Unlimited growth potential with inspiring work · Work with the best minds in the industry · Enjoy working in an open, diverse, and productive environment What You'll Do Service Ownership –You will be part of the SRE team, whose mission is the shared full stack ownership of a collection of services and/or technology areas, with our Development partners. Ownership Scope – As an SRE, you will understand the end-to-end configuration, technical dependencies, and overall behavioral characteristics of the production services you own. In partnership with your Development partners, you will have the responsibility to ensure that services are designed and delivered to be critical with focus on security, resiliency, scale, and performance. SREs are the ultimate authority and are accountable for the end-to-end performance and operability of the services they own. Service Design – As the Oracle Cloud evolves; you will partner with development teams in defining and implementing improvements in service architecture, both current and future. As an SRE, you will be a guide at articulating technical characteristics of your services and the dependencies between services, and guide Development teams to engineer and add premier capabilities to the Oracle Cloud service portfolio. As an SRE, you will support federal project submission process and security compliance for new platforms and system resources. Operations Engineering – You will understand and be able to communicate the scale, capacity, security, performance attributes and requirements of the services you own. You are a domain guide, able to understand and communicate every characteristic of your service stack, such as: o degradation and behavior under load of the services and their dependencies o end-to-end tuning needs, optimizing resource utilization, as load patterns fluctuate o Instrumentation and metrics that clearly describe the service behaviors o scaling requirements and patterns o resiliency and recoverability, ensuring that backup / restore and disaster recovery capabilities are implemented, tested and maintained o Security operations and vulnerability remediation, verifying vulnerabilities are patched or remediated while conforming to corporate and federal security standards and processes Automation – You will have a clear understanding of automation and orchestration principles, and will be eager to automate, wherever and whenever the possibility arises, while simultaneously eliminating technical debt. Automation must be part of your DNA. · Prevention - Once you have authoritatively resolved an issue, you will immediately work on how to more quickly resolve the problem next time, with the goal to eventually prevent the problem happening ever again · Technical Experts - As service owner, you are the ultimate partner concern point for complex or critical issues that have not yet been documented as SOPs for Level1 staff. You will usually get called in during major incidents as an SME, when the source of a problem is unclear. You will have the deep understanding of service topology and their dependencies required to solve issues and define mitigations. · Broad Interests - SREs are a rare mix of sysadmins and development Engineers, and as such have the ability to understand and explain the affect of product architecture decisions on the ability to run as distributed systems. They are driven by professional curiosity and a desire to a develop deep understanding of the their services and the technologies they depend upon. · Represent SRE - Proactive, self-motivated, customer-focused, organized, and a good communicator. SRE can be expected to represent Cloud products and engineering in critical forums. Responsibilities Key Responsibilities Minimum 4 years relevant experience. BS or MS degree in CS or equivalent domain specific experience to functional area. Technical Proficiencies Kubernetes, Linux, Github, CI/CD, Configuration As Code, Cloud Capacity Ingestion and Management: -Takes proactive steps to design and architect infrastructure and/or service according to terms for reliability and functionality. -Forecasts demands for infrastructure and responds to capacity needs, ensuring systems have sufficient resources to handle current and future workloads. -Collaborates with the software development team to develop infrastructures and features that are reliable and scalable according to deployment requirements. -Independently identifies opportunities for and drives prototyping (e.g., testing new applications or infrastructures, assisting in onboarding). Incident and Service Lifecycle Management: -Performs data collection, triage, technical analysis, and redirection to maintain and optimize operations and infrastructure reliability. -Independently monitors services, maintains up-to-date knowledge of their performance, and documents their condition. -Leverages comprehensive knowledge to perform incident response, root cause analyses, and/or maintenance on assigned services (e.g., software installs, version upgrades, security updates, backup and recovery). -Provides health and performance reporting and takes appropriate actions based on trends in data. -May independently perform provisioning to support infrastructure, applications, and services. -May perform standard and non-standard decommissioning (e.g., shutting down servers, removing data from databases) to remove objects that are no longer needed. Automation: -Identifies opportunities for automation and assesses potential benefits. -Develops automation tools or scripts to provide solutions, gather metrics, monitor, analyze, mitigate, or remediate issues/defects within infrastructures. -Independently conducts testing to ensure automation performs the task correctly and produces expected results. Technical Communication and Guidance: -Communicates the scale, capacity, security, performance attributes, and requirements of services and technology within and sometimes beyond immediate team. -Identifies and explains the potential impact of infrastructure, feature, and tool changes, considering their impact on team operations. Troubleshooting and Resolution: -Provides operational support for technology, escalating incidents and other standard and non-standard issues arising within Oracle services. -Participates in on-call shifts to address issues. -Resolves technical issues spanning various services, investigating and debugging products in order to reach SLOs (service level objectives). -Documents incidents and performs root cause analyses according to standard rep",
       "outcome": "live",
       "evidence": "title \"Senior Site Reliability Engineer\" shown on the page"
@@ -599,7 +591,7 @@
       "id": "board-burnsmcd-it",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
-      "checkedAt": "2026-12-22T09:17:58.327Z",
+      "checkedAt": "2026-12-23T09:04:14.008Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Jobs | Burns & McDonnell",
@@ -679,8 +671,8 @@
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 14,
+        "runs": 15,
+        "listedRuns": 15,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -691,7 +683,7 @@
       "id": "board-burnsmcd-programming",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/programming/jobs/",
-      "checkedAt": "2026-12-22T09:18:04.225Z",
+      "checkedAt": "2026-12-23T09:04:27.555Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/programming/jobs/",
       "httpStatus": 200,
       "pageTitle": "Programming Jobs | Burns & McDonnell",
@@ -736,8 +728,8 @@
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 14,
+        "runs": 15,
+        "listedRuns": 15,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-18",
@@ -748,7 +740,7 @@
       "id": "board-hntb-it",
       "company": "HNTB",
       "url": "https://hntb.jobs/job-category/information-technology-group/jobs/",
-      "checkedAt": "2026-12-22T09:18:10.231Z",
+      "checkedAt": "2026-12-23T09:04:33.694Z",
       "finalUrl": "https://hntb.jobs/job-category/information-technology-group/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Group Job | HNTB",
@@ -763,8 +755,8 @@
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 14,
+        "runs": 15,
+        "listedRuns": 15,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-15",
@@ -775,7 +767,7 @@
       "id": "board-oracle-sre",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
-      "checkedAt": "2026-12-22T09:18:27.741Z",
+      "checkedAt": "2026-12-23T09:04:40.854Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -796,7 +788,17 @@
         {
           "title": "Senior Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/354317/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Senior Site Reliability Engineer Nashville, TN, United States and 1 more TRENDING Oracle America, Inc. is seeking a Senior Site Reliability Engineer for the Oracle Health CWx US Public Client Ops depa"
+          "text": "Senior Site Reliability Engineer Nashville, TN, United States and 1 more Oracle America, Inc. is seeking a Senior Site Reliability Engineer for the Oracle Health CWx US Public Client Ops department. T"
+        },
+        {
+          "title": "Senior Site Reliability Engineer",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/353614/?keyword=site+reliability&location=United+States&locationId=300000000149325",
+          "text": "Senior Site Reliability Engineer Nashville, TN, United States and 1 more Oracle America, Inc. is seeking a Senior Site Reliability Engineer for the Oracle Health CWx US Public Client Ops department. T"
+        },
+        {
+          "title": "Principal Site Reliability Engineer",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/353619/?keyword=site+reliability&location=United+States&locationId=300000000149325",
+          "text": "Principal Site Reliability Engineer Nashville, TN, United States and 1 more Oracle is seeking an experienced, hands-on Principal Site Reliability Engineer to lead the design, reliability, security, an"
         },
         {
           "title": "Principal Site Reliability Engineer",
@@ -805,13 +807,8 @@
         },
         {
           "title": "Senior Site Reliability Engineer",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/353614/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Senior Site Reliability Engineer Nashville, TN, United States and 1 more BE THE FIRST TO APPLY Oracle America, Inc. is seeking a Senior Site Reliability Engineer for the Oracle Health CWx US Public Cl"
-        },
-        {
-          "title": "Principal Site Reliability Engineer",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/353619/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Principal Site Reliability Engineer Nashville, TN, United States and 1 more Oracle is seeking an experienced, hands-on Principal Site Reliability Engineer to lead the design, reliability, security, an"
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354179/?keyword=site+reliability&location=United+States&locationId=300000000149325",
+          "text": "Senior Site Reliability Engineer United States BE THE FIRST TO APPLY Takes proactive steps to design and architect infrastructure and service to ensure reliability and functionality."
         },
         {
           "title": "Principal Site Reliability Engineer",
@@ -847,19 +844,14 @@
           "title": "Principal Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/353852/?keyword=site+reliability&location=United+States&locationId=300000000149325",
           "text": "Principal Site Reliability Engineer United States Designs and architects infrastructure and service to ensure reliability and functionality."
-        },
-        {
-          "title": "Senior Site Reliability Engineer",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Senior Site Reliability Engineer United States TRENDING OCI Incident Response is the first line of defense in maintaining the high availability of Oracle’s cloud. We are looking for a Senior Site Reli"
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 14,
-        "newThisRun": 0,
-        "new30d": 10,
-        "lastNewAt": "2026-12-21",
+        "runs": 15,
+        "listedRuns": 15,
+        "newThisRun": 1,
+        "new30d": 11,
+        "lastNewAt": "2026-12-23",
         "resting": false
       }
     },
@@ -867,22 +859,91 @@
       "id": "board-oracle-em",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
-      "checkedAt": "2026-12-22T09:18:36.255Z",
-      "finalUrl": "https://gxpap-e.oracle.com/jobs/PlannedOutage.html",
+      "checkedAt": "2026-12-23T09:04:49.492Z",
+      "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
       "httpStatus": 200,
-      "pageTitle": "Oracle Careers",
-      "outcome": "empty",
-      "evidence": "no job links found; page starts: Skip to main content. Thank you for your interest in a career at Oracle We are upgrading our systems. We're working on",
-      "jobs": [],
-      "sampleLinks": [
-        "https://efip-test.fa.us6.oraclecloud.com/fndSetup/faces/deeplink?objType=IRC_RECRUITING&action=ICE_JOB_SEARCH_RESP"
+      "pageTitle": "Search Jobs - Oracle Careers",
+      "outcome": "listed",
+      "evidence": "14 job links listed (see \"jobs\")",
+      "count": 14,
+      "jobs": [
+        {
+          "title": "Senior Support Engineer",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354431/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Support Engineer Kansas City, MO, United States and 1 more Looking for Senior Support Engineer ready for a new challenge in a fast-paced environment focused on enhancing and supporting Oracle C"
+        },
+        {
+          "title": "Principal Site Reliability Engineer, Storage Architecture",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/353610/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Principal Site Reliability Engineer, Storage Architecture Kansas City, MO, United States and 2 more Design and improve the enterprise NAS and block storage that supports Oracle Health. Lead storage mo"
+        },
+        {
+          "title": "Support Engineer - Oracle Health",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/349004/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Support Engineer - Oracle Health Kansas City, MO, United States and 2 more TRENDING As a Support Engineer I, your role involves investigating and resolving front-end and back-end application issues th"
+        },
+        {
+          "title": "Senior Systems Engineer, Oracle Health",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/350422/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Systems Engineer, Oracle Health Nashville, TN, United States and 1 more This role combines infrastructure design with systems administration, application deployment, automation, patching, troub"
+        },
+        {
+          "title": "Supervisor, Customer Service",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354418/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Supervisor, Customer Service Kansas City, MO, United States and 2 more TRENDING Manages a team on resolving incoming service requests and manages the operation of customer service delivery, serving as"
+        },
+        {
+          "title": "Systems Engineer 1",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/350403/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Systems Engineer 1 Kansas City, MO, United States and 1 more Performs regular administration and learns to conduct basic performance trend analyses and server capacity."
+        },
+        {
+          "title": "Configuration Test Analyst - Oracle Health (hybrid Kansas City MO office)",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/349516/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Configuration Test Analyst - Oracle Health (hybrid Kansas City MO office) Kansas City, MO, United States and 3 more HOT JOB The Oracle Health Configuration Center is looking for a Configuration Test A"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/342314/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 3 more As an Associate Customer Service Solution Analyst in the Support organization, you will support customers by performing hig"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354386/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354381/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354383/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 2 more As a Senior Customer Service Specialist in the Support organization, you will support customers by performing high-level Or"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354399/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354388/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354401/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
+        }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 13,
-        "newThisRun": 0,
-        "new30d": 20,
-        "lastNewAt": "2026-12-22",
+        "runs": 15,
+        "listedRuns": 14,
+        "newThisRun": 1,
+        "new30d": 21,
+        "lastNewAt": "2026-12-23",
         "resting": false
       }
     },
@@ -890,7 +951,7 @@
       "id": "board-dell-sre",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-22T09:18:56.481Z",
+      "checkedAt": "2026-12-23T09:04:58.923Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
@@ -985,8 +1046,8 @@
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 14,
+        "runs": 15,
+        "listedRuns": 15,
         "newThisRun": 0,
         "new30d": 10,
         "lastNewAt": "2026-12-19",
@@ -997,7 +1058,7 @@
       "id": "board-dell-em",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
-      "checkedAt": "2026-12-22T09:19:03.006Z",
+      "checkedAt": "2026-12-23T09:05:06.990Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
@@ -1021,11 +1082,6 @@
           "text": "Senior Advisor, Engineering Project Management Round Rock, TX, United States"
         },
         {
-          "title": "Senior Principal Systems Development Engineer/Technical Program Manager (Custom Data Center Solutions)",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/304041/?keyword=engineering+manager&location=United+States",
-          "text": "Senior Principal Systems Development Engineer/Technical Program Manager (Custom Data Center Solutions) Round Rock, TX, United States"
-        },
-        {
           "title": "Senior Systems Engineer, Data Management",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/297947/?keyword=engineering+manager&location=United+States",
           "text": "Senior Systems Engineer, Data Management NC, United States"
@@ -1036,6 +1092,11 @@
           "text": "Factory Support, Hardware Principal Engineer El Paso, TX, United States"
         },
         {
+          "title": "Senior Principal Systems Development Engineer/Technical Program Manager (Custom Data Center Solutions)",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/304041/?keyword=engineering+manager&location=United+States",
+          "text": "Senior Principal Systems Development Engineer/Technical Program Manager (Custom Data Center Solutions) Round Rock, TX, United States"
+        },
+        {
           "title": "Agent Ops, Technical Product Management (Forward Deployed Engineer)",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/304402/?keyword=engineering+manager&location=United+States",
           "text": "Agent Ops, Technical Product Management (Forward Deployed Engineer) Round Rock, TX, United States"
@@ -1044,11 +1105,6 @@
           "title": "System Engineer - Senior Principal Hardware Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301671/?keyword=engineering+manager&location=United+States",
           "text": "System Engineer - Senior Principal Hardware Engineer Austin, TX, United States"
-        },
-        {
-          "title": "Software Principal Engineer",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/299386/?keyword=engineering+manager&location=United+States",
-          "text": "Software Principal Engineer Round Rock, TX, United States and 1 more"
         },
         {
           "title": "AI Engineer",
@@ -1086,14 +1142,14 @@
           "text": "Mechanical Principal Engineer Santa Clara, CA, United States"
         },
         {
+          "title": "Software Principal Engineer",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/299386/?keyword=engineering+manager&location=United+States",
+          "text": "Software Principal Engineer Round Rock, TX, United States and 1 more"
+        },
+        {
           "title": "Senior Principal Systems Development Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301608/?keyword=engineering+manager&location=United+States",
           "text": "Senior Principal Systems Development Engineer TX, United States"
-        },
-        {
-          "title": "Software Principal Engineers / Technical Staff, Networking",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303302/?keyword=engineering+manager&location=United+States",
-          "text": "Software Principal Engineers / Technical Staff, Networking Santa Clara, CA, United States"
         },
         {
           "title": "Principal Electrical Engineer",
@@ -1101,9 +1157,9 @@
           "text": "Principal Electrical Engineer Austin, TX, United States"
         },
         {
-          "title": "Firmware Senior Principal Engineer – System Development",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/292008/?keyword=engineering+manager&location=United+States",
-          "text": "Firmware Senior Principal Engineer – System Development Round Rock, TX, United States and 2 more"
+          "title": "Software Principal Engineers / Technical Staff, Networking",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303302/?keyword=engineering+manager&location=United+States",
+          "text": "Software Principal Engineers / Technical Staff, Networking Santa Clara, CA, United States"
         },
         {
           "title": "Product Manager - Security Planning",
@@ -1111,32 +1167,37 @@
           "text": "Product Manager - Security Planning Round Rock, TX, United States"
         },
         {
-          "title": "Cable & Optics Senior Principal Electrical Engineer",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301836/?keyword=engineering+manager&location=United+States",
-          "text": "Cable & Optics Senior Principal Electrical Engineer Santa Clara, CA, United States"
-        },
-        {
           "title": "System Management PdM",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301175/?keyword=engineering+manager&location=United+States",
           "text": "System Management PdM Round Rock, TX, United States"
         },
         {
-          "title": "Senior Consultant, Product Management SONiC and Fabric Management",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303959/?keyword=engineering+manager&location=United+States",
-          "text": "Senior Consultant, Product Management SONiC and Fabric Management Austin, TX, United States and 1 more"
+          "title": "Cable & Optics Senior Principal Electrical Engineer",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301836/?keyword=engineering+manager&location=United+States",
+          "text": "Cable & Optics Senior Principal Electrical Engineer Santa Clara, CA, United States"
         },
         {
           "title": "Customer Interface - Senior Principal Hardware Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301609/?keyword=engineering+manager&location=United+States",
           "text": "Customer Interface - Senior Principal Hardware Engineer Austin, TX, United States"
+        },
+        {
+          "title": "Senior Principal Engineer-Thermal Controls Strategy and Architecture",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/299273/?keyword=engineering+manager&location=United+States",
+          "text": "Senior Principal Engineer-Thermal Controls Strategy and Architecture Round Rock, TX, United States"
+        },
+        {
+          "title": "Technical Marketing Engineer – Rack-Scale Infrastructure & Customer Demonstrations",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301366/?keyword=engineering+manager&location=United+States",
+          "text": "Technical Marketing Engineer – Rack-Scale Infrastructure & Customer Demonstrations Round Rock, TX, United States"
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 14,
-        "newThisRun": 0,
-        "new30d": 29,
-        "lastNewAt": "2026-12-22",
+        "runs": 15,
+        "listedRuns": 15,
+        "newThisRun": 1,
+        "new30d": 30,
+        "lastNewAt": "2026-12-23",
         "resting": false
       }
     },
@@ -1144,18 +1205,28 @@
       "id": "board-dtcc-sre",
       "company": "DTCC",
       "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-22T09:19:10.346Z",
+      "checkedAt": "2026-12-23T09:05:14.548Z",
       "finalUrl": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - DTCC Candidate Experience Site Careers",
       "outcome": "listed",
-      "evidence": "16 job links listed (see \"jobs\")",
-      "count": 16,
+      "evidence": "17 job links listed (see \"jobs\")",
+      "count": 17,
       "jobs": [
         {
           "title": "Principal Site Reliability Engineer (Cloud, Observability & Automation)",
           "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214287/?keyword=site+reliability&location=United+States",
           "text": "Principal Site Reliability Engineer (Cloud, Observability & Automation) Jersey City, NJ, United States Posting Date10/27/2026 TRENDING"
+        },
+        {
+          "title": "Data Center Facilities Engineering Senior Associate",
+          "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214861/?keyword=site+reliability&location=United+States",
+          "text": "Data Center Facilities Engineering Senior Associate Brooklyn, NY, United States Posting Date12/22/2026 BE THE FIRST TO APPLY"
+        },
+        {
+          "title": "Principal Platform Engineer, Infrastructure Modernization",
+          "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/215183/?keyword=site+reliability&location=United+States",
+          "text": "Principal Platform Engineer, Infrastructure Modernization TX, United States and 1 more Posting Date12/22/2026"
         },
         {
           "title": "Senior Application Production Support Engineer (SRE)",
@@ -1208,11 +1279,6 @@
           "text": "Systems Engineering Principal Dallas, TX, United States and 1 more Posting Date09/23/2026"
         },
         {
-          "title": "Data Center Facilities Engineering Senior Associate",
-          "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214861/?keyword=site+reliability&location=United+States",
-          "text": "Data Center Facilities Engineering Senior Associate Brooklyn, NY, United States Posting Date10/23/2026 BE THE FIRST TO APPLY"
-        },
-        {
           "title": "Infrastructure Test Engineering Associate Director",
           "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/214705/?keyword=site+reliability&location=United+States",
           "text": "Infrastructure Test Engineering Associate Director Dallas, TX, United States and 1 more Posting Date09/21/2026 TRENDING The Information Technology group delivers secure, reliable technology solutions "
@@ -1234,11 +1300,11 @@
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 14,
-        "newThisRun": 0,
-        "new30d": 3,
-        "lastNewAt": "2026-12-18",
+        "runs": 15,
+        "listedRuns": 15,
+        "newThisRun": 1,
+        "new30d": 4,
+        "lastNewAt": "2026-12-23",
         "resting": false
       }
     },
@@ -1246,14 +1312,19 @@
       "id": "board-archer",
       "company": "Archer (GRC software, formerly RSA Archer)",
       "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
-      "checkedAt": "2026-12-22T09:19:18.040Z",
+      "checkedAt": "2026-12-23T09:05:22.796Z",
       "finalUrl": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
       "httpStatus": 200,
       "pageTitle": "My Job Search",
       "outcome": "listed",
-      "evidence": "11 job links listed (see \"jobs\")",
-      "count": 11,
+      "evidence": "12 job links listed (see \"jobs\")",
+      "count": 12,
       "jobs": [
+        {
+          "title": "IT Business Application Analyst",
+          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=c0fade9c-0013-4d8a-9d63-e5cf5a8b5a7d",
+          "titleFrom": "page JSON"
+        },
         {
           "title": "Pre-Sales Consultant",
           "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=9ea9e2b9-f45e-49a6-9674-52f64013ef31",
@@ -1311,11 +1382,11 @@
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 11,
-        "newThisRun": 0,
-        "new30d": 1,
-        "lastNewAt": "2026-12-19",
+        "runs": 15,
+        "listedRuns": 12,
+        "newThisRun": 1,
+        "new30d": 2,
+        "lastNewAt": "2026-12-23",
         "resting": false
       }
     },
@@ -1323,18 +1394,18 @@
       "id": "board-abnormal",
       "company": "Abnormal AI (formerly Abnormal Security)",
       "url": "https://abnormal.ai/careers/open-roles",
-      "checkedAt": "2026-12-22T09:19:25.318Z",
+      "checkedAt": "2026-12-23T09:05:31.098Z",
       "finalUrl": "https://abnormal.ai/careers/open-roles",
       "httpStatus": 200,
       "pageTitle": "Open Roles | Abnormal AI",
       "outcome": "listed",
-      "evidence": "78 job links listed (see \"jobs\")",
-      "count": 78,
+      "evidence": "79 job links listed (see \"jobs\")",
+      "count": 79,
       "jobs": [
         {
           "title": "Customer Success Manager, Enterprise - Northeast",
           "url": "https://abnormal.ai/careers/jobs/9a8dfd49-0122-4a60-b21b-07092bdae4e5",
-          "text": "Customer Success Manager, Enterprise - Northeast CUSTOMER SUCCESS MASSACHUSETTS REMOTE →"
+          "text": "Customer Success Manager, Enterprise - Northeast CUSTOMER SUCCESS USA REMOTE →"
         },
         {
           "title": "Customer Success Manager, Enterprise (Florida)",
@@ -1347,9 +1418,9 @@
           "text": "Customer Success Manager, Enterprise (Missouri Valley) CUSTOMER SUCCESS USA REMOTE →"
         },
         {
-          "title": "Director, Customer Success - Public Sector",
+          "title": "Director, Customer Success, Public Sector",
           "url": "https://abnormal.ai/careers/jobs/298ceda0-9cc4-4fd9-871e-0994e298f32b",
-          "text": "Director, Customer Success - Public Sector CUSTOMER SUCCESS USA REMOTE →"
+          "text": "Director, Customer Success, Public Sector CUSTOMER SUCCESS USA REMOTE →"
         },
         {
           "title": "Renewals Manager",
@@ -1364,7 +1435,7 @@
         {
           "title": "Sr. Customer Success Manager",
           "url": "https://abnormal.ai/careers/jobs/3003449c-a02f-4eb6-890e-5129474469ad",
-          "text": "Sr. Customer Success Manager CUSTOMER SUCCESS LAS VEGAS - NEVADA ON-SITE →"
+          "text": "Sr. Customer Success Manager CUSTOMER SUCCESS USA REMOTE →"
         },
         {
           "title": "L1 Technical Support Engineer, (Spanish Speaking)",
@@ -1452,14 +1523,14 @@
           "text": "Tech Lead Manager - Product Engineering (Identity Security) ENGINEERING BAY AREA, CA - HYBRID HYBRID →"
         },
         {
-          "title": "Financial Analyst, Corporate Finance & Finance Systems",
+          "title": "Sr. Financial Analyst, Pigment",
           "url": "https://abnormal.ai/careers/jobs/d0a039db-c919-4e53-9dad-c2bd9d5ed7d7",
-          "text": "Financial Analyst, Corporate Finance & Finance Systems FINANCE USA REMOTE →"
+          "text": "Sr. Financial Analyst, Pigment FINANCE USA REMOTE →"
         },
         {
-          "title": "Senior Manager, Sales Compensation & Commissions",
+          "title": "Sr. Manager, Sales Compensation & Commissions",
           "url": "https://abnormal.ai/careers/jobs/9ac60b48-7394-4477-b27e-9d79dc2bbc53",
-          "text": "Senior Manager, Sales Compensation & Commissions FINANCE USA REMOTE →"
+          "text": "Sr. Manager, Sales Compensation & Commissions FINANCE USA REMOTE →"
         },
         {
           "title": "Channel Enablement Manager",
@@ -1509,7 +1580,7 @@
         {
           "title": "People Program Manager",
           "url": "https://abnormal.ai/careers/jobs/ac5b9b01-431c-43d8-8b8d-16c8720a3261",
-          "text": "People Program Manager PEOPLE NEW YORK REMOTE →"
+          "text": "People Program Manager PEOPLE USA REMOTE →"
         },
         {
           "title": "Talent Acquisition Partner",
@@ -1543,13 +1614,13 @@
         },
         {
           "title": "AI Security Sales Executive",
-          "url": "https://abnormal.ai/careers/jobs/6e1b5ea5-2e14-4c3f-aa15-8f511965ff65",
-          "text": "AI Security Sales Executive SALES UNITED KINGDOM REMOTE →"
+          "url": "https://abnormal.ai/careers/jobs/671947f0-4ce8-473a-b2fd-a5e63d9aed70",
+          "text": "AI Security Sales Executive SALES AUSTRALIA REMOTE →"
         },
         {
           "title": "AI Security Sales Executive",
-          "url": "https://abnormal.ai/careers/jobs/4c5988a4-ecc5-46bb-85eb-5cf7a1d9682a",
-          "text": "AI Security Sales Executive SALES USA REMOTE →"
+          "url": "https://abnormal.ai/careers/jobs/6e1b5ea5-2e14-4c3f-aa15-8f511965ff65",
+          "text": "AI Security Sales Executive SALES UNITED KINGDOM REMOTE →"
         },
         {
           "title": "AI Security Sales Executive, North Central",
@@ -1570,6 +1641,11 @@
           "title": "AI Security Sales Executive, Southeast",
           "url": "https://abnormal.ai/careers/jobs/bfd4c803-9e1d-480b-934d-691abe588fdf",
           "text": "AI Security Sales Executive, Southeast SALES USA REMOTE →"
+        },
+        {
+          "title": "AI Security Sales Executive, TOLA",
+          "url": "https://abnormal.ai/careers/jobs/4c5988a4-ecc5-46bb-85eb-5cf7a1d9682a",
+          "text": "AI Security Sales Executive, TOLA SALES USA REMOTE →"
         },
         {
           "title": "Area Vice President, South Central",
@@ -1593,6 +1669,11 @@
         },
         {
           "title": "Enterprise Account Executive",
+          "url": "https://abnormal.ai/careers/jobs/9e78304e-2f23-4f2e-a5b4-a20902127987",
+          "text": "Enterprise Account Executive SALES JAPAN REMOTE →"
+        },
+        {
+          "title": "Enterprise Account Executive",
           "url": "https://abnormal.ai/careers/jobs/c44f077d-d520-4d45-b4e9-355871ff94af",
           "text": "Enterprise Account Executive SALES SWEDEN REMOTE →"
         },
@@ -1600,11 +1681,6 @@
           "title": "Enterprise Account Executive",
           "url": "https://abnormal.ai/careers/jobs/750e8514-df7d-4045-bab4-3a6f43930fb9",
           "text": "Enterprise Account Executive SALES UNITED KINGDOM REMOTE →"
-        },
-        {
-          "title": "Enterprise Account Executive - Japan",
-          "url": "https://abnormal.ai/careers/jobs/9e78304e-2f23-4f2e-a5b4-a20902127987",
-          "text": "Enterprise Account Executive - Japan SALES JAPAN HYBRID →"
         },
         {
           "title": "Enterprise Account Executive, Chicago",
@@ -1622,14 +1698,14 @@
           "text": "Major Account Executive, NYC SALES USA REMOTE →"
         },
         {
-          "title": "Mid-Market Account Executive",
+          "title": "Mid-Market Account Executive, Philly",
           "url": "https://abnormal.ai/careers/jobs/e7eeefbf-c7f8-4193-837d-9aa706ebcc77",
-          "text": "Mid-Market Account Executive SALES LAS VEGAS - NEVADA REMOTE →"
+          "text": "Mid-Market Account Executive, Philly SALES LAS VEGAS - NEVADA REMOTE →"
         },
         {
-          "title": "Mid-Market Account Executive",
+          "title": "Mid-Market Account Executive, Tampa",
           "url": "https://abnormal.ai/careers/jobs/6f124c87-4db5-4f20-b779-bd510c98782c",
-          "text": "Mid-Market Account Executive SALES LAS VEGAS - NEVADA REMOTE →"
+          "text": "Mid-Market Account Executive, Tampa SALES LAS VEGAS - NEVADA REMOTE →"
         },
         {
           "title": "Mid-Market Sales Manager, France & Benelux",
@@ -1642,9 +1718,9 @@
           "text": "MidMarket Sales Engineer - Ohio Valley SALES USA REMOTE →"
         },
         {
-          "title": "Regional Sales Director",
+          "title": "Regional Sales Director, Northwest",
           "url": "https://abnormal.ai/careers/jobs/d3d3825b-25f0-4144-9d97-5de4d4ad92f8",
-          "text": "Regional Sales Director SALES LAS VEGAS - NEVADA REMOTE →"
+          "text": "Regional Sales Director, Northwest SALES LAS VEGAS - NEVADA REMOTE →"
         },
         {
           "title": "Sales Development Representative",
@@ -1662,9 +1738,9 @@
           "text": "Sales Development Representative, German Speaking SALES IRELAND REMOTE →"
         },
         {
-          "title": "Sales Engineer - Japan",
+          "title": "Sales Engineer",
           "url": "https://abnormal.ai/careers/jobs/26241f62-44d9-4ef3-880c-73887f95ea0f",
-          "text": "Sales Engineer - Japan SALES JAPAN REMOTE →"
+          "text": "Sales Engineer SALES JAPAN REMOTE →"
         },
         {
           "title": "Sales Engineering Manager, MidMarket",
@@ -1723,60 +1799,23 @@
         }
       ],
       "stats": {
-        "runs": 14,
-        "listedRuns": 14,
-        "newThisRun": 0,
-        "new30d": 18,
-        "lastNewAt": "2026-12-22",
+        "runs": 15,
+        "listedRuns": 15,
+        "newThisRun": 1,
+        "new30d": 19,
+        "lastNewAt": "2026-12-23",
         "resting": false
       }
-    },
+    }
+  ],
+  "boardsSkipped": [
     {
       "id": "board-kctechcouncil",
-      "company": "KC Tech Council job board (many KC employers)",
-      "url": "https://business.kctechcouncil.com/jobs",
-      "checkedAt": "2026-12-22T09:19:29.868Z",
-      "finalUrl": "https://business.kctechcouncil.com/jobs",
-      "httpStatus": 403,
-      "pageTitle": "Just a moment...",
-      "outcome": "blocked",
-      "evidence": "HTTP 403 Just a moment... business.kctechcouncil.com Performing security verification This website uses a security service to protect against mal",
-      "jobs": [],
-      "stats": {
-        "runs": 7,
-        "listedRuns": 0,
-        "newThisRun": 0,
-        "new30d": 0,
-        "lastNewAt": null,
-        "resting": true,
-        "restedThisRun": "7 runs in a row without a job list"
-      }
+      "reason": "resting since 2026-12-22: 7 runs in a row without a job list"
     },
     {
       "id": "board-visa",
-      "company": "Visa",
-      "url": "https://corporate.visa.com/en/jobs/",
-      "checkedAt": "2026-12-22T09:19:49.622Z",
-      "finalUrl": "https://visa.wd5.myworkdayjobs.com/Visa",
-      "httpStatus": 200,
-      "pageTitle": "Search for Jobs",
-      "outcome": "empty",
-      "evidence": "no job links found; page starts: Skip to main content Welcome to our new career portal! Create your new profile today to ensure your information is cur",
-      "jobs": [],
-      "sampleLinks": [
-        "https://visa.wd5.myworkdayjobs.com/Visa",
-        "https://visa.wd5.myworkdayjobs.com/Visa/page/d48eccdc23121000bb4da1e2b8f30000",
-        "https://corporate.visa.com/en/careers.html"
-      ],
-      "stats": {
-        "runs": 7,
-        "listedRuns": 0,
-        "newThisRun": 0,
-        "new30d": 0,
-        "lastNewAt": null,
-        "resting": true,
-        "restedThisRun": "7 runs in a row without a job list"
-      }
+      "reason": "resting since 2026-12-22: 7 runs in a row without a job list"
     }
   ],
   "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36",
@@ -1909,9 +1948,9 @@
         "/api/jobs?keywords=devops"
       ],
       "why": "H&R Block careers site; refused the browser check with HTTP 403 on 10/23",
-      "status": 200,
+      "status": 404,
       "finalUrl": "https://careers.hrblock.com/robots.txt",
-      "text": "<!doctype html> <html lang=\"en\" data-beasties-container> <head> <meta charset=\"utf-8\"> <title>Temporarily unavailable | H&amp;R Block</title> <base href=\"/\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <style>@layer properties;@layer theme,base,primeng,components,utilities;@layer theme,base,components,utilities;@layer theme{:root{--font-sans:-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\";--font-mono:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace;--color-red-700:oklch(50.5% .213 27.518);--color-white:#fff;--spacing:.25rem;--text-sm:.875rem;--text-sm--line-height:calc(1.25 / .875);--text-base:1rem;--text-base--line-height:1.5 ;--text-lg:1.125rem;--text-lg--line-height:calc(1.75 / 1.125);--text-3xl:1.875rem;--text-3xl--line-height:1.2 ;--text-5xl:3rem;--text-5xl--line-height:1;--font-weight-normal:400;--font-weight-bold:700;--tracking-tight:-.025em;--leading-tight:1.25;--leading-snug:1.375;--leading-normal:1.5;--leading-relaxed:1.625;--radius-md:.375rem;--radius-lg:.5rem;--radius-xl:.75rem;--default-font-family:var(--font-sans);--default-mono-font-family:var(--font-mono)}}@layer base{*,:after,:before{box-sizing:border-box;margin:0;padding:0;border:0 solid}html{line-height:1.5;-webkit-text-size-adjust:100%;tab-size:4;font-family:var(--default-font-family, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\");font-feature-settings:var(--default-font-feature-settings, normal);font-variation-settings:var(--default-font-variation-settings, normal);-webkit-tap-highlight-color:transparent}}@layer utilities{.font-\\[Arial\\,Helvetica\\,sans-serif\\]{font-family:Arial,Helvetica,sans-serif}}@property --tw-space-y-reverse{syntax:\"*\";inherits:false;initial-value:0;}@property --tw-border-style{syntax:\"*\";inherits:false;initial-value:solid;}@property --tw-leading{syntax:\"*\";inherits:false;}@property --tw-font-weight{syntax:\"*\";inherits:false;}@property --tw-tracking{syntax:\"*\";inherits:false;}@property --tw-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-shadow-color{syntax:\"*\";inherits:false;}@property --tw-shadow-alpha{syntax:\"<percentage>\";inherits:false;initial-value:100%;}@property --tw-inset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-inset-shadow-color{syntax:\"*\";inherits:false;}@property --tw-inset-shadow-alpha{syntax:\"<percentage>\";inherits:false;initial-value:100%;}@property --tw-ring-color{syntax:\"*\";inherits:false;}@property --tw-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-inset-ring-color{syntax:\"*\";inherits:false;}@property --tw-inset-ring-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@property --tw-ring-inset{syntax:\"*\";inherits:false;}@property --tw-ring-offset-width{syntax:\"<length>\";inherits:false;initial-value:0px;}@property --tw-ring-offset-color{syntax:\"*\";inherits:false;initial-value:#fff;}@property --tw-ring-offset-shadow{syntax:\"*\";inherits:false;initial-value:0 0 #0000;}@layer properties{@supports ((-webkit-hyphens: none) and (not (margin-trim: block))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))){*,:before,:after{--tw-space-y-reverse:0;--tw-border-style:solid;--tw-leading:initial;--tw-font-weight:initial;--tw-tracking:initial;--tw-shadow:0 0 #0000;--tw-shadow-color:initial;--tw-shadow-alpha:100%;--tw-inset-shadow:0 0 #0000;--tw-inset-shadow-color:initial;--tw-inset-shadow-alpha:100%;--tw-ring-color:initial;--tw-ring-shadow:0 0 #0000;--tw-inset-ring-color:initial;--tw-inset-ring-shadow:0 0 #0000;--tw-ring-inset:initial;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-offset-shadow:0 0 #0000}}}</style><link rel=\"stylesheet\" href=\"styles-BXHNWP64.css\" media=\"print\" onload=\"this.media='all'\"><noscript><link rel=\"stylesheet\" href=\"styles-BXHNWP64.css\"></noscript></head> <body class=\"font-[Arial,Helvetica,sans-serif]\"> <app-root></app-root> <link rel=\"modulepreload\" href=\"chunk-DHANCWYL.js\"><link rel=\"modulepreload\" href=\"chunk-ZX57IO42.js\"><script src=\"main-RY7CRQYE.js\" type=\"module\"></script></body> </html>",
+      "text": "",
       "verdicts": {
         "/": {
           "open-jobs-data-liveness": {
@@ -2692,7 +2731,8 @@
     "robots_unavailable": 2,
     "live": 25,
     "blocked": 9,
-    "closed_text": 2
+    "unclear": 1,
+    "redirected": 1
   },
-  "seconds": 503
+  "seconds": 495
 }
