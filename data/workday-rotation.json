@@ -57,8 +57,9 @@
       "lastOutcome": "error: sitemap: HTTP 429"
     },
     "Comcast": {
-      "lastTriedAt": "2026-12-21T13:21:37.129Z",
-      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+      "lastTriedAt": "2026-12-24T09:01:52.040Z",
+      "lastOutcome": "ok",
+      "lastReadAt": "2026-12-24T09:01:52.040Z"
     },
     "CVS Health": {
       "lastTriedAt": "2026-12-21T13:21:37.129Z",
@@ -109,6 +110,10 @@
       "lastTriedAt": "2026-12-23T08:56:07.301Z",
       "lastOutcome": "ok",
       "lastReadAt": "2026-12-23T08:56:07.301Z"
+    },
+    "Humana": {
+      "lastTriedAt": "2026-12-24T09:01:52.040Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
     }
   },
   "runs": [
@@ -331,11 +336,31 @@
       ],
       "ok": 1,
       "first429": "Centene"
+    },
+    {
+      "at": "2026-12-24T09:01:52.040Z",
+      "plan": "daily: one open-shard tenant, then one wd1 or wd5 tenant, 30s apart, priority first",
+      "perRun": 2,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "Comcast",
+          "status": "ok",
+          "jobs": 15
+        },
+        {
+          "company": "Humana",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        }
+      ],
+      "ok": 1,
+      "first429": "Humana"
     }
   ],
   "strict": {
-    "turns": 1,
-    "refused": 1,
+    "turns": 2,
+    "refused": 2,
     "restUntil": null
   }
 }
