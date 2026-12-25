@@ -114,6 +114,15 @@
     "Humana": {
       "lastTriedAt": "2026-12-24T09:01:52.040Z",
       "lastOutcome": "error: sitemap: HTTP 429"
+    },
+    "ModMed": {
+      "lastTriedAt": "2026-12-25T09:14:22.262Z",
+      "lastOutcome": "ok",
+      "lastReadAt": "2026-12-25T09:14:22.262Z"
+    },
+    "The Cigna Group": {
+      "lastTriedAt": "2026-12-25T09:14:22.262Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
     }
   },
   "runs": [
@@ -356,11 +365,31 @@
       ],
       "ok": 1,
       "first429": "Humana"
+    },
+    {
+      "at": "2026-12-25T09:14:22.262Z",
+      "plan": "daily: one open-shard tenant, then one wd1 or wd5 tenant, 30s apart, priority first",
+      "perRun": 2,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "ModMed",
+          "status": "ok",
+          "jobs": 100
+        },
+        {
+          "company": "The Cigna Group",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        }
+      ],
+      "ok": 1,
+      "first429": "The Cigna Group"
     }
   ],
   "strict": {
-    "turns": 2,
-    "refused": 2,
-    "restUntil": null
+    "turns": 3,
+    "refused": 3,
+    "restUntil": "2027-01-01T09:14:22.262Z"
   }
 }
