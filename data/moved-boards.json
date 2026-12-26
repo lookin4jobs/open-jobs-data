@@ -102,5 +102,32 @@
     "reason": "empty",
     "checkedAt": "2026-12-25T09:14:46.185Z",
     "found": []
+  },
+  "Penn Mutual": {
+    "from": "workable pennmutual",
+    "reason": "empty",
+    "checkedAt": "2026-12-26T08:49:43.787Z",
+    "found": []
+  },
+  "Ghost Foundation": {
+    "from": "workable ghost",
+    "reason": "empty",
+    "checkedAt": "2026-12-26T08:49:51.954Z",
+    "found": [
+      {
+        "platform": "greenhouse",
+        "slug": "ghost",
+        "jobs": 4,
+        "sample": "Director, Financial Planning & Analysis",
+        "sampleUrl": "https://www.ghst.io/jobs?gh_jid=4699795005"
+      },
+      {
+        "platform": "ashby",
+        "slug": "ghost",
+        "jobs": 4,
+        "sample": "Member of Technical Staff - Product",
+        "sampleUrl": "https://jobs.ashbyhq.com/ghost/a286999a-de8d-486f-9a06-a0de5d947bfd/application"
+      }
+    ]
   }
 }
