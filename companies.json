@@ -1997,8 +1997,8 @@
   },
   {
     "name": "Altana",
-    "platform": "greenhouse",
-    "slug": "altanaai"
+    "platform": "ashby",
+    "slug": "altana"
   },
   {
     "name": "Outside",
@@ -3856,6 +3856,16 @@
     "name": "Pivotal Health",
     "platform": "ashby",
     "slug": "pivotal-health"
+  },
+  {
+    "name": "Cortex",
+    "platform": "greenhouse",
+    "slug": "cortex"
+  },
+  {
+    "name": "Updater",
+    "platform": "greenhouse",
+    "slug": "updater"
   },
   {
     "name": "Anaconda",
