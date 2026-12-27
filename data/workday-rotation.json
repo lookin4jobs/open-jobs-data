@@ -62,8 +62,8 @@
       "lastReadAt": "2026-12-24T09:01:52.040Z"
     },
     "CVS Health": {
-      "lastTriedAt": "2026-12-21T13:21:37.129Z",
-      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+      "lastTriedAt": "2026-12-27T09:01:12.930Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
     },
     "CrowdStrike": {
       "lastTriedAt": "2026-12-21T13:21:37.129Z",
@@ -404,11 +404,26 @@
       ],
       "ok": 0,
       "first429": "Novartis"
+    },
+    {
+      "at": "2026-12-27T09:01:12.930Z",
+      "plan": "daily: one tenant a run, the most overdue (priority every 21 days, open shards 45, other wd1 and wd5 180)",
+      "perRun": 1,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "CVS Health",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        }
+      ],
+      "ok": 0,
+      "first429": "CVS Health"
     }
   ],
   "strict": {
-    "turns": 3,
-    "refused": 0,
+    "turns": 4,
+    "refused": 1,
     "restUntil": null,
     "resetNote": "12/26/2026: rest cleared by Claude chat (Kevin approved). The three refusals were all second requests of a run, not a fair test of wd1 and wd5."
   }
