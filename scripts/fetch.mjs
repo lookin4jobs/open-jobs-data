@@ -247,7 +247,18 @@ const WORKDAY_SITEMAP_GAP_MS = 8000;
 // only: extra runs are never used to get more reads. Tenants not read keep
 // their last read jobs (marked carriedFrom). data/workday-rotation.json keeps
 // the record. Set WORKDAY_ROTATION=0 to read every tenant as before.
-const WORKDAY_PLAN = { name: 'daily: one open-shard tenant, then one wd1 or wd5 tenant, 30s apart, priority first', gapMs: 30000 };
+// 12/26/2026 (Kevin approved the retro's fix): the second request of a run was
+// refused 7 times out of 7 since 12/17 while the first was answered 7 times out
+// of 11, so the wd1 and wd5 tenants, which always went second, were rested
+// without a fair try. Each run now reads ONE tenant: the one most overdue for
+// its turn. Priority names are due every WORKDAY_DUE_DAYS.priority days, other
+// open-shard tenants every .open days and the other wd1 and wd5 tenants every
+// .other days (63 tenants and about one read a day do not allow more). While
+// wd1 and wd5 rest, only open-shard tenants are read. A rest resets the refusal
+// count, so after a rest it again takes three refused turns in a row to rest.
+// Tenants not read keep their last jobs (WORKDAY_CARRY_MAX_DAYS).
+const WORKDAY_PLAN = { name: 'daily: one tenant a run, the most overdue (priority every 21 days, open shards 45, other wd1 and wd5 180)', gapMs: 30000 };
+const WORKDAY_DUE_DAYS = { priority: 21, open: 45, other: 180 };
 const WORKDAY_STRICT_SHARDS = ['wd1', 'wd5'];
 const WORKDAY_PRIORITY = ['Centene', 'Humana', 'The Cigna Group', 'CVS Health', 'CrowdStrike', 'CareSource', 'WellSky',
   'Blue Cross and Blue Shield of Kansas City', 'CDW', 'Elevance Health', 'McKesson', 'Teladoc Health'];
@@ -261,13 +272,14 @@ function pickWorkday(all, state, now = Date.now()) {
   // Skipped turns are not tries: before 12/21 they were stamped like one.
   const tried = (c) => { const t = state.tenants?.[c.name]; return !t || /breaker open/.test(t.lastOutcome ?? '') ? '' : t.lastTriedAt ?? ''; };
   const rank = (c) => { const i = WORKDAY_PRIORITY.indexOf(c.name); return i < 0 ? WORKDAY_PRIORITY.length : i; };
-  const oldest = (list) => [...list].sort((a, b) => tried(a).localeCompare(tried(b)) || rank(a) - rank(b) || a.name.localeCompare(b.name))[0];
-  const strictAll = all.filter(workdayStrict);
-  const wanted = strictAll.filter((c) => WORKDAY_PRIORITY.includes(c.name));
-  const others = strictAll.filter((c) => !WORKDAY_PRIORITY.includes(c.name));
-  const pool = (state.strict?.turns ?? 0) % 5 === 4 && others.length ? others : wanted.length ? wanted : others;
   const resting = Date.parse(state.strict?.restUntil ?? '') > now;
-  return [oldest(all.filter((c) => !workdayStrict(c))), resting ? undefined : oldest(pool)].filter(Boolean);
+  const dueDays = (c) => WORKDAY_PRIORITY.includes(c.name) ? WORKDAY_DUE_DAYS.priority : workdayStrict(c) ? WORKDAY_DUE_DAYS.other : WORKDAY_DUE_DAYS.open;
+  // How far past its due date a tenant is, as a share of its interval. Never tried counts as most overdue.
+  const overdue = (c) => { const t = Date.parse(tried(c)); return Number.isFinite(t) ? (now - t) / (dueDays(c) * 86400000) : Infinity; };
+  const pool = all.filter((c) => !(resting && workdayStrict(c)));
+  const byOverdue = (x, y) => (x === y ? 0 : x > y ? -1 : 1); // Infinity-safe, most overdue first
+  const pick = [...pool].sort((a, b) => byOverdue(overdue(a), overdue(b)) || rank(a) - rank(b) || a.name.localeCompare(b.name))[0];
+  return [pick].filter(Boolean);
 }
 let workdayGapMs = WORKDAY_SITEMAP_GAP_MS;
 function slugWords(s) {
@@ -938,6 +950,34 @@ async function readPreviousSummary() {
 const MOVED_PER_RUN = 4;
 const MOVED_RECHECK_DAYS = 14;
 const MOVED_PLATFORMS = ['greenhouse', 'lever', 'ashby', 'workable', 'recruitee', 'rippling'];
+// 12/26/2026 (retro): finds a person has ruled out as another company, as "platform slug".
+// Ghost Foundation is not the Ghost on greenhouse (ghst.io) or on ashby.
+const MOVED_IGNORE = { 'Ghost Foundation': ['greenhouse ghost', 'ashby ghost'] };
+const ATS_HOSTS = /(?:^|\.)(?:greenhouse\.io|lever\.co|ashbyhq\.com|workable\.com|recruitee\.com|rippling\.com)$/i;
+// A find is named after the company when the board's own name (Greenhouse gives one) or a
+// careers site of its own (an apply link off the ATS host) carries a word of the company's
+// name. nameCheck: "match", "mismatch" (dropped) or "unknown" (kept for a person to confirm).
+// "mismatch" only when every sign there is disagrees: the board name (Greenhouse) and an
+// off-ATS host. One sign that agrees is "match", no sign either way is "unknown".
+async function movedNameCheck(c, platform, slug, sampleUrl) {
+  // Words in parentheses count too: "Sword Health (Headspace)" can move under either name.
+  const words = c.name.toLowerCase().replace(/\.(com|ai|io)\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim().split(' ');
+  const strong = words.filter((w) => w.length > 2 && !['inc', 'the', 'and', 'labs', 'group', 'health', 'technologies', 'company'].includes(w));
+  if (!strong.length) return 'unknown'; // N, Ro, BD: too short to judge
+  const has = (s) => strong.some((w) => String(s ?? '').toLowerCase().replace(/[^a-z0-9]+/g, '').includes(w));
+  const signs = [];
+  if (platform === 'greenhouse') {
+    try {
+      const { data, notFound } = await getJson(`https://boards-api.greenhouse.io/v1/boards/${encodeURIComponent(slug)}`);
+      if (!notFound && data?.name) signs.push(has(data.name));
+    } catch { /* no board name */ }
+  }
+  let host = '';
+  try { host = new URL(sampleUrl).host; } catch { /* no link */ }
+  if (host && !ATS_HOSTS.test(host)) signs.push(has(host));
+  if (!signs.length) return 'unknown';
+  return signs.some(Boolean) ? 'match' : 'mismatch';
+}
 async function findMovedBoards(companies, statuses) {
   const FILE = path.join(ROOT, 'data', 'moved-boards.json');
   let state = {};
@@ -946,7 +986,10 @@ async function findMovedBoards(companies, statuses) {
     const missing = new Map(statuses.filter((s) => MOVED_PLATFORMS.concat('smartrecruiters').includes(s.platform)
       && ((s.status === 'not-found' && s.httpStatus !== 403) || (s.status === 'ok' && !s.jobs))).map((s) => [s.company, s.status === 'ok' ? 'empty' : 'not-found']));
     for (const name of Object.keys(state)) if (!missing.has(name)) delete state[name]; // fixed, or listing jobs again
-    const due = companies.filter((c) => missing.has(c.name) && !(Date.now() - Date.parse(state[c.name]?.checkedAt ?? '') < MOVED_RECHECK_DAYS * 86400000))
+    // A company is looked up again after MOVED_RECHECK_DAYS, or at once when its reason changed
+    // (an empty board that now reads not-found, as Coursera did on 12/24).
+    const due = companies.filter((c) => missing.has(c.name) && (state[c.name]?.reason !== missing.get(c.name)
+      || !(Date.now() - Date.parse(state[c.name]?.checkedAt ?? '') < MOVED_RECHECK_DAYS * 86400000)))
       .sort((a, b) => (missing.get(a.name) === 'empty') - (missing.get(b.name) === 'empty') || (state[a.name]?.checkedAt ?? '').localeCompare(state[b.name]?.checkedAt ?? ''))
       .slice(0, MOVED_PER_RUN);
     for (const c of due) {
@@ -956,10 +999,16 @@ async function findMovedBoards(companies, statuses) {
       for (const platform of MOVED_PLATFORMS) {
         for (const slug of slugs) {
           if (platform === c.platform && slug === String(c.slug ?? '').toLowerCase()) continue;
+          if ((MOVED_IGNORE[c.name] ?? []).includes(`${platform} ${slug}`)) continue;
           await sleep(500);
           try {
             const r = await platforms[platform]({ name: c.name, platform, slug });
-            if (!r.notFound && r.jobs?.length) { found.push({ platform, slug, jobs: r.jobs.length, sample: r.jobs[0].title, sampleUrl: r.jobs[0].applyUrl }); break; }
+            if (!r.notFound && r.jobs?.length) {
+              const nameCheck = await movedNameCheck(c, platform, slug, r.jobs[0].applyUrl);
+              if (nameCheck === 'mismatch') { console.log(`  ${c.name}: ${platform} ${slug} belongs to another company, skipped`); continue; }
+              found.push({ platform, slug, jobs: r.jobs.length, sample: r.jobs[0].title, sampleUrl: r.jobs[0].applyUrl, nameCheck });
+              break;
+            }
           } catch { /* a refused or failed lookup is simply no find */ }
         }
       }
@@ -1052,7 +1101,11 @@ async function main() {
   }
   // Carried jobs older than WORKDAY_CARRY_MAX_DAYS are dropped, so a tenant that keeps
   // failing (or left Workday) does not keep closed postings in jobs.json for good.
-  const WORKDAY_CARRY_MAX_DAYS = 21;
+  // 12/26/2026: 21 days to 240. Most wd1 and wd5 tenants come round only about every 180
+  // days (WORKDAY_DUE_DAYS), and a 21-day cap dropped their jobs silently long before their
+  // turn (and then all their postings counted as a new company). Carried jobs are never
+  // evidence that a posting is live (daily check A17).
+  const WORKDAY_CARRY_MAX_DAYS = 240;
   const carryCutoff = new Date(Date.now() - WORKDAY_CARRY_MAX_DAYS * 86400000).toISOString();
   const carriedJobs = (company) => {
     const from = wdState.tenants[company.name]?.lastReadAt ?? previousSnapshotAt;
@@ -1130,8 +1183,10 @@ async function main() {
       st.turns += 1;
       st.refused = /429|403/.test(strictAsked.status) ? st.refused + 1 : 0;
       st.restUntil = st.refused >= WORKDAY_REST_AFTER ? new Date(Date.now() + WORKDAY_REST_DAYS * 86400000).toISOString() : null;
+      if (st.restUntil) st.refused = 0; // 12/26/2026: a rest starts the count again
       wdState.strict = st;
     }
+
     workdayTrial = { plan: wdPlan.name, perRun: wdPick.size, gapMs: wdPlan.gapMs, tried, ok: tried.filter((t) => t.status === 'ok').length, first429: tried.find((t) => /429/.test(t.status) && !/breaker open/.test(t.status))?.company ?? null };
     wdState.runs = [...(wdState.runs ?? []), { at, ...workdayTrial }].slice(-90);
     await writeFile(WD_STATE, JSON.stringify(wdState, null, 2) + '\n');

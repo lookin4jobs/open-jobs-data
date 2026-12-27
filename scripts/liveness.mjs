@@ -334,6 +334,13 @@ function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, 
   if (challengedText || [401, 403, 429].includes(status)) {
     return { ...out, outcome: 'blocked', evidence: clip(`HTTP ${status} ${pageTitle} ${text.slice(0, 120)}`) };
   }
+  // Workday's maintenance page (static.community.workday.com or community.workday.com,
+  // "Workday is currently unavailable") says nothing about the posting: the site was down
+  // or turned the browser away. It read as redirected on 12/23 and 12/26 (12/26/2026).
+  if (/(?:^|\.)community\.workday\.com$/i.test(new URL(finalUrl).host) && /maintenance/i.test(new URL(finalUrl).pathname)
+      || /workday is currently unavailable/i.test(pageTitle)) {
+    return { ...out, outcome: 'blocked', evidence: clip(`Workday maintenance page (${finalUrl})`) };
+  }
 
   // The page's own visible text saying the posting is closed is read before
   // CAPTCHA script markers in the HTML (11/2026): Rippling's closed-job page
@@ -365,6 +372,15 @@ function classify(base, u, want, { status, finalUrl, pageTitle, text, html, ld, 
   }
   const landedElsewhere = new URL(finalUrl).host !== u.host || new URL(finalUrl).pathname !== u.pathname;
   if (landedElsewhere) return { ...out, outcome: 'redirected', evidence: clip(`landed on ${finalUrl}`) };
+  // Same URL, the page text did not render, but the page's own JobPosting data names this
+  // posting's title (Workday pages for CrowdStrike R30482 on 12/25 and R29897 on 12/26).
+  // Workday serves JobPosting data only for a posting that exists: its closed pages carry
+  // none and say "doesn't exist", which is read above (12/26/2026).
+  const ldTitle = jsonLd && usableTitle(jsonLd.title) ? norm(jsonLd.title) : '';
+  if (want && usableTitle(base.title) && ldTitle && /(?:^|\.)myworkdayjobs\.com$/i.test(u.host)
+      && (ldTitle === want || ldTitle.includes(want) || want.includes(ldTitle)) && !norm(text).length) {
+    return { ...out, outcome: 'live', evidence: `JobPosting data on the posting's own URL names "${clip(jsonLd.title.replace(/&amp;/g, '&'), 80)}" (page text did not render)` };
+  }
   // Same URL, no closed wording, a job title on the page that is not the one
   // on file: the employer retitled the posting (11/2026).
   const heading = ((jsonLd && jsonLd.title) || h1 || '').replace(/&amp;/g, '&');

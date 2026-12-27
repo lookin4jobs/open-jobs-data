@@ -368,7 +368,16 @@ async function main() {
       company: job.company, platform: job.platform, jobId: job.jobId, title: job.title, kind,
       locations: job.locations, isRemote: job.isRemote, applyUrl: job.applyUrl, postedAt: job.postedAt,
       firstMatchedAt: prev?.firstMatchedAt ?? nowIso(),
+      carriedFrom: job.carriedFrom, // undefined (and so left out) unless the posting is carried
     };
+    // 12/26/2026: a carried Workday posting (its tenant was not read this run) keeps its
+    // last detail record. Reading it would ask a Workday site the feed did not ask, and
+    // those reads were refused 1 to 4 times a night.
+    if (job.platform === 'workday' && job.carriedFrom) {
+      if (prev) out.push({ ...prev, ...base });
+      else out.push({ ...base, detailStatus: 'skipped: carried Workday posting, read on its tenant\'s turn' });
+      continue;
+    }
     if (fresh(prev)) {
       // Details read before 12/10/2026 have no closesOn: look for a deadline in the kept text.
       const c = prev.closesOn ? null : closesFromText(prev.description);
@@ -388,6 +397,15 @@ async function main() {
   let sitemapChain = Promise.resolve();
   const sitemapRefused = new Set();
   const workdayRefused = new Set();
+  // 12/26/2026: Workday limits all of its sites together, so one refusal (in the feed's own
+  // read this run, or in a detail read) stops every Workday detail read for the run.
+  let workdayStopped = false;
+  try {
+    const sum = JSON.parse(await readFile(path.join(ROOT, 'data', 'summary.json'), 'utf8'));
+    // Only this run's feed read counts (a details-only run reads an older summary).
+    const recent = Date.now() - Date.parse(sum.generatedAt ?? '') < 6 * 3600000;
+    workdayStopped = recent && (sum.workdayTrial?.tried ?? []).some((t) => /429|403/.test(t.status ?? ''));
+  } catch { /* no summary: read as before */ }
   const SITEMAP_GAP_MS = 4000;
   async function readOne(rec) {
     const co = byName.get(rec.company);
@@ -405,9 +423,10 @@ async function main() {
       };
       // Workday (12/21/2026): a refused read is not retried, and that tenant is left alone for the rest of the run.
       const runWorkday = async () => {
+        if (workdayStopped) return { detailStatus: 'skipped: Workday refused a read earlier this run' };
         if (workdayRefused.has(host)) return { detailStatus: 'skipped: host refused a read earlier this run' };
         const d = await run();
-        if (/^http (403|429)/.test(d.detailStatus || '')) workdayRefused.add(host);
+        if (/^http (403|429)/.test(d.detailStatus || '')) { workdayRefused.add(host); workdayStopped = true; }
         return d;
       };
       const detail = rec.platform === 'workday' ? await (workdayChain = workdayChain.then(runWorkday, runWorkday))

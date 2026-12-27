@@ -408,7 +408,8 @@
   ],
   "strict": {
     "turns": 3,
-    "refused": 3,
-    "restUntil": "2027-01-01T09:14:22.262Z"
+    "refused": 0,
+    "restUntil": null,
+    "resetNote": "12/26/2026: rest cleared by Claude chat (Kevin approved). The three refusals were all second requests of a run, not a fair test of wd1 and wd5."
   }
 }
