@@ -1,13 +1,39 @@
 {
-  "generatedAt": "2026-12-28T01:56:50.127Z",
+  "generatedAt": "2026-12-28T10:00:24.226Z",
   "runner": "github-actions",
   "results": [
+    {
+      "id": "calib-trakstar-tango-fk0zzk6",
+      "company": "Tango Analytics",
+      "title": "Platform Engineering Manager (closed control)",
+      "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzk6/",
+      "checkedAt": "2026-12-28T10:00:26.579Z",
+      "finalUrl": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzk6/",
+      "httpStatus": 404,
+      "pageTitle": "Tango jobs | Tango openings | Tango careers",
+      "jsonLd": null,
+      "outcome": "gone",
+      "evidence": "HTTP 404 Tango jobs | Tango openings | Tango careers"
+    },
+    {
+      "id": "calib-oracle-337734",
+      "company": "Oracle",
+      "title": "Senior Site Reliability Engineer (closed control)",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
+      "checkedAt": "2026-12-28T10:00:46.958Z",
+      "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
+      "httpStatus": 200,
+      "pageTitle": "Oracle Careers",
+      "jsonLd": null,
+      "outcome": "closed_text",
+      "evidence": "no longer available"
+    },
     {
       "id": "x-data2-senior-platform-engineer-devsecops",
       "company": "data2 (Data Squared)",
       "title": "Senior Platform Engineer, DevSecOps",
       "url": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
-      "checkedAt": "2026-12-28T01:56:50.682Z",
+      "checkedAt": "2026-12-28T10:00:56.094Z",
       "captureText": true,
       "finalUrl": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
       "httpStatus": 200,
@@ -22,50 +48,50 @@
       "company": "CrowdStrike",
       "title": "Sr. Platform Engineer - Kubernetes (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
-      "checkedAt": "2026-12-28T01:56:56.459Z",
+      "checkedAt": "2026-12-28T10:01:01.188Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
       "httpStatus": 200,
-      "pageTitle": "Careers",
+      "pageTitle": "Sr. Platform Engineer - Kubernetes (Remote)",
       "jsonLd": {
         "title": "Sr. Platform Engineer - Kubernetes (Remote)",
         "datePosted": "2026-12-03",
         "validThrough": null
       },
-      "outcome": "closed_text",
-      "evidence": "The page you are looking for doesn't exist"
+      "outcome": "live",
+      "evidence": "title \"Sr. Platform Engineer - Kubernetes (Remote)\" shown on the page"
     },
     {
       "id": "wd-crowdstrike-r30174",
       "company": "CrowdStrike",
       "title": "Infrastructure Engineer III, TechOps CICD Image Management (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
-      "checkedAt": "2026-12-28T01:57:02.706Z",
+      "checkedAt": "2026-12-28T10:01:07.231Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70cf3b44e3efcc0 – Client IP: 20.62.204.24"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70fb8cc9f5fcb66 – Client IP: 3.42.157.43"
     },
     {
       "id": "wd-pure-insurance-r2818-1",
       "company": "PURE Insurance",
       "title": "Senior Platform Engineer",
       "url": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
-      "checkedAt": "2026-12-28T01:57:22.235Z",
+      "checkedAt": "2026-12-28T10:01:26.595Z",
       "finalUrl": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70cf42ea83f24ca – Client IP: 20.62.204.24"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70fb945fac7dedd – Client IP: 3.42.157.43"
     },
     {
       "id": "x-revelation-pharma-senior-devops-engineer",
       "company": "Revelation Pharma",
       "title": "Senior DevOps Engineer",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
-      "checkedAt": "2026-12-28T01:57:41.434Z",
+      "checkedAt": "2026-12-28T10:01:46.240Z",
       "finalUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
       "httpStatus": 200,
       "pageTitle": "Career Center | Recruitment",
@@ -78,20 +104,24 @@
       "company": "Ferguson Enterprises",
       "title": "IT Manager - AI Platform Engineering & Data Science",
       "url": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
-      "checkedAt": "2026-12-28T01:57:49.392Z",
+      "checkedAt": "2026-12-28T10:01:53.769Z",
       "finalUrl": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
-      "httpStatus": 429,
-      "pageTitle": "Just a moment...",
-      "jsonLd": null,
-      "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70cf4d84a70ac9e – Client IP: 20.62.204.24"
+      "httpStatus": 200,
+      "pageTitle": "IT Manager - AI Platform Engineering & Data Science",
+      "jsonLd": {
+        "title": "IT Manager - AI Platform Engineering &amp; Data Science",
+        "datePosted": "2026-11-02",
+        "validThrough": null
+      },
+      "outcome": "live",
+      "evidence": "title \"IT Manager - AI Platform Engineering & Data Science\" shown on the page"
     },
     {
       "id": "x-tango-analytics-senior-platform-engineer",
       "company": "Tango Analytics",
       "title": "Senior Platform Engineer",
       "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
-      "checkedAt": "2026-12-28T01:58:08.978Z",
+      "checkedAt": "2026-12-28T10:02:00.662Z",
       "captureText": true,
       "finalUrl": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
       "httpStatus": 200,
@@ -106,7 +136,7 @@
       "company": "Hex",
       "title": "Software Engineer, Infrastructure",
       "url": "https://hex.tech/careers/software-engineer-infrastructure/",
-      "checkedAt": "2026-12-28T01:58:14.331Z",
+      "checkedAt": "2026-12-28T10:02:05.810Z",
       "captureText": true,
       "finalUrl": "https://hex.tech/careers/software-engineer-infrastructure/",
       "httpStatus": 200,
@@ -125,7 +155,7 @@
       "company": "Netris",
       "title": "Senior DevOps Engineer",
       "url": "https://netris.io/jobs/devops-engineer/",
-      "checkedAt": "2026-12-28T01:58:18.904Z",
+      "checkedAt": "2026-12-28T10:02:10.210Z",
       "captureText": true,
       "finalUrl": "https://netris.io/jobs/devops-engineer/",
       "httpStatus": 200,
@@ -140,41 +170,41 @@
       "company": "CrowdStrike",
       "title": "Engineer III - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
-      "checkedAt": "2026-12-28T01:58:23.593Z",
+      "checkedAt": "2026-12-28T10:02:14.885Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
       "httpStatus": 200,
-      "pageTitle": "Careers",
+      "pageTitle": "Engineer III - Cloud (Remote)",
       "jsonLd": {
         "title": "Engineer III - Cloud (Remote)",
         "datePosted": "2026-12-03",
         "validThrough": null
       },
-      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself The page you are looking for doesn't exist. Search for Jobs Follow Us CrowdStrike Candidate Privacy Notice © 2026 Workday, Inc. All rights reserved.",
-      "outcome": "closed_text",
-      "evidence": "The page you are looking for doesn't exist"
+      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself Engineer III - Cloud (Remote) page is loaded Engineer III - Cloud (Remote) Apply locations USA - Remote time type Full time posted on Posted 25 Days Ago job requisition id R30482 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: We are looking for talented engineers to help us create, enhance and operate the core systems that turn teams of analysts into a barrier to the actions of adversaries in the wild. The systems we build are relied upon 24/7/365 to identify malicious attacks and STOP BREACHES! As part of the Falcon Complete Core Engineering team, you will work hand in hand with CrowdStrike’s Falcon Complete security analysts and advisors around the globe. Our responsibility is to develop and improve upon novel solutions for Falcon Complete to triage, remediate and protect our customers at scale. We leverage and expand the capabilities of the Falcon Platform in order to empower our Falcon Complete analysts and to provide the best security experience to our customers. As a team member you will share responsibility for everything we build and will be expected to: Take part in implementation of new features and product enhancements that drive our mission Work directly with Falcon Complete stakeholders to build products and systems that solve real world cybersecurity challenges Design and implement reliable and performant solutions to enable continued scalability as we grow Improve the effectiveness of service monitoring and proactively address issues Write automation to reduce operational load within the team Take part in on-call rotations to ensure high quality operations 24/7 About Us: We are a growing team distributed across the United States and the United Kingdom. Slack is our primary communication method and much of our work is done in an asynchronous manner. We try to sync up as a team once daily and everyone on the team is always game to catch up in real-time when needed. We work together under the following set of values: We value quick and proactive support to internal and external customers We value the use of automation to maximize the capabilities and capacity of developers We value the use of software to improve the speed at which analysts can work We value products that are robust, efficient, scalable and maintainable We look for all ways to provide our customers with a superior experience, even if those solutions are not software We value letting the best idea prevail Our ideal candidate will be comfortable working in a team delivering our core products, contributing technically, and working with relevant stakeholders. Our team values a culture of growth, collaboration, transparency and feedback; we want you to be as excited about these things as we are. What You’ll Need: Professional experience with at least one of the following programming languages, Golang, Python, JavaScript, C++, or Java, and a willingness to use Golang. Comfort and experience working within the constraints of existing software applications and architectures Practical experience building web services and data pipelines Practical experience building services within a microservices architecture Operational knowledge of relational, NoSQL and graph databases Operational knowledge of messaging systems such as Kafka or Kinesis Linux programming fundamentals Experience with distributed and scalable systems Experience with cloud native technologies Experience with cloud observability tools Experience with Docker and container orchestration platforms such as K8S You are a self starter and are able to be successful in a highly asynchronous, remote environment Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. Bonus Points: You proactively seek to improve team productivity with automation You have a passion for reliability and quality You have a strong desire to continue to learn and grow Experience with AWS, AZURE, GCP or OCI Experience building with modern AI technologies Experience building products in the security domain Passion to mentor and help others grow #LI-Remote #LI-SN2 Benefits of Working at CrowdStrike: Market leader in compensation and equity awards Comprehensive physical and mental wellness programs Competitive vacation and holidays for recharge Paid parental and adoption leaves Professional development opportunities for all employees regardless of level or role Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections Vibrant office culture with world class amenities Great Place to Work Certified™ across the globe CrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through our affirmative action program. CrowdStrike is committed to providing equal employment opportunity for all employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, creed, ethnicity, religion, sex (including pregnancy or pregnancy-related medical conditions), sexual orientation, gender identity, marital or family status, veteran status, age, national origin, ancestry, physical disability (including HIV and AIDS), mental disability, medical condition, genetic information, membership or activity in a local human rights commission, status with regard to public assistance, or any other characteristic protected by law. We base all employment decisions--including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, return from lay-off, terminations and social/recreational programs--on valid job requirements. If you need assistance accessing or reviewing this website, submitting an application, requesting an accommodation, or providing feedback on the job posting, please contact us at recruiting@crowdstrike.com. Find out more about your rights as an applicant. CrowdStrike participates in the E-Verify program. Notice of E-Verify Participation Right to Work For detailed information about the U.S. benefits package, please click here. The base salary range for this position for all U.S. candidates is $120,000 - $185,000 per year, with eligibility for bonuses, equity grants and a comprehensive benefits package that in",
+      "outcome": "live",
+      "evidence": "title \"Engineer III - Cloud (Remote)\" shown on the page"
     },
     {
       "id": "wd-crowdstrike-r30483",
       "company": "CrowdStrike",
       "title": "Sr. Engineer - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Engineer---Cloud--Remote-_R30483",
-      "checkedAt": "2026-12-28T01:58:29.299Z",
+      "checkedAt": "2026-12-28T10:02:20.883Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Engineer---Cloud--Remote-_R30483",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "Security Check Support ID: a70cf5d19e0e8e97 – Client IP: 20.62.204.24",
+      "pageText": "Security Check Support ID: a70fba98fe82a380 – Client IP: 3.42.157.43",
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70cf5d19e0e8e97 – Client IP: 20.62.204.24"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70fba98fe82a380 – Client IP: 3.42.157.43"
     },
     {
       "id": "x-oracle-senior-site-reliability-engineer-350874",
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350874/",
-      "checkedAt": "2026-12-28T01:58:48.792Z",
+      "checkedAt": "2026-12-28T10:02:40.323Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/350874/",
       "httpStatus": 200,
@@ -190,7 +220,7 @@
       "id": "board-burnsmcd-it",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
-      "checkedAt": "2026-12-28T01:58:57.092Z",
+      "checkedAt": "2026-12-28T10:02:48.217Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Jobs | Burns & McDonnell",
@@ -270,8 +300,8 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 20,
+        "runs": 21,
+        "listedRuns": 21,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-24",
@@ -282,7 +312,7 @@
       "id": "board-burnsmcd-programming",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/programming/jobs/",
-      "checkedAt": "2026-12-28T01:59:02.511Z",
+      "checkedAt": "2026-12-28T10:02:53.862Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/programming/jobs/",
       "httpStatus": 200,
       "pageTitle": "Programming Jobs | Burns & McDonnell",
@@ -322,8 +352,8 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 20,
+        "runs": 21,
+        "listedRuns": 21,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-18",
@@ -334,7 +364,7 @@
       "id": "board-hntb-it",
       "company": "HNTB",
       "url": "https://hntb.jobs/job-category/information-technology-group/jobs/",
-      "checkedAt": "2026-12-28T01:59:07.613Z",
+      "checkedAt": "2026-12-28T10:02:59.144Z",
       "finalUrl": "https://hntb.jobs/job-category/information-technology-group/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Group Jobs | HNTB",
@@ -349,7 +379,7 @@
         "https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/login"
       ],
       "stats": {
-        "runs": 20,
+        "runs": 21,
         "listedRuns": 15,
         "newThisRun": 0,
         "new30d": 1,
@@ -361,7 +391,7 @@
       "id": "board-oracle-sre",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
-      "checkedAt": "2026-12-28T01:59:27.527Z",
+      "checkedAt": "2026-12-28T10:03:18.996Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -441,8 +471,8 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 20,
+        "runs": 21,
+        "listedRuns": 21,
         "newThisRun": 0,
         "new30d": 12,
         "lastNewAt": "2026-12-24",
@@ -453,7 +483,7 @@
       "id": "board-oracle-em",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
-      "checkedAt": "2026-12-28T01:59:36.100Z",
+      "checkedAt": "2026-12-28T10:03:27.424Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -533,8 +563,8 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 19,
+        "runs": 21,
+        "listedRuns": 20,
         "newThisRun": 0,
         "new30d": 23,
         "lastNewAt": "2026-12-25",
@@ -545,7 +575,7 @@
       "id": "board-dell-sre",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-28T01:59:44.400Z",
+      "checkedAt": "2026-12-28T10:03:35.800Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
@@ -665,9 +695,9 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 20,
-        "newThisRun": 5,
+        "runs": 21,
+        "listedRuns": 21,
+        "newThisRun": 0,
         "new30d": 15,
         "lastNewAt": "2026-12-28",
         "resting": false
@@ -677,7 +707,7 @@
       "id": "board-dell-em",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
-      "checkedAt": "2026-12-28T01:59:52.371Z",
+      "checkedAt": "2026-12-28T10:03:43.382Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
@@ -746,14 +776,14 @@
           "text": "Software Principal Engineer Round Rock, TX, United States and 1 more"
         },
         {
-          "title": "Mechanical Principal Engineer",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301648/?keyword=engineering+manager&location=United+States",
-          "text": "Mechanical Principal Engineer Santa Clara, CA, United States"
-        },
-        {
           "title": "AI Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303396/?keyword=engineering+manager&location=United+States",
           "text": "AI Engineer Round Rock, TX, United States"
+        },
+        {
+          "title": "Mechanical Principal Engineer",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301648/?keyword=engineering+manager&location=United+States",
+          "text": "Mechanical Principal Engineer Santa Clara, CA, United States"
         },
         {
           "title": "Software Principal Engineers / Technical Staff, Networking",
@@ -812,8 +842,8 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 20,
+        "runs": 21,
+        "listedRuns": 21,
         "newThisRun": 0,
         "new30d": 30,
         "lastNewAt": "2026-12-23",
@@ -824,7 +854,7 @@
       "id": "board-dtcc-sre",
       "company": "DTCC",
       "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-28T02:00:00.077Z",
+      "checkedAt": "2026-12-28T10:03:50.880Z",
       "finalUrl": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - DTCC Candidate Experience Site Careers",
@@ -919,8 +949,8 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 20,
+        "runs": 21,
+        "listedRuns": 21,
         "newThisRun": 0,
         "new30d": 4,
         "lastNewAt": "2026-12-23",
@@ -931,7 +961,7 @@
       "id": "board-archer",
       "company": "Archer (GRC software, formerly RSA Archer)",
       "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
-      "checkedAt": "2026-12-28T02:00:08.408Z",
+      "checkedAt": "2026-12-28T10:03:58.615Z",
       "finalUrl": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
       "httpStatus": 200,
       "pageTitle": "My Job Search",
@@ -1001,8 +1031,8 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 17,
+        "runs": 21,
+        "listedRuns": 18,
         "newThisRun": 0,
         "new30d": 2,
         "lastNewAt": "2026-12-23",
@@ -1013,7 +1043,7 @@
       "id": "board-abnormal",
       "company": "Abnormal AI (formerly Abnormal Security)",
       "url": "https://abnormal.ai/careers/open-roles",
-      "checkedAt": "2026-12-28T02:00:16.846Z",
+      "checkedAt": "2026-12-28T10:04:06.032Z",
       "finalUrl": "https://abnormal.ai/careers/open-roles",
       "httpStatus": 200,
       "pageTitle": "Open Roles | Abnormal AI",
@@ -1398,8 +1428,8 @@
         }
       ],
       "stats": {
-        "runs": 20,
-        "listedRuns": 20,
+        "runs": 21,
+        "listedRuns": 21,
         "newThisRun": 0,
         "new30d": 20,
         "lastNewAt": "2026-12-24",
@@ -1410,7 +1440,7 @@
       "id": "board-ibm-confluent",
       "company": "Confluent",
       "url": "https://www.ibm.com/careers/search?q=confluent&sort=dcdate_desc",
-      "checkedAt": "2026-12-28T02:00:21.795Z",
+      "checkedAt": "2026-12-28T10:04:10.780Z",
       "finalUrl": "https://www.ibm.com/careers/search?q=confluent&sort=dcdate_desc",
       "httpStatus": 200,
       "pageTitle": "Search jobs | IBM Careers",
@@ -1570,8 +1600,8 @@
         }
       ],
       "stats": {
-        "runs": 1,
-        "listedRuns": 1,
+        "runs": 2,
+        "listedRuns": 2,
         "newThisRun": 0,
         "new30d": 0,
         "lastNewAt": null,
@@ -2499,9 +2529,10 @@
     }
   ],
   "counts": {
-    "live": 6,
-    "closed_text": 2,
-    "blocked": 4
+    "gone": 1,
+    "closed_text": 1,
+    "live": 9,
+    "blocked": 3
   },
-  "seconds": 234
+  "seconds": 247
 }
