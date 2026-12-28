@@ -3056,27 +3056,6 @@
     }
   },
   {
-    "name": "Blue Cross and Blue Shield of Kansas City",
-    "platform": "workday",
-    "workday": {
-      "tenant": "bcbskc",
-      "site": "BCBS_External_Career_Site",
-      "shard": "wd1",
-      "searchTexts": [
-        "engineering manager",
-        "software development manager",
-        "site reliability",
-        "devops",
-        "platform engineering",
-        "infrastructure",
-        "cloud engineering",
-        "release management",
-        "technical support",
-        "support engineering"
-      ]
-    }
-  },
-  {
     "name": "GE HealthCare",
     "platform": "workday",
     "workday": {

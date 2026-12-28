@@ -261,7 +261,7 @@ const WORKDAY_PLAN = { name: 'daily: one tenant a run, alternating a due priorit
 const WORKDAY_DUE_DAYS = { priority: 21, open: 45, other: 180 };
 const WORKDAY_STRICT_SHARDS = ['wd1', 'wd5'];
 const WORKDAY_PRIORITY = ['Centene', 'Humana', 'The Cigna Group', 'CVS Health', 'CrowdStrike', 'CareSource', 'WellSky',
-  'Blue Cross and Blue Shield of Kansas City', 'CDW', 'Elevance Health', 'McKesson', 'Teladoc Health', 'Netsmart'];
+  'Highmark Health', 'CDW', 'Elevance Health', 'McKesson', 'Teladoc Health', 'Netsmart'];
 const WORKDAY_MIN_HOURS = 5; // a run dispatched by hand soon after another reads no Workday
 const WORKDAY_REST_AFTER = 3;
 const WORKDAY_REST_DAYS = 7;
@@ -274,6 +274,9 @@ const workdayStrict = (c) => WORKDAY_STRICT_SHARDS.includes(c.workday?.shard);
 // first. A priority tenant whose last try was refused (429 or 403) is due again
 // after WORKDAY_REFUSED_RETRY_DAYS, not 21. Every other run takes the rest in
 // the old order (never tried first, then most overdue). Still one tenant a run.
+// 12/27/2026: Blue KC (Blue Cross and Blue Shield of Kansas City) joined Highmark Health. bluekc.com careers
+// redirect to careers.highmarkhealth.org/blue-kc and the bcbskc tenant serves Workday's maintenance page,
+// so Highmark Health took its priority slot and the bcbskc entry left companies.json.
 const WORKDAY_REFUSED_RETRY_DAYS = 3;
 function pickWorkday(all, state, now = Date.now()) {
   const last = Date.parse((state.runs ?? []).at(-1)?.at ?? '') || 0;
