@@ -6,8 +6,9 @@
       "lastOutcome": "error: sitemap: HTTP 429"
     },
     "Abbott": {
-      "lastTriedAt": "2026-12-17T15:53:27.224Z",
-      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+      "lastTriedAt": "2026-12-28T09:58:57.193Z",
+      "lastOutcome": "ok",
+      "lastReadAt": "2026-12-28T09:58:57.193Z"
     },
     "Adobe": {
       "lastTriedAt": "2026-12-17T15:53:27.224Z",
@@ -419,11 +420,26 @@
       ],
       "ok": 0,
       "first429": "CVS Health"
+    },
+    {
+      "at": "2026-12-28T09:58:57.193Z",
+      "plan": "daily: one tenant a run, alternating a due priority tenant (every 21 days, 3 after a refusal) and the rest (never tried first, open shards 45, other wd1 and wd5 180)",
+      "perRun": 1,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "Abbott",
+          "status": "ok",
+          "jobs": 0
+        }
+      ],
+      "ok": 1,
+      "first429": null
     }
   ],
   "strict": {
-    "turns": 4,
-    "refused": 1,
+    "turns": 5,
+    "refused": 0,
     "restUntil": null,
     "resetNote": "12/26/2026: rest cleared by Claude chat (Kevin approved). The three refusals were all second requests of a run, not a fair test of wd1 and wd5."
   }
