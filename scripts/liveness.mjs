@@ -420,6 +420,10 @@ async function scanBoard(browser, b) {
   if (u.protocol !== 'https:' && !allowHttp) return { ...base, outcome: 'error', evidence: 'only https URLs are checked', jobs: [] };
   const robots = await checkRobots(b.url);
   if (!robots.ok) return { ...base, outcome: robots.outcome, evidence: robots.evidence, jobs: [] };
+  // Some boards (IBM careers search) put a category label on the first line of
+  // each job card, so titleLine names which line of the link text is the job
+  // title (0 = first, the default) (12/27/2026).
+  const titleLine = Number.isInteger(b.titleLine) && b.titleLine >= 0 && b.titleLine < 6 ? b.titleLine : 0;
   let pattern;
   try { pattern = b.linkPattern ? new RegExp(b.linkPattern, 'i') : null; } catch { return { ...base, outcome: 'error', evidence: 'bad linkPattern', jobs: [] }; }
   const ctx = await browser.newContext({ locale: 'en-US', viewport: { width: 1280, height: 900 } });
@@ -449,15 +453,16 @@ async function scanBoard(browser, b) {
         try {
           // A job card's link often wraps the title plus location and dates, so
           // the title is the first non-empty line of the link's text.
-          links.push(...await f.$$eval('a[href]', as => as.map(a => {
+          links.push(...await f.$$eval('a[href]', (as, titleLine) => as.map(a => {
             // Some boards (Oracle) put an empty link over the card: fall back to
             // the link's label, then to the text of the card around it.
             let raw = (a.innerText || a.textContent || '').trim() || a.getAttribute('aria-label') || a.getAttribute('title') || '';
             for (let el = a.parentElement, n = 0; !raw.trim() && el && n < 4; el = el.parentElement, n++) raw = el.innerText || '';
-            const title = (raw.split(/\n/).map(t => t.trim()).find(Boolean) || '').replace(/\s+/g, ' ');
+            const lines = raw.split(/\n/).map(t => t.replace(/\s+/g, ' ').trim()).filter(Boolean);
+            const title = (lines[titleLine] || lines[0] || '');
             const all = raw.replace(/\s+/g, ' ').trim();
             return all !== title ? { title, url: a.href, text: all.slice(0, 200) } : { title, url: a.href };
-          })));
+          }), titleLine));
         } catch { /* skip */ }
       }
       const seen = new Set();

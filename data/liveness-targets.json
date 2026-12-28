@@ -397,6 +397,14 @@
       "url": "https://corporate.visa.com/en/jobs/",
       "linkPattern": "corporate\\.visa\\.com/en/jobs/REF\\w+",
       "why": "Visa reads 0 jobs on SmartRecruiters (its SmartRecruiters career site says no postings are available), and its own jobs pages (/en/jobs/REF...) are not in its sitemap and render only in a browser. robots.txt disallows only /content_library/modal/ (Kevin 12/16). If this lists jobs, Visa comes out of companies.json"
+    },
+    {
+      "id": "board-ibm-confluent",
+      "company": "Confluent",
+      "url": "https://www.ibm.com/careers/search?q=confluent&sort=dcdate_desc",
+      "linkPattern": "careers\\.ibm\\.com/en_US/careers/JobDetail\\?jobId=[0-9]+",
+      "titleLine": 1,
+      "why": "IBM bought Confluent (03/2026). Confluent roles now post only on IBM careers (Ashby board empty, careers.confluent.io redirects here). Newest 30 of about 103 each night; first line of each card is the category, so titleLine 1 (12/27/2026)"
     }
   ],
   "robotsAudit": [
