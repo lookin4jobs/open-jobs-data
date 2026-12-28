@@ -508,6 +508,25 @@ async function scanBoard(browser, b) {
   }
 }
 
+
+// Workday answers a throttled client with a 429 security check on some pages
+// and its "The page you are looking for doesn't exist" page on others. On
+// 12/28/2026 (UTC) the runner read CrowdStrike R29970 and R30482 that way
+// while the cloud browser showed both live minutes later. So in a run where a
+// target on the same Workday host was blocked, a "doesn't exist" result there
+// is not closure evidence: it reads unclear (12/27/2026).
+function throttledWorkdayGuard(results) {
+  const host = r => { try { return new URL(r.finalUrl || r.url).host.toLowerCase(); } catch { return ''; } };
+  const blockedHosts = new Set(results.filter(r => r.outcome === 'blocked' && /myworkdayjobs\.com$/.test(host(r))).map(host));
+  for (const r of results) {
+    if (r.outcome === 'closed_text' && blockedHosts.has(host(r)) && /doesn.t exist/i.test(r.evidence || '')) {
+      r.outcome = 'unclear';
+      r.evidence = clip(`Workday "doesn't exist" while other targets on ${host(r)} were throttled (429) this run, not closure evidence: ${r.evidence}`, 240);
+      r.throttledHost = true;
+    }
+  }
+}
+
 // ---- board value metrics (12/10/2026) ---------------------------------------
 // data/board-stats.json keeps, per board, how often it lists jobs and how many
 // postings it shows that it never showed before (short hashes of job URLs).
@@ -629,6 +648,7 @@ async function main() {
     } finally {
       if (browser) await browser.close().catch(() => {});
     }
+    throttledWorkdayGuard(report.results);
   }
   if (audits.length) {
     report.robotsAudit = [];
