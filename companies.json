@@ -3124,8 +3124,24 @@
   },
   {
     "name": "Penn Mutual",
-    "platform": "workable",
-    "slug": "pennmutual"
+    "platform": "workday",
+    "workday": {
+      "tenant": "pennmutual",
+      "site": "_penn-careers",
+      "shard": "wd1",
+      "searchTexts": [
+        "engineering manager",
+        "software development manager",
+        "site reliability",
+        "devops",
+        "platform engineering",
+        "infrastructure",
+        "cloud engineering",
+        "release management",
+        "technical support",
+        "support engineering"
+      ]
+    }
   },
   {
     "name": "Netsmart",
