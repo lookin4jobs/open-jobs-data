@@ -1,21 +1,20 @@
 {
-  "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only. TRIM 12/27/2026 (Kevin: only necessary entries use the nightly slots): a target is kept only for an open Tier 1 or Tier 2 role whose posting the feed cannot read (Workday, ADP, Oracle, Zoho, Trakstar, own sites). Tier 3 roles, roles a browser board already lists (Oracle boards, Abnormal) and the two calibration controls (never read: robots fetch failed and Cloudflare block) were dropped. Tier 3 and pre-application checks now happen in a chat with the cloud browser. 12/27 retro: the two calibration controls (known-closed iCIMS and Rippling reqs that must read gone) were put back, because the nightly-results rule depends on them. 14 targets.",
+  "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only. TRIM 12/27/2026 (Kevin: only necessary entries use the nightly slots): a target is kept only for an open Tier 1 or Tier 2 role whose posting the feed cannot read (Workday, ADP, Oracle, Zoho, Trakstar, own sites). Tier 3 roles, roles a browser board already lists (Oracle boards, Abnormal) and the two calibration controls (never read: robots fetch failed and Cloudflare block) were dropped. Tier 3 and pre-application checks now happen in a chat with the cloud browser. 12/27 retro: the two calibration controls (known-closed iCIMS and Rippling reqs that must read gone) were put back, because the nightly-results rule depends on them. 14 targets. 12/27 joint retro: the restored iCIMS and Rippling controls had not loaded since 12/18 (robots_unavailable and a Rippling 403) and no target uses those routes, so they were replaced by closed Trakstar and Oracle reqs on routes still in use. A control that reads live voids that night's live results. A control that cannot load is reported, not a reason to void the night.",
   "updated": "2026-12-27",
   "targets": [
     {
-      "id": "calib-icims-navitus-6474",
-      "company": "Navitus Health Solutions",
-      "title": "Manager, Platform Engineering and FinOps",
-      "url": "https://careers-navitus.icims.com/jobs/6474/manager,-platform-engineering-and-finops/job",
-      "why": "standing control: a known-closed iCIMS req. Read as gone (HTTP 410) on 10/23. If it ever reads live, distrust that night's results"
+      "id": "calib-trakstar-tango-fk0zzk6",
+      "company": "Tango Analytics",
+      "title": "Platform Engineering Manager (closed control)",
+      "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzk6/",
+      "why": "calibration control for the Trakstar route (Tango Senior Platform fk0zzkd is a live target): a req closed on the record 10/28/2026. It should read gone or closed_text. If it ever reads live, distrust that night's live results"
     },
     {
-      "id": "calib-rippling-shippo-008fe5e9",
-      "company": "Shippo",
-      "title": "closed Rippling req (control)",
-      "url": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
-      "why": "calibration control for the Rippling browser route: a req already marked closed on the record. It should read gone",
-      "captureText": true
+      "id": "calib-oracle-337734",
+      "company": "Oracle",
+      "title": "Senior Site Reliability Engineer (closed control)",
+      "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
+      "why": "calibration control for the Oracle route (Oracle 350874 is a live target): read 'no longer available' on 12/26/2026. It should read closed_text. If it ever reads live, distrust that night's live results"
     },
     {
       "id": "x-data2-senior-platform-engineer-devsecops",

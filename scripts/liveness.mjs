@@ -512,9 +512,10 @@ async function scanBoard(browser, b) {
 // Workday answers a throttled client with a 429 security check on some pages
 // and its "The page you are looking for doesn't exist" page on others. On
 // 12/28/2026 (UTC) the runner read CrowdStrike R29970 and R30482 that way
-// while the cloud browser showed both live minutes later. So in a run where a
-// target on the same Workday host was blocked, a "doesn't exist" result there
-// is not closure evidence: it reads unclear (12/27/2026).
+// while the cloud browser showed both live minutes later. So in a run where any
+// Workday target was blocked (any tenant or shard), a Workday "doesn't exist"
+// result is not closure evidence: it reads unclear (12/27/2026, widened after
+// the independent retro the same night).
 function throttledWorkdayGuard(results) {
   // Workday throttles the runner as one client (the 429 page shows the same
   // client IP on every tenant and shard), so any Workday block this run makes
