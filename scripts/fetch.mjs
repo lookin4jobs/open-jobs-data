@@ -257,28 +257,44 @@ const WORKDAY_SITEMAP_GAP_MS = 8000;
 // wd1 and wd5 rest, only open-shard tenants are read. A rest resets the refusal
 // count, so after a rest it again takes three refused turns in a row to rest.
 // Tenants not read keep their last jobs (WORKDAY_CARRY_MAX_DAYS).
-const WORKDAY_PLAN = { name: 'daily: one tenant a run, the most overdue (priority every 21 days, open shards 45, other wd1 and wd5 180)', gapMs: 30000 };
+const WORKDAY_PLAN = { name: 'daily: one tenant a run, alternating a due priority tenant (every 21 days, 3 after a refusal) and the rest (never tried first, open shards 45, other wd1 and wd5 180)', gapMs: 30000 };
 const WORKDAY_DUE_DAYS = { priority: 21, open: 45, other: 180 };
 const WORKDAY_STRICT_SHARDS = ['wd1', 'wd5'];
 const WORKDAY_PRIORITY = ['Centene', 'Humana', 'The Cigna Group', 'CVS Health', 'CrowdStrike', 'CareSource', 'WellSky',
-  'Blue Cross and Blue Shield of Kansas City', 'CDW', 'Elevance Health', 'McKesson', 'Teladoc Health'];
+  'Blue Cross and Blue Shield of Kansas City', 'CDW', 'Elevance Health', 'McKesson', 'Teladoc Health', 'Netsmart'];
 const WORKDAY_MIN_HOURS = 5; // a run dispatched by hand soon after another reads no Workday
 const WORKDAY_REST_AFTER = 3;
 const WORKDAY_REST_DAYS = 7;
 const workdayStrict = (c) => WORKDAY_STRICT_SHARDS.includes(c.workday?.shard);
+// 12/27/2026 (Kevin): priority order fixed. Before, a never-tried tenant counted
+// as most overdue, so about 40 low-value never-tried tenants went ahead of the
+// priority names, and a 429 restarted a priority tenant's 21-day clock (Centene
+// would next have been tried about 02/13). Now runs alternate: when the last
+// run did not try a priority tenant, the most overdue DUE priority tenant goes
+// first. A priority tenant whose last try was refused (429 or 403) is due again
+// after WORKDAY_REFUSED_RETRY_DAYS, not 21. Every other run takes the rest in
+// the old order (never tried first, then most overdue). Still one tenant a run.
+const WORKDAY_REFUSED_RETRY_DAYS = 3;
 function pickWorkday(all, state, now = Date.now()) {
   const last = Date.parse((state.runs ?? []).at(-1)?.at ?? '') || 0;
   if (now - last < WORKDAY_MIN_HOURS * 3600000) return [];
   // Skipped turns are not tries: before 12/21 they were stamped like one.
   const tried = (c) => { const t = state.tenants?.[c.name]; return !t || /breaker open/.test(t.lastOutcome ?? '') ? '' : t.lastTriedAt ?? ''; };
+  const isPri = (c) => WORKDAY_PRIORITY.includes(c.name);
   const rank = (c) => { const i = WORKDAY_PRIORITY.indexOf(c.name); return i < 0 ? WORKDAY_PRIORITY.length : i; };
+  const refused = (c) => /\b(429|403)\b/.test(state.tenants?.[c.name]?.lastOutcome ?? '') && !/breaker open/.test(state.tenants?.[c.name]?.lastOutcome ?? '');
   const resting = Date.parse(state.strict?.restUntil ?? '') > now;
-  const dueDays = (c) => WORKDAY_PRIORITY.includes(c.name) ? WORKDAY_DUE_DAYS.priority : workdayStrict(c) ? WORKDAY_DUE_DAYS.other : WORKDAY_DUE_DAYS.open;
+  const dueDays = (c) => isPri(c) ? (refused(c) ? WORKDAY_REFUSED_RETRY_DAYS : WORKDAY_DUE_DAYS.priority) : workdayStrict(c) ? WORKDAY_DUE_DAYS.other : WORKDAY_DUE_DAYS.open;
   // How far past its due date a tenant is, as a share of its interval. Never tried counts as most overdue.
   const overdue = (c) => { const t = Date.parse(tried(c)); return Number.isFinite(t) ? (now - t) / (dueDays(c) * 86400000) : Infinity; };
   const pool = all.filter((c) => !(resting && workdayStrict(c)));
   const byOverdue = (x, y) => (x === y ? 0 : x > y ? -1 : 1); // Infinity-safe, most overdue first
-  const pick = [...pool].sort((a, b) => byOverdue(overdue(a), overdue(b)) || rank(a) - rank(b) || a.name.localeCompare(b.name))[0];
+  const order = (list) => [...list].sort((a, b) => byOverdue(overdue(a), overdue(b)) || rank(a) - rank(b) || a.name.localeCompare(b.name));
+  const lastTried = ((state.runs ?? []).at(-1)?.tried ?? []).filter((t) => !/breaker open/.test(t.status ?? ''));
+  const lastWasPri = lastTried.some((t) => WORKDAY_PRIORITY.includes(t.company));
+  const priDue = order(pool.filter((c) => isPri(c) && overdue(c) >= 1));
+  const rest = order(pool.filter((c) => !isPri(c)));
+  const pick = (!lastWasPri && priDue[0]) || rest[0] || priDue[0];
   return [pick].filter(Boolean);
 }
 let workdayGapMs = WORKDAY_SITEMAP_GAP_MS;
