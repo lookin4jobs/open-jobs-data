@@ -1,7 +1,22 @@
 {
-  "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only. TRIM 12/27/2026 (Kevin: only necessary entries use the nightly slots): a target is kept only for an open Tier 1 or Tier 2 role whose posting the feed cannot read (Workday, ADP, Oracle, Zoho, Trakstar, own sites). Tier 3 roles, roles a browser board already lists (Oracle boards, Abnormal) and the two calibration controls (never read: robots fetch failed and Cloudflare block) were dropped. Tier 3 and pre-application checks now happen in a chat with the cloud browser.",
+  "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only. TRIM 12/27/2026 (Kevin: only necessary entries use the nightly slots): a target is kept only for an open Tier 1 or Tier 2 role whose posting the feed cannot read (Workday, ADP, Oracle, Zoho, Trakstar, own sites). Tier 3 roles, roles a browser board already lists (Oracle boards, Abnormal) and the two calibration controls (never read: robots fetch failed and Cloudflare block) were dropped. Tier 3 and pre-application checks now happen in a chat with the cloud browser. 12/27 retro: the two calibration controls (known-closed iCIMS and Rippling reqs that must read gone) were put back, because the nightly-results rule depends on them. 14 targets.",
   "updated": "2026-12-27",
   "targets": [
+    {
+      "id": "calib-icims-navitus-6474",
+      "company": "Navitus Health Solutions",
+      "title": "Manager, Platform Engineering and FinOps",
+      "url": "https://careers-navitus.icims.com/jobs/6474/manager,-platform-engineering-and-finops/job",
+      "why": "standing control: a known-closed iCIMS req. Read as gone (HTTP 410) on 10/23. If it ever reads live, distrust that night's results"
+    },
+    {
+      "id": "calib-rippling-shippo-008fe5e9",
+      "company": "Shippo",
+      "title": "closed Rippling req (control)",
+      "url": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
+      "why": "calibration control for the Rippling browser route: a req already marked closed on the record. It should read gone",
+      "captureText": true
+    },
     {
       "id": "x-data2-senior-platform-engineer-devsecops",
       "company": "data2 (Data Squared)",

@@ -516,13 +516,21 @@ async function scanBoard(browser, b) {
 // target on the same Workday host was blocked, a "doesn't exist" result there
 // is not closure evidence: it reads unclear (12/27/2026).
 function throttledWorkdayGuard(results) {
-  const host = r => { try { return new URL(r.finalUrl || r.url).host.toLowerCase(); } catch { return ''; } };
-  const blockedHosts = new Set(results.filter(r => r.outcome === 'blocked' && /myworkdayjobs\.com$/.test(host(r))).map(host));
+  // Workday throttles the runner as one client (the 429 page shows the same
+  // client IP on every tenant and shard), so any Workday block this run makes
+  // every Workday "doesn't exist" untrustworthy, whatever host it was on.
+  // Hosts come from the target url: a maintenance page or a redirect moves
+  // finalUrl off myworkdayjobs.com (independent retro 12/27/2026).
+  const host = r => { try { return new URL(r.url).host.toLowerCase(); } catch { return ''; } };
+  const isWd = r => /(?:^|\.)myworkdayjobs\.com$/.test(host(r));
+  const blocked = results.filter(r => r.outcome === 'blocked' && isWd(r)).map(host);
+  if (!blocked.length) return;
   for (const r of results) {
-    if (r.outcome === 'closed_text' && blockedHosts.has(host(r)) && /doesn.t exist/i.test(r.evidence || '')) {
+    if (r.outcome === 'closed_text' && isWd(r) && /(?:doesn.?t|does not) exist/i.test(r.evidence || '')) {
       r.outcome = 'unclear';
-      r.evidence = clip(`Workday "doesn't exist" while other targets on ${host(r)} were throttled (429) this run, not closure evidence: ${r.evidence}`, 240);
+      r.evidence = clip(`Workday "doesn't exist" in a run where Workday blocked the runner (${[...new Set(blocked)].join(', ')}), not closure evidence: ${r.evidence}`, 240);
       r.throttledHost = true;
+      console.log(`guard        ${r.company || ''} ${r.id} | closed_text read as unclear (Workday throttled this run)`);
     }
   }
 }
