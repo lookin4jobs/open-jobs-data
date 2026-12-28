@@ -1,68 +1,7 @@
 {
-  "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only.",
-  "updated": "2026-12-26",
+  "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only. TRIM 12/27/2026 (Kevin: only necessary entries use the nightly slots): a target is kept only for an open Tier 1 or Tier 2 role whose posting the feed cannot read (Workday, ADP, Oracle, Zoho, Trakstar, own sites). Tier 3 roles, roles a browser board already lists (Oracle boards, Abnormal) and the two calibration controls (never read: robots fetch failed and Cloudflare block) were dropped. Tier 3 and pre-application checks now happen in a chat with the cloud browser.",
+  "updated": "2026-12-27",
   "targets": [
-    {
-      "id": "calib-icims-navitus-6474",
-      "company": "Navitus Health Solutions",
-      "title": "Manager, Platform Engineering and FinOps",
-      "url": "https://careers-navitus.icims.com/jobs/6474/manager,-platform-engineering-and-finops/job",
-      "why": "standing control: a known-closed iCIMS req. Read as gone (HTTP 410) on 10/23. If it ever reads live, distrust that night's results"
-    },
-    {
-      "id": "calib-rippling-shippo-008fe5e9",
-      "company": "Shippo",
-      "title": "closed Rippling req (control)",
-      "url": "https://ats.rippling.com/shippo/jobs/008fe5e9-5324-44b1-9fb6-35b2c0b56cd9",
-      "why": "calibration control for the Rippling browser route: a req already marked closed on the record. It should read gone",
-      "captureText": true
-    },
-    {
-      "id": "x-priority-technology-holdings-manager-engineering",
-      "company": "Priority Technology Holdings",
-      "title": "Manager, Engineering",
-      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=94f16522-9f0f-4a13-b72c-b0eaf60d119d&ccId=19000101_000001&jobId=613656",
-      "why": "ADP portal renders only in a browser; requirements and scope unread",
-      "captureText": true
-    },
-    {
-      "id": "wd-modmed-modernizing-m-r5143",
-      "company": "ModMed",
-      "title": "Staff Cloud Engineer, ML Ops",
-      "url": "https://modmed.wd501.myworkdayjobs.com/ModMed12/job/Boca-Raton-FL/Staff-Cloud-Engineer--ML-Ops_R5143",
-      "why": "new 11/24; remoteType Remote US but location Boca Raton, capture the work setup text | 2026-12-01: retitled from \"Staff Cloud Engineer, ML Ops (R5143)\" by the liveness check",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-senior-site-reliability-engineer-351358",
-      "company": "Oracle",
-      "title": "Senior Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/351358/",
-      "why": "new needs_check 11/28; Oracle serves only metadata to the fetch tool, capture location, pay and requirements",
-      "captureText": true
-    },
-    {
-      "id": "wd-crowdstrike-r30375",
-      "company": "CrowdStrike",
-      "title": "CrowdStrike Platform Sr. Resident Consultant - Cloud (Remote)",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/CrowdStrike-Platform-Sr-Resident-Consultant--Remote-_R30375",
-      "why": "rate limited on every daily read since 12/02, closes 12/16"
-    },
-    {
-      "id": "wd-crowdstrike-r29897",
-      "company": "CrowdStrike",
-      "title": "Network Development Engineer, IT Cloud & Infrastructure (Remote)",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Network-Development-Engineer--IT-Cloud---Infrastructure--Remote-_R29897",
-      "why": "rate limited on every daily read since 12/02"
-    },
-    {
-      "id": "wd-mckesson-jr0158272",
-      "company": "McKesson",
-      "title": "Platform Engineering Manager",
-      "url": "https://mckesson.wd3.myworkdayjobs.com/External_Careers/job/USA-OH-Columbus/Platform-Engineering-Manager_JR0158272",
-      "why": "new 12/04, remoteType Hybrid against a USA, Remote location, capture the work setup text",
-      "captureText": true
-    },
     {
       "id": "x-data2-senior-platform-engineer-devsecops",
       "company": "data2 (Data Squared)",
@@ -107,13 +46,6 @@
       "why": "Tier 2 mgmt rank 4, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list | 2026-12-19: retitled from \"IT Manager - AI Platform Engineering & Data Science (R-138931)\" by the liveness check"
     },
     {
-      "id": "wd-gdit-rq234031-1",
-      "company": "General Dynamics Information Technology",
-      "title": "Cloud Architecture and Engineering Manager",
-      "url": "https://gdit.wd5.myworkdayjobs.com/external_career_site/job/any-location--remote/cloud-architecture-and-engineering-manager_rq234031-1",
-      "why": "Tier 3 mgmt rank 1, needs_check: Workday or employer page the fetch tool could not read (rate limited), added 12/16 from the daily check LIVENESS list | 2026-12-17: retitled from \"Cloud Architecture and Engineering Manager (RQ234031)\" by the liveness check"
-    },
-    {
       "id": "x-tango-analytics-senior-platform-engineer",
       "company": "Tango Analytics",
       "title": "Senior Platform Engineer",
@@ -138,22 +70,6 @@
       "captureText": true
     },
     {
-      "id": "x-ascending-staff-sre-aro9clihcn",
-      "company": "ASCENDING",
-      "title": "Staff Site Reliability Engineer",
-      "url": "https://ascendingdc.applytojob.com/apply/jobs/details/Aro9CLihCN",
-      "why": "2026-12-19: IC Tier 2, contract role, own board not in the feed",
-      "captureText": true
-    },
-    {
-      "id": "x-tango-analytics-principal-platform-engineer",
-      "company": "Tango Analytics",
-      "title": "Principal Platform Engineer",
-      "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zsk6/",
-      "why": "2026-12-19: IC Tier 3, Trakstar board not in the feed",
-      "captureText": true
-    },
-    {
       "id": "wd-crowdstrike-r30482",
       "company": "CrowdStrike",
       "title": "Engineer III - Cloud (Remote)",
@@ -170,147 +86,11 @@
       "captureText": true
     },
     {
-      "id": "wd-cvs-health-r1007982",
-      "company": "CVS Health",
-      "title": "Lead Engineer - Observability Platform",
-      "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/RI---Work-from-home/Lead-Engineer---Observability-Platform_R1007982",
-      "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "wd-advocate-health-r259988",
-      "company": "Advocate Health",
-      "title": "Manager IT Engineering - Infrastructure Shared Services",
-      "url": "https://aah.wd115.myworkdayjobs.com/external/job/remote/manager-it-engineering--infrastructure-shared-services_r259988",
-      "why": "2026-12-21: Tier 3 mgmt, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "x-healthedge-manager-engineering-8224",
-      "company": "HealthEdge",
-      "title": "Manager, Engineering",
-      "url": "https://careers-healthedge.icims.com/jobs/8224/manager%2C-engineering/job",
-      "why": "2026-12-21: Tier 3 mgmt, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "x-abnormal-software-engineer-2-development-infrastructure-3028f557",
-      "company": "Abnormal AI",
-      "title": "Software Engineer 2 - Development Infrastructure",
-      "url": "https://abnormal.ai/careers/jobs/3028f557-6064-4796-9964-c93be403d2d4",
-      "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-lead-principal-site-reliability-engineer-352215",
-      "company": "Oracle",
-      "title": "Lead Principal Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/352215/",
-      "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-principal-site-reliability-engineer-351585",
-      "company": "Oracle",
-      "title": "Principal Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/351585/",
-      "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-principal-site-reliability-engineer-352059",
-      "company": "Oracle",
-      "title": "Principal Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/352059/",
-      "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-principal-site-reliability-engineer-352438",
-      "company": "Oracle",
-      "title": "Principal Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/352438/",
-      "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-principal-site-reliability-engineer-353619",
-      "company": "Oracle",
-      "title": "Principal Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/353619/",
-      "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
       "id": "x-oracle-senior-site-reliability-engineer-350874",
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350874/",
       "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-senior-manager-site-reliability-engineering-353624",
-      "company": "Oracle",
-      "title": "Senior Manager, Site Reliability Engineering",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/353624/",
-      "why": "2026-12-26: Tier 3 mgmt, needs_check, unread, listed by the Oracle boards 12/25 (asked for by the 12/25 daily check)",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-principal-site-reliability-engineer-355321",
-      "company": "Oracle",
-      "title": "Principal Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/355321/",
-      "why": "2026-12-26: Tier 3 ic, needs_check, unread, listed by the Oracle boards 12/25 (asked for by the 12/25 daily check)",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-principal-site-reliability-engineer-353990",
-      "company": "Oracle",
-      "title": "Principal Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/353990/",
-      "why": "2026-12-26: Tier 3 ic, needs_check, unread, listed by the Oracle boards 12/25 (asked for by the 12/25 daily check)",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-principal-site-reliability-engineer-353852",
-      "company": "Oracle",
-      "title": "Principal Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/353852/",
-      "why": "2026-12-26: Tier 3 ic, needs_check, unread, listed by the Oracle boards 12/25 (asked for by the 12/25 daily check)",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-senior-site-reliability-engineer-353614",
-      "company": "Oracle",
-      "title": "Senior Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/353614/",
-      "why": "2026-12-26: Tier 3 ic, needs_check, unread, listed by the Oracle boards 12/25 (asked for by the 12/25 daily check)",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-senior-site-reliability-engineer-354317",
-      "company": "Oracle",
-      "title": "Senior Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/354317/",
-      "why": "2026-12-26: Tier 3 ic, needs_check, unread, listed by the Oracle boards 12/25 (asked for by the 12/25 daily check)",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-senior-site-reliability-engineer-354179",
-      "company": "Oracle",
-      "title": "Senior Site Reliability Engineer",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/354179/",
-      "why": "2026-12-26: Tier 3 ic, needs_check, unread, listed by the Oracle boards 12/25 (asked for by the 12/25 daily check)",
-      "captureText": true
-    },
-    {
-      "id": "x-oracle-principal-site-reliability-engineer-storage-architecture-353610",
-      "company": "Oracle",
-      "title": "Principal Site Reliability Engineer, Storage Architecture",
-      "url": "https://careers.oracle.com/en/sites/jobsearch/job/353610/",
-      "why": "2026-12-26: Tier 3 ic, needs_check, unread, listed by the Oracle boards 12/25 (asked for by the 12/25 daily check)",
       "captureText": true
     }
   ],
