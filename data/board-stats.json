@@ -3,10 +3,10 @@
   "board-burnsmcd-it": {
    "company": "Burns & McDonnell",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 21,
+   "runs": 22,
+   "listedRuns": 22,
    "outcomes": {
-    "listed": 21
+    "listed": 22
    },
    "failStreak": 0,
    "seen": [
@@ -152,9 +152,15 @@
      "o": "listed",
      "c": 14,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 14,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-28T10:02:49.860Z",
+   "lastChecked": "2026-12-29T09:49:40.246Z",
    "baselineAt": "2026-12-11",
    "lastCount": 14,
    "new30d": 1,
@@ -163,10 +169,10 @@
   "board-burnsmcd-programming": {
    "company": "Burns & McDonnell",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 21,
+   "runs": 22,
+   "listedRuns": 22,
    "outcomes": {
-    "listed": 21
+    "listed": 22
    },
    "failStreak": 0,
    "seen": [
@@ -304,9 +310,15 @@
      "o": "listed",
      "c": 6,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 6,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-28T10:02:55.143Z",
+   "lastChecked": "2026-12-29T09:49:45.349Z",
    "baselineAt": "2026-12-11",
    "lastCount": 6,
    "new30d": 1,
@@ -315,13 +327,13 @@
   "board-hntb-it": {
    "company": "HNTB",
    "firstChecked": "2026-12-11",
-   "runs": 21,
+   "runs": 22,
    "listedRuns": 15,
    "outcomes": {
     "listed": 15,
-    "empty": 6
+    "empty": 7
    },
-   "failStreak": 6,
+   "failStreak": 7,
    "seen": [
     "caf241a03da6",
     "4cb39699990e",
@@ -455,21 +467,30 @@
      "o": "empty",
      "c": 0,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "empty",
+     "c": 0,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-28T10:03:14.992Z",
+   "lastChecked": "2026-12-29T09:50:04.987Z",
    "baselineAt": "2026-12-11",
    "lastCount": 1,
    "new30d": 1,
-   "lastNewAt": "2026-12-15"
+   "lastNewAt": "2026-12-15",
+   "resting": true,
+   "restingSince": "2026-12-29",
+   "restReason": "7 runs in a row without a job list"
   },
   "board-oracle-sre": {
    "company": "Oracle (incl. Oracle Health, Kansas City)",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 21,
+   "runs": 22,
+   "listedRuns": 22,
    "outcomes": {
-    "listed": 21
+    "listed": 22
    },
    "failStreak": 0,
    "seen": [
@@ -626,9 +647,15 @@
      "o": "listed",
      "c": 14,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 14,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-28T10:03:23.420Z",
+   "lastChecked": "2026-12-29T09:50:13.349Z",
    "baselineAt": "2026-12-11",
    "lastCount": 14,
    "new30d": 12,
@@ -637,10 +664,10 @@
   "board-oracle-em": {
    "company": "Oracle (incl. Oracle Health, Kansas City)",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 20,
+   "runs": 22,
+   "listedRuns": 21,
    "outcomes": {
-    "listed": 20,
+    "listed": 21,
     "empty": 1
    },
    "failStreak": 0,
@@ -809,9 +836,15 @@
      "o": "listed",
      "c": 14,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 14,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-28T10:03:31.795Z",
+   "lastChecked": "2026-12-29T09:50:29.812Z",
    "baselineAt": "2026-12-11",
    "lastCount": 14,
    "new30d": 23,
@@ -820,10 +853,10 @@
   "board-dell-sre": {
    "company": "Dell Technologies",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 21,
+   "runs": 22,
+   "listedRuns": 22,
    "outcomes": {
-    "listed": 21
+    "listed": 22
    },
    "failStreak": 0,
    "seen": [
@@ -977,21 +1010,27 @@
      "o": "listed",
      "c": 22,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 21,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-28T10:03:39.378Z",
+   "lastChecked": "2026-12-29T09:50:37.720Z",
    "baselineAt": "2026-12-11",
-   "lastCount": 22,
+   "lastCount": 21,
    "new30d": 15,
    "lastNewAt": "2026-12-28"
   },
   "board-dell-em": {
    "company": "Dell Technologies",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 21,
+   "runs": 22,
+   "listedRuns": 22,
    "outcomes": {
-    "listed": 21
+    "listed": 22
    },
    "failStreak": 0,
    "seen": [
@@ -1049,7 +1088,8 @@
     "23ad0d180b74",
     "bb1c5f888ffe",
     "6cda83bb796f",
-    "7893e201c6d3"
+    "7893e201c6d3",
+    "78661bc18855"
    ],
    "history": [
     {
@@ -1177,21 +1217,27 @@
      "o": "listed",
      "c": 25,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 25,
+     "n": 1
     }
    ],
-   "lastChecked": "2026-12-28T10:03:46.880Z",
+   "lastChecked": "2026-12-29T09:50:45.642Z",
    "baselineAt": "2026-12-11",
    "lastCount": 25,
-   "new30d": 30,
-   "lastNewAt": "2026-12-23"
+   "new30d": 31,
+   "lastNewAt": "2026-12-29"
   },
   "board-dtcc-sre": {
    "company": "DTCC",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 21,
+   "runs": 22,
+   "listedRuns": 22,
    "outcomes": {
-    "listed": 21
+    "listed": 22
    },
    "failStreak": 0,
    "seen": [
@@ -1341,9 +1387,15 @@
      "o": "listed",
      "c": 17,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 17,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-28T10:03:54.611Z",
+   "lastChecked": "2026-12-29T09:50:53.697Z",
    "baselineAt": "2026-12-11",
    "lastCount": 17,
    "new30d": 4,
@@ -1352,10 +1404,10 @@
   "board-archer": {
    "company": "Archer (GRC software, formerly RSA Archer)",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 18,
+   "runs": 22,
+   "listedRuns": 19,
    "outcomes": {
-    "listed": 18,
+    "listed": 19,
     "blocked": 2,
     "empty": 1
    },
@@ -1505,11 +1557,17 @@
      "o": "listed",
      "c": 12,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 11,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-28T10:04:02.032Z",
+   "lastChecked": "2026-12-29T09:51:02.014Z",
    "baselineAt": "2026-12-11",
-   "lastCount": 12,
+   "lastCount": 11,
    "new30d": 2,
    "lastNewAt": "2026-12-23"
   },
@@ -1581,10 +1639,10 @@
   "board-abnormal": {
    "company": "Abnormal AI (formerly Abnormal Security)",
    "firstChecked": "2026-12-11",
-   "runs": 21,
-   "listedRuns": 21,
+   "runs": 22,
+   "listedRuns": 22,
    "outcomes": {
-    "listed": 21
+    "listed": 22
    },
    "failStreak": 0,
    "seen": [
@@ -1686,7 +1744,12 @@
     "e3a8a8cd0fd5",
     "c4fd4b401fda",
     "ba1d452aab3c",
-    "4417793cdf13"
+    "4417793cdf13",
+    "1145759f48b8",
+    "952a45589e44",
+    "d334ececa3f6",
+    "04a48e193125",
+    "b9e01f5c96f1"
    ],
    "history": [
     {
@@ -1814,23 +1877,29 @@
      "o": "listed",
      "c": 75,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 79,
+     "n": 5
     }
    ],
-   "lastChecked": "2026-12-28T10:04:06.779Z",
+   "lastChecked": "2026-12-29T09:51:07.037Z",
    "baselineAt": "2026-12-11",
-   "lastCount": 75,
-   "new30d": 20,
-   "lastNewAt": "2026-12-24"
+   "lastCount": 79,
+   "new30d": 25,
+   "lastNewAt": "2026-12-29"
   },
   "board-kctechcouncil": {
    "company": "KC Tech Council job board (many KC employers)",
    "firstChecked": "2026-12-17",
-   "runs": 7,
+   "runs": 8,
    "listedRuns": 0,
    "outcomes": {
-    "blocked": 7
+    "blocked": 8
    },
-   "failStreak": 7,
+   "failStreak": 8,
    "seen": [],
    "history": [
     {
@@ -1874,9 +1943,15 @@
      "o": "blocked",
      "c": 0,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "blocked",
+     "c": 0,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-22T09:19:45.621Z",
+   "lastChecked": "2026-12-29T09:51:26.305Z",
    "new30d": 0,
    "resting": true,
    "restingSince": "2026-12-22",
@@ -1885,13 +1960,13 @@
   "board-visa": {
    "company": "Visa",
    "firstChecked": "2026-12-17",
-   "runs": 7,
+   "runs": 8,
    "listedRuns": 0,
    "outcomes": {
     "empty": 6,
-    "blocked": 1
+    "blocked": 2
    },
-   "failStreak": 7,
+   "failStreak": 8,
    "seen": [],
    "history": [
     {
@@ -1935,9 +2010,15 @@
      "o": "empty",
      "c": 0,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "blocked",
+     "c": 0,
+     "n": 0
     }
    ],
-   "lastChecked": "2026-12-22T09:20:05.390Z",
+   "lastChecked": "2026-12-29T09:51:45.665Z",
    "new30d": 0,
    "resting": true,
    "restingSince": "2026-12-22",
@@ -1946,10 +2027,10 @@
   "board-ibm-confluent": {
    "company": "Confluent",
    "firstChecked": "2026-12-28",
-   "runs": 2,
-   "listedRuns": 2,
+   "runs": 3,
+   "listedRuns": 3,
    "outcomes": {
-    "listed": 2
+    "listed": 3
    },
    "failStreak": 0,
    "seen": [
@@ -1982,7 +2063,11 @@
     "acdcedbfc118",
     "b134d1bb0cf5",
     "09d83a164685",
-    "878ea1b13550"
+    "878ea1b13550",
+    "692a2562d8e8",
+    "4d1d18515194",
+    "427b5e36d477",
+    "483825fac8fa"
    ],
    "history": [
     {
@@ -1996,14 +2081,21 @@
      "o": "listed",
      "c": 30,
      "n": 0
+    },
+    {
+     "d": "2026-12-29",
+     "o": "listed",
+     "c": 30,
+     "n": 4
     }
    ],
-   "lastChecked": "2026-12-28T10:04:15.745Z",
+   "lastChecked": "2026-12-29T09:51:55.671Z",
    "baselineAt": "2026-12-28",
    "lastCount": 30,
-   "new30d": 0
+   "new30d": 4,
+   "lastNewAt": "2026-12-29"
   }
  },
- "updatedAt": "2026-12-28T10:04:31.096Z",
+ "updatedAt": "2026-12-29T09:52:11.434Z",
  "rules": "rest after 7 runs without a job list or 30 days with no new posting, resting boards rechecked every 7 days, at most 20 boards a run (oldest checked first)"
 }

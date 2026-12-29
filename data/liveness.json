@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T10:00:24.226Z",
+  "generatedAt": "2026-12-29T09:46:41.777Z",
   "runner": "github-actions",
   "results": [
     {
@@ -7,7 +7,7 @@
       "company": "Tango Analytics",
       "title": "Platform Engineering Manager (closed control)",
       "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzk6/",
-      "checkedAt": "2026-12-28T10:00:26.579Z",
+      "checkedAt": "2026-12-29T09:46:42.321Z",
       "finalUrl": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzk6/",
       "httpStatus": 404,
       "pageTitle": "Tango jobs | Tango openings | Tango careers",
@@ -20,7 +20,7 @@
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer (closed control)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
-      "checkedAt": "2026-12-28T10:00:46.958Z",
+      "checkedAt": "2026-12-29T09:47:02.200Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/337734/",
       "httpStatus": 200,
       "pageTitle": "Oracle Careers",
@@ -33,7 +33,7 @@
       "company": "data2 (Data Squared)",
       "title": "Senior Platform Engineer, DevSecOps",
       "url": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
-      "checkedAt": "2026-12-28T10:00:56.094Z",
+      "checkedAt": "2026-12-29T09:47:10.684Z",
       "captureText": true,
       "finalUrl": "https://data2.zohorecruit.com/jobs/careers/840077000001686039/Senior-Platform-Engineer-DevSecOps",
       "httpStatus": 200,
@@ -48,50 +48,51 @@
       "company": "CrowdStrike",
       "title": "Sr. Platform Engineer - Kubernetes (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
-      "checkedAt": "2026-12-28T10:01:01.188Z",
+      "checkedAt": "2026-12-29T09:47:16.429Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Platform-Engineer---Kubernetes--Remote-_R29970",
       "httpStatus": 200,
-      "pageTitle": "Sr. Platform Engineer - Kubernetes (Remote)",
+      "pageTitle": "Careers",
       "jsonLd": {
         "title": "Sr. Platform Engineer - Kubernetes (Remote)",
         "datePosted": "2026-12-03",
         "validThrough": null
       },
-      "outcome": "live",
-      "evidence": "title \"Sr. Platform Engineer - Kubernetes (Remote)\" shown on the page"
+      "outcome": "unclear",
+      "evidence": "Workday \"doesn't exist\" in a run where Workday blocked the runner (crowdstrike.wd5.myworkdayjobs.com, pureinsurance.wd5.myworkdayjobs.com, ferguson.wd1.myworkdayjobs.com), not closure evidence: The page you are looking for doesn't exist",
+      "throttledHost": true
     },
     {
       "id": "wd-crowdstrike-r30174",
       "company": "CrowdStrike",
       "title": "Infrastructure Engineer III, TechOps CICD Image Management (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
-      "checkedAt": "2026-12-28T10:01:07.231Z",
+      "checkedAt": "2026-12-29T09:47:22.286Z",
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Infrastructure-Engineer--TechOps-CICD-Image-Management--Remote-_R30174",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70fb8cc9f5fcb66 – Client IP: 3.42.157.43"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a717e2092b973f02 – Client IP: 20.161.45.113"
     },
     {
       "id": "wd-pure-insurance-r2818-1",
       "company": "PURE Insurance",
       "title": "Senior Platform Engineer",
       "url": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
-      "checkedAt": "2026-12-28T10:01:26.595Z",
+      "checkedAt": "2026-12-29T09:47:41.835Z",
       "finalUrl": "https://pureinsurance.wd5.myworkdayjobs.com/pure/job/remote---us/senior-platform-engineer_r2818-1",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70fb945fac7dedd – Client IP: 3.42.157.43"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a717e2835bde440d – Client IP: 20.161.45.113"
     },
     {
       "id": "x-revelation-pharma-senior-devops-engineer",
       "company": "Revelation Pharma",
       "title": "Senior DevOps Engineer",
       "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
-      "checkedAt": "2026-12-28T10:01:46.240Z",
+      "checkedAt": "2026-12-29T09:48:01.520Z",
       "finalUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=553b3b64-bbe3-4ed0-b7c0-bdb1b328dc09&ccId=9200659465994_2&jobId=618355",
       "httpStatus": 200,
       "pageTitle": "Career Center | Recruitment",
@@ -104,24 +105,20 @@
       "company": "Ferguson Enterprises",
       "title": "IT Manager - AI Platform Engineering & Data Science",
       "url": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
-      "checkedAt": "2026-12-28T10:01:53.769Z",
+      "checkedAt": "2026-12-29T09:48:10.207Z",
       "finalUrl": "https://ferguson.wd1.myworkdayjobs.com/Ferguson_Experienced/job/Remote/IT-Manager---Platform-Engineering---Data-Science_R-138931",
-      "httpStatus": 200,
-      "pageTitle": "IT Manager - AI Platform Engineering & Data Science",
-      "jsonLd": {
-        "title": "IT Manager - AI Platform Engineering &amp; Data Science",
-        "datePosted": "2026-11-02",
-        "validThrough": null
-      },
-      "outcome": "live",
-      "evidence": "title \"IT Manager - AI Platform Engineering & Data Science\" shown on the page"
+      "httpStatus": 429,
+      "pageTitle": "Just a moment...",
+      "jsonLd": null,
+      "outcome": "blocked",
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a717e334acdf9b2d – Client IP: 20.161.45.113"
     },
     {
       "id": "x-tango-analytics-senior-platform-engineer",
       "company": "Tango Analytics",
       "title": "Senior Platform Engineer",
       "url": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
-      "checkedAt": "2026-12-28T10:02:00.662Z",
+      "checkedAt": "2026-12-29T09:48:29.685Z",
       "captureText": true,
       "finalUrl": "https://tangoanalytics.hire.trakstar.com/jobs/fk0zzkd/",
       "httpStatus": 200,
@@ -136,7 +133,7 @@
       "company": "Hex",
       "title": "Software Engineer, Infrastructure",
       "url": "https://hex.tech/careers/software-engineer-infrastructure/",
-      "checkedAt": "2026-12-28T10:02:05.810Z",
+      "checkedAt": "2026-12-29T09:48:34.927Z",
       "captureText": true,
       "finalUrl": "https://hex.tech/careers/software-engineer-infrastructure/",
       "httpStatus": 200,
@@ -155,7 +152,7 @@
       "company": "Netris",
       "title": "Senior DevOps Engineer",
       "url": "https://netris.io/jobs/devops-engineer/",
-      "checkedAt": "2026-12-28T10:02:10.210Z",
+      "checkedAt": "2026-12-29T09:48:39.474Z",
       "captureText": true,
       "finalUrl": "https://netris.io/jobs/devops-engineer/",
       "httpStatus": 200,
@@ -170,47 +167,47 @@
       "company": "CrowdStrike",
       "title": "Engineer III - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
-      "checkedAt": "2026-12-28T10:02:14.885Z",
+      "checkedAt": "2026-12-29T09:48:44.223Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Engineer-III---Cloud--Remote-_R30482",
       "httpStatus": 200,
-      "pageTitle": "Engineer III - Cloud (Remote)",
+      "pageTitle": "",
       "jsonLd": {
         "title": "Engineer III - Cloud (Remote)",
         "datePosted": "2026-12-03",
         "validThrough": null
       },
-      "pageText": "Skip to main content The CrowdStrike Careers portal uses cookies to optimize the portal functionality and provide you relevant content. To learn more or to change your cookie preferences, please visit the Workday Cookie Notice. Decline Accept Cookies English Sign In Search for Jobs Introduce Yourself Engineer III - Cloud (Remote) page is loaded Engineer III - Cloud (Remote) Apply locations USA - Remote time type Full time posted on Posted 25 Days Ago job requisition id R30482 As a global leader in cybersecurity, CrowdStrike protects the people, processes and technologies that drive modern organizations. Since 2011, our mission hasn’t changed — we’re here to stop breaches, and we’ve redefined modern security with the world’s most advanced AI-native platform. We work on large scale distributed systems, processing almost 3 trillion events per day and this traffic is growing daily. Our customers span all industries, and they count on CrowdStrike to keep their businesses running, their communities safe and their lives moving forward. We're proud to work for a mission-driven company leveraging AI to transform the way we work. CrowdStrikers drive their careers through flexibility and autonomy while also being expected to contribute to a culture of responsible AI adoption, experimentation, and innovation. We use an AI-first mindset as a force multiplier to proactively and continuously accelerate execution, build expertise, uncover insights, and solve complex problems. We’re always looking to add talented CrowdStrikers to the team who have limitless passion, a relentless focus on innovation and a fanatical commitment to our customers, our community and each other. Ready to join a mission that matters? The future of cybersecurity starts with you. About the Role: We are looking for talented engineers to help us create, enhance and operate the core systems that turn teams of analysts into a barrier to the actions of adversaries in the wild. The systems we build are relied upon 24/7/365 to identify malicious attacks and STOP BREACHES! As part of the Falcon Complete Core Engineering team, you will work hand in hand with CrowdStrike’s Falcon Complete security analysts and advisors around the globe. Our responsibility is to develop and improve upon novel solutions for Falcon Complete to triage, remediate and protect our customers at scale. We leverage and expand the capabilities of the Falcon Platform in order to empower our Falcon Complete analysts and to provide the best security experience to our customers. As a team member you will share responsibility for everything we build and will be expected to: Take part in implementation of new features and product enhancements that drive our mission Work directly with Falcon Complete stakeholders to build products and systems that solve real world cybersecurity challenges Design and implement reliable and performant solutions to enable continued scalability as we grow Improve the effectiveness of service monitoring and proactively address issues Write automation to reduce operational load within the team Take part in on-call rotations to ensure high quality operations 24/7 About Us: We are a growing team distributed across the United States and the United Kingdom. Slack is our primary communication method and much of our work is done in an asynchronous manner. We try to sync up as a team once daily and everyone on the team is always game to catch up in real-time when needed. We work together under the following set of values: We value quick and proactive support to internal and external customers We value the use of automation to maximize the capabilities and capacity of developers We value the use of software to improve the speed at which analysts can work We value products that are robust, efficient, scalable and maintainable We look for all ways to provide our customers with a superior experience, even if those solutions are not software We value letting the best idea prevail Our ideal candidate will be comfortable working in a team delivering our core products, contributing technically, and working with relevant stakeholders. Our team values a culture of growth, collaboration, transparency and feedback; we want you to be as excited about these things as we are. What You’ll Need: Professional experience with at least one of the following programming languages, Golang, Python, JavaScript, C++, or Java, and a willingness to use Golang. Comfort and experience working within the constraints of existing software applications and architectures Practical experience building web services and data pipelines Practical experience building services within a microservices architecture Operational knowledge of relational, NoSQL and graph databases Operational knowledge of messaging systems such as Kafka or Kinesis Linux programming fundamentals Experience with distributed and scalable systems Experience with cloud native technologies Experience with cloud observability tools Experience with Docker and container orchestration platforms such as K8S You are a self starter and are able to be successful in a highly asynchronous, remote environment Proven experience utilizing AI technologies to enhance decision-making, streamline workflows and processes, improve efficiency and drive business outcomes. Bonus Points: You proactively seek to improve team productivity with automation You have a passion for reliability and quality You have a strong desire to continue to learn and grow Experience with AWS, AZURE, GCP or OCI Experience building with modern AI technologies Experience building products in the security domain Passion to mentor and help others grow #LI-Remote #LI-SN2 Benefits of Working at CrowdStrike: Market leader in compensation and equity awards Comprehensive physical and mental wellness programs Competitive vacation and holidays for recharge Paid parental and adoption leaves Professional development opportunities for all employees regardless of level or role Employee Networks, geographic neighborhood groups, and volunteer opportunities to build connections Vibrant office culture with world class amenities Great Place to Work Certified™ across the globe CrowdStrike is proud to be an equal opportunity employer. We are committed to fostering a culture of belonging where everyone is valued for who they are and empowered to succeed. We support veterans and individuals with disabilities through our affirmative action program. CrowdStrike is committed to providing equal employment opportunity for all employees and applicants for employment. The Company does not discriminate in employment opportunities or practices on the basis of race, color, creed, ethnicity, religion, sex (including pregnancy or pregnancy-related medical conditions), sexual orientation, gender identity, marital or family status, veteran status, age, national origin, ancestry, physical disability (including HIV and AIDS), mental disability, medical condition, genetic information, membership or activity in a local human rights commission, status with regard to public assistance, or any other characteristic protected by law. We base all employment decisions--including recruitment, selection, training, compensation, benefits, discipline, promotions, transfers, lay-offs, return from lay-off, terminations and social/recreational programs--on valid job requirements. If you need assistance accessing or reviewing this website, submitting an application, requesting an accommodation, or providing feedback on the job posting, please contact us at recruiting@crowdstrike.com. Find out more about your rights as an applicant. CrowdStrike participates in the E-Verify program. Notice of E-Verify Participation Right to Work For detailed information about the U.S. benefits package, please click here. The base salary range for this position for all U.S. candidates is $120,000 - $185,000 per year, with eligibility for bonuses, equity grants and a comprehensive benefits package that in",
+      "pageText": "",
       "outcome": "live",
-      "evidence": "title \"Engineer III - Cloud (Remote)\" shown on the page"
+      "evidence": "JobPosting data on the posting's own URL names \"Engineer III - Cloud (Remote)\" (page text did not render)"
     },
     {
       "id": "wd-crowdstrike-r30483",
       "company": "CrowdStrike",
       "title": "Sr. Engineer - Cloud (Remote)",
       "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Engineer---Cloud--Remote-_R30483",
-      "checkedAt": "2026-12-28T10:02:20.883Z",
+      "checkedAt": "2026-12-29T09:49:04.042Z",
       "captureText": true,
       "finalUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Remote/Sr-Engineer---Cloud--Remote-_R30483",
       "httpStatus": 429,
       "pageTitle": "Just a moment...",
       "jsonLd": null,
-      "pageText": "Security Check Support ID: a70fba98fe82a380 – Client IP: 3.42.157.43",
+      "pageText": "Security Check Support ID: a717e484ed494397 – Client IP: 20.161.45.113",
       "outcome": "blocked",
-      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a70fba98fe82a380 – Client IP: 3.42.157.43"
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a717e484ed494397 – Client IP: 20.161.45.113"
     },
     {
       "id": "x-oracle-senior-site-reliability-engineer-350874",
       "company": "Oracle",
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350874/",
-      "checkedAt": "2026-12-28T10:02:40.323Z",
+      "checkedAt": "2026-12-29T09:49:23.732Z",
       "captureText": true,
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/job/350874/",
       "httpStatus": 200,
       "pageTitle": "Senior Site Reliability Engineer - Oracle Careers",
       "jsonLd": null,
-      "pageText": "Skip to main content. View More Jobs Senior Site Reliability Engineer United States Job Identification 350874 Job Category Product and Research Role Individual Contributor Job Type Regular Employee Does this position require a security clearance? No Years 3 to 5+ years Additional Info Visa / work permit sponsorship is not available for this position Applicants are required to read, write, and speak the following languages English Job Description Building off our Cloud momentum, Oracle has formed a new organization - Health Data Intelligence Platform. This team will focus on product development and product strategy for Oracle Health, while building out a complete platform supporting modernized, automated healthcare. This is a net new line of business, constructed with an entrepreneurial spirit that promotes an upbeat and creative environment. We are unencumbered and will need your contribution to make it a special engineering center with the focus on excellence. Health Data Intelligence Platform has a rare opportunity to play a critical role in how Oracle Health products impact and redefine the healthcare industry by redefining how healthcare and technology intersect. You will have the opportunity to: · Reach billions of people with our products & services · Create technology in which truly impacts the world · Ability to have immediate impact on developing technology · Unlimited growth potential with inspiring work · Work with the best minds in the industry · Enjoy working in an open, diverse, and productive environment What You'll Do Service Ownership –You will be part of the SRE team, whose mission is the shared full stack ownership of a collection of services and/or technology areas, with our Development partners. Ownership Scope – As an SRE, you will understand the end-to-end configuration, technical dependencies, and overall behavioral characteristics of the production services you own. In partnership with your Development partners, you will have the responsibility to ensure that services are designed and delivered to be critical with focus on security, resiliency, scale, and performance. SREs are the ultimate authority and are accountable for the end-to-end performance and operability of the services they own. Service Design – As the Oracle Cloud evolves; you will partner with development teams in defining and implementing improvements in service architecture, both current and future. As an SRE, you will be a guide at articulating technical characteristics of your services and the dependencies between services, and guide Development teams to engineer and add premier capabilities to the Oracle Cloud service portfolio. As an SRE, you will support federal project submission process and security compliance for new platforms and system resources. Operations Engineering – You will understand and be able to communicate the scale, capacity, security, performance attributes and requirements of the services you own. You are a domain guide, able to understand and communicate every characteristic of your service stack, such as: o degradation and behavior under load of the services and their dependencies o end-to-end tuning needs, optimizing resource utilization, as load patterns fluctuate o Instrumentation and metrics that clearly describe the service behaviors o scaling requirements and patterns o resiliency and recoverability, ensuring that backup / restore and disaster recovery capabilities are implemented, tested and maintained o Security operations and vulnerability remediation, verifying vulnerabilities are patched or remediated while conforming to corporate and federal security standards and processes Automation – You will have a clear understanding of automation and orchestration principles, and will be eager to automate, wherever and whenever the possibility arises, while simultaneously eliminating technical debt. Automation must be part of your DNA. · Prevention - Once you have authoritatively resolved an issue, you will immediately work on how to more quickly resolve the problem next time, with the goal to eventually prevent the problem happening ever again · Technical Experts - As service owner, you are the ultimate partner concern point for complex or critical issues that have not yet been documented as SOPs for Level1 staff. You will usually get called in during major incidents as an SME, when the source of a problem is unclear. You will have the deep understanding of service topology and their dependencies required to solve issues and define mitigations. · Broad Interests - SREs are a rare mix of sysadmins and development Engineers, and as such have the ability to understand and explain the affect of product architecture decisions on the ability to run as distributed systems. They are driven by professional curiosity and a desire to a develop deep understanding of the their services and the technologies they depend upon. · Represent SRE - Proactive, self-motivated, customer-focused, organized, and a good communicator. SRE can be expected to represent Cloud products and engineering in critical forums. Responsibilities Key Responsibilities Minimum 4 years relevant experience. BS or MS degree in CS or equivalent domain specific experience to functional area. Technical Proficiencies Kubernetes, Linux, Github, CI/CD, Configuration As Code, Cloud Capacity Ingestion and Management: -Takes proactive steps to design and architect infrastructure and/or service according to terms for reliability and functionality. -Forecasts demands for infrastructure and responds to capacity needs, ensuring systems have sufficient resources to handle current and future workloads. -Collaborates with the software development team to develop infrastructures and features that are reliable and scalable according to deployment requirements. -Independently identifies opportunities for and drives prototyping (e.g., testing new applications or infrastructures, assisting in onboarding). Incident and Service Lifecycle Management: -Performs data collection, triage, technical analysis, and redirection to maintain and optimize operations and infrastructure reliability. -Independently monitors services, maintains up-to-date knowledge of their performance, and documents their condition. -Leverages comprehensive knowledge to perform incident response, root cause analyses, and/or maintenance on assigned services (e.g., software installs, version upgrades, security updates, backup and recovery). -Provides health and performance reporting and takes appropriate actions based on trends in data. -May independently perform provisioning to support infrastructure, applications, and services. -May perform standard and non-standard decommissioning (e.g., shutting down servers, removing data from databases) to remove objects that are no longer needed. Automation: -Identifies opportunities for automation and assesses potential benefits. -Develops automation tools or scripts to provide solutions, gather metrics, monitor, analyze, mitigate, or remediate issues/defects within infrastructures. -Independently conducts testing to ensure automation performs the task correctly and produces expected results. Technical Communication and Guidance: -Communicates the scale, capacity, security, performance attributes, and requirements of services and technology within and sometimes beyond immediate team. -Identifies and explains the potential impact of infrastructure, feature, and tool changes, considering their impact on team operations. Troubleshooting and Resolution: -Provides operational support for technology, escalating incidents and other standard and non-standard issues arising within Oracle services. -Participates in on-call shifts to address issues. -Resolves technical issues spanning various services, investigating and debugging products in order to reach SLOs (service level objectives). -Documents incidents and performs root cause analyses according to standard reporting methods. -Independently per",
+      "pageText": "Skip to main content. View More Jobs Senior Site Reliability Engineer United States TRENDING Job Identification 350874 Job Category Product and Research Role Individual Contributor Job Type Regular Employee Does this position require a security clearance? No Years 3 to 5+ years Additional Info Visa / work permit sponsorship is not available for this position Applicants are required to read, write, and speak the following languages English Job Description Building off our Cloud momentum, Oracle has formed a new organization - Health Data Intelligence Platform. This team will focus on product development and product strategy for Oracle Health, while building out a complete platform supporting modernized, automated healthcare. This is a net new line of business, constructed with an entrepreneurial spirit that promotes an upbeat and creative environment. We are unencumbered and will need your contribution to make it a special engineering center with the focus on excellence. Health Data Intelligence Platform has a rare opportunity to play a critical role in how Oracle Health products impact and redefine the healthcare industry by redefining how healthcare and technology intersect. You will have the opportunity to: · Reach billions of people with our products & services · Create technology in which truly impacts the world · Ability to have immediate impact on developing technology · Unlimited growth potential with inspiring work · Work with the best minds in the industry · Enjoy working in an open, diverse, and productive environment What You'll Do Service Ownership –You will be part of the SRE team, whose mission is the shared full stack ownership of a collection of services and/or technology areas, with our Development partners. Ownership Scope – As an SRE, you will understand the end-to-end configuration, technical dependencies, and overall behavioral characteristics of the production services you own. In partnership with your Development partners, you will have the responsibility to ensure that services are designed and delivered to be critical with focus on security, resiliency, scale, and performance. SREs are the ultimate authority and are accountable for the end-to-end performance and operability of the services they own. Service Design – As the Oracle Cloud evolves; you will partner with development teams in defining and implementing improvements in service architecture, both current and future. As an SRE, you will be a guide at articulating technical characteristics of your services and the dependencies between services, and guide Development teams to engineer and add premier capabilities to the Oracle Cloud service portfolio. As an SRE, you will support federal project submission process and security compliance for new platforms and system resources. Operations Engineering – You will understand and be able to communicate the scale, capacity, security, performance attributes and requirements of the services you own. You are a domain guide, able to understand and communicate every characteristic of your service stack, such as: o degradation and behavior under load of the services and their dependencies o end-to-end tuning needs, optimizing resource utilization, as load patterns fluctuate o Instrumentation and metrics that clearly describe the service behaviors o scaling requirements and patterns o resiliency and recoverability, ensuring that backup / restore and disaster recovery capabilities are implemented, tested and maintained o Security operations and vulnerability remediation, verifying vulnerabilities are patched or remediated while conforming to corporate and federal security standards and processes Automation – You will have a clear understanding of automation and orchestration principles, and will be eager to automate, wherever and whenever the possibility arises, while simultaneously eliminating technical debt. Automation must be part of your DNA. · Prevention - Once you have authoritatively resolved an issue, you will immediately work on how to more quickly resolve the problem next time, with the goal to eventually prevent the problem happening ever again · Technical Experts - As service owner, you are the ultimate partner concern point for complex or critical issues that have not yet been documented as SOPs for Level1 staff. You will usually get called in during major incidents as an SME, when the source of a problem is unclear. You will have the deep understanding of service topology and their dependencies required to solve issues and define mitigations. · Broad Interests - SREs are a rare mix of sysadmins and development Engineers, and as such have the ability to understand and explain the affect of product architecture decisions on the ability to run as distributed systems. They are driven by professional curiosity and a desire to a develop deep understanding of the their services and the technologies they depend upon. · Represent SRE - Proactive, self-motivated, customer-focused, organized, and a good communicator. SRE can be expected to represent Cloud products and engineering in critical forums. Responsibilities Key Responsibilities Minimum 4 years relevant experience. BS or MS degree in CS or equivalent domain specific experience to functional area. Technical Proficiencies Kubernetes, Linux, Github, CI/CD, Configuration As Code, Cloud Capacity Ingestion and Management: -Takes proactive steps to design and architect infrastructure and/or service according to terms for reliability and functionality. -Forecasts demands for infrastructure and responds to capacity needs, ensuring systems have sufficient resources to handle current and future workloads. -Collaborates with the software development team to develop infrastructures and features that are reliable and scalable according to deployment requirements. -Independently identifies opportunities for and drives prototyping (e.g., testing new applications or infrastructures, assisting in onboarding). Incident and Service Lifecycle Management: -Performs data collection, triage, technical analysis, and redirection to maintain and optimize operations and infrastructure reliability. -Independently monitors services, maintains up-to-date knowledge of their performance, and documents their condition. -Leverages comprehensive knowledge to perform incident response, root cause analyses, and/or maintenance on assigned services (e.g., software installs, version upgrades, security updates, backup and recovery). -Provides health and performance reporting and takes appropriate actions based on trends in data. -May independently perform provisioning to support infrastructure, applications, and services. -May perform standard and non-standard decommissioning (e.g., shutting down servers, removing data from databases) to remove objects that are no longer needed. Automation: -Identifies opportunities for automation and assesses potential benefits. -Develops automation tools or scripts to provide solutions, gather metrics, monitor, analyze, mitigate, or remediate issues/defects within infrastructures. -Independently conducts testing to ensure automation performs the task correctly and produces expected results. Technical Communication and Guidance: -Communicates the scale, capacity, security, performance attributes, and requirements of services and technology within and sometimes beyond immediate team. -Identifies and explains the potential impact of infrastructure, feature, and tool changes, considering their impact on team operations. Troubleshooting and Resolution: -Provides operational support for technology, escalating incidents and other standard and non-standard issues arising within Oracle services. -Participates in on-call shifts to address issues. -Resolves technical issues spanning various services, investigating and debugging products in order to reach SLOs (service level objectives). -Documents incidents and performs root cause analyses according to standard reporting methods. -Independ",
       "outcome": "live",
       "evidence": "title \"Senior Site Reliability Engineer\" shown on the page"
     }
@@ -220,7 +217,7 @@
       "id": "board-burnsmcd-it",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
-      "checkedAt": "2026-12-28T10:02:48.217Z",
+      "checkedAt": "2026-12-29T09:49:32.056Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/information-technology/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Jobs | Burns & McDonnell",
@@ -300,8 +297,8 @@
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 21,
+        "runs": 22,
+        "listedRuns": 22,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-24",
@@ -312,7 +309,7 @@
       "id": "board-burnsmcd-programming",
       "company": "Burns & McDonnell",
       "url": "https://burnsmcd.jobs/job-function/programming/jobs/",
-      "checkedAt": "2026-12-28T10:02:53.862Z",
+      "checkedAt": "2026-12-29T09:49:44.250Z",
       "finalUrl": "https://burnsmcd.jobs/job-function/programming/jobs/",
       "httpStatus": 200,
       "pageTitle": "Programming Jobs | Burns & McDonnell",
@@ -352,8 +349,8 @@
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 21,
+        "runs": 22,
+        "listedRuns": 22,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-18",
@@ -364,7 +361,7 @@
       "id": "board-hntb-it",
       "company": "HNTB",
       "url": "https://hntb.jobs/job-category/information-technology-group/jobs/",
-      "checkedAt": "2026-12-28T10:02:59.144Z",
+      "checkedAt": "2026-12-29T09:49:49.351Z",
       "finalUrl": "https://hntb.jobs/job-category/information-technology-group/jobs/",
       "httpStatus": 200,
       "pageTitle": "Information Technology Group Jobs | HNTB",
@@ -379,19 +376,20 @@
         "https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/login"
       ],
       "stats": {
-        "runs": 21,
+        "runs": 22,
         "listedRuns": 15,
         "newThisRun": 0,
         "new30d": 1,
         "lastNewAt": "2026-12-15",
-        "resting": false
+        "resting": true,
+        "restedThisRun": "7 runs in a row without a job list"
       }
     },
     {
       "id": "board-oracle-sre",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
-      "checkedAt": "2026-12-28T10:03:18.996Z",
+      "checkedAt": "2026-12-29T09:50:08.990Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=site%20reliability&location=United%20States&locationId=300000000149325",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -417,7 +415,7 @@
         {
           "title": "Principal Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/355321/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Principal Site Reliability Engineer United States The Millennium Platform Site Reliability Engineer will improve the security, reliability, and performance of Oracle Health’s Millennium platform. The "
+          "text": "Principal Site Reliability Engineer United States TRENDING The Millennium Platform Site Reliability Engineer will improve the security, reliability, and performance of Oracle Health’s Millennium platf"
         },
         {
           "title": "Senior Site Reliability Engineer",
@@ -431,11 +429,6 @@
         },
         {
           "title": "Principal Site Reliability Engineer",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/353852/?keyword=site+reliability&location=United+States&locationId=300000000149325",
-          "text": "Principal Site Reliability Engineer United States The Millennium Platform Site Reliability Engineer will improve the security, reliability, and performance of Oracle Health’s Millennium platform. The "
-        },
-        {
-          "title": "Principal Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/340128/?keyword=site+reliability&location=United+States&locationId=300000000149325",
           "text": "Principal Site Reliability Engineer Nashville, TN, United States Oracle is seeking an experienced, hands-on Principal Site Reliability Engineer to lead the design, reliability, security, and operation"
         },
@@ -443,6 +436,11 @@
           "title": "Principal Site Reliability Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/353619/?keyword=site+reliability&location=United+States&locationId=300000000149325",
           "text": "Principal Site Reliability Engineer Nashville, TN, United States and 1 more Oracle is seeking an experienced, hands-on Principal Site Reliability Engineer to lead the design, reliability, security, an"
+        },
+        {
+          "title": "Principal Site Reliability Engineer",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/353852/?keyword=site+reliability&location=United+States&locationId=300000000149325",
+          "text": "Principal Site Reliability Engineer United States The Millennium Platform Site Reliability Engineer will improve the security, reliability, and performance of Oracle Health’s Millennium platform. The "
         },
         {
           "title": "Principal Site Reliability Engineer",
@@ -471,8 +469,8 @@
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 21,
+        "runs": 22,
+        "listedRuns": 22,
         "newThisRun": 0,
         "new30d": 12,
         "lastNewAt": "2026-12-24",
@@ -483,7 +481,7 @@
       "id": "board-oracle-em",
       "company": "Oracle (incl. Oracle Health, Kansas City)",
       "url": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
-      "checkedAt": "2026-12-28T10:03:27.424Z",
+      "checkedAt": "2026-12-29T09:50:17.349Z",
       "finalUrl": "https://careers.oracle.com/en/sites/jobsearch/jobs?keyword=software%20development%20manager&location=Kansas%20City%2C%20MO%2C%20United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Oracle Careers",
@@ -495,11 +493,6 @@
           "title": "Senior Support Engineer",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/354431/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
           "text": "Senior Support Engineer Kansas City, MO, United States and 1 more Looking for Senior Support Engineer ready for a new challenge in a fast-paced environment focused on enhancing and supporting Oracle C"
-        },
-        {
-          "title": "Support Engineer - Oracle Health",
-          "url": "https://careers.oracle.com/en/sites/jobsearch/job/349004/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
-          "text": "Support Engineer - Oracle Health Kansas City, MO, United States and 2 more TRENDING As a Support Engineer I, your role involves investigating and resolving front-end and back-end application issues th"
         },
         {
           "title": "Senior Systems Engineer, Oracle Health",
@@ -560,11 +553,16 @@
           "title": "Senior Customer Service Specialist",
           "url": "https://careers.oracle.com/en/sites/jobsearch/job/354401/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
           "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
+        },
+        {
+          "title": "Senior Customer Service Specialist",
+          "url": "https://careers.oracle.com/en/sites/jobsearch/job/354398/?keyword=software+development+manager&location=Kansas+City%252C+MO%252C+United+States",
+          "text": "Senior Customer Service Specialist Kansas City, MO, United States and 1 more As a Senior Customer Service Specialist in Oracle Health Support, you’ll provide frontline customer service and technical s"
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 20,
+        "runs": 22,
+        "listedRuns": 21,
         "newThisRun": 0,
         "new30d": 23,
         "lastNewAt": "2026-12-25",
@@ -575,13 +573,13 @@
       "id": "board-dell-sre",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-28T10:03:35.800Z",
+      "checkedAt": "2026-12-29T09:50:33.817Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
       "outcome": "listed",
-      "evidence": "22 job links listed (see \"jobs\")",
-      "count": 22,
+      "evidence": "21 job links listed (see \"jobs\")",
+      "count": 21,
       "jobs": [
         {
           "title": "Principal Engineer, Field Service",
@@ -659,11 +657,6 @@
           "text": "Hardware Principal Systems Lead Engineer Austin, TX, United States and 1 more"
         },
         {
-          "title": "Advisor, Services Project/Program Management",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303106/?keyword=site+reliability&location=United+States",
-          "text": "Advisor, Services Project/Program Management TX, United States"
-        },
-        {
           "title": "S8 - C Zone Advisory AI Data Specialist (FDE Unit)",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301245/?keyword=site+reliability&location=United+States",
           "text": "S8 - C Zone Advisory AI Data Specialist (FDE Unit) NJ, United States"
@@ -695,8 +688,8 @@
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 21,
+        "runs": 22,
+        "listedRuns": 22,
         "newThisRun": 0,
         "new30d": 15,
         "lastNewAt": "2026-12-28",
@@ -707,7 +700,7 @@
       "id": "board-dell-em",
       "company": "Dell Technologies",
       "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
-      "checkedAt": "2026-12-28T10:03:43.382Z",
+      "checkedAt": "2026-12-29T09:50:41.724Z",
       "finalUrl": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/jobs?keyword=engineering%20manager&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - Dell Careers",
@@ -751,11 +744,6 @@
           "text": "Factory Support, Hardware Principal Engineer El Paso, TX, United States"
         },
         {
-          "title": "Principal Software Engineers, Platform",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303339/?keyword=engineering+manager&location=United+States",
-          "text": "Principal Software Engineers, Platform Santa Clara, CA, United States"
-        },
-        {
           "title": "Senior Hardware Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/302208/?keyword=engineering+manager&location=United+States",
           "text": "Senior Hardware Engineer El Paso, TX, United States"
@@ -771,14 +759,14 @@
           "text": "Senior Electrical Engineer Round Rock, TX, United States and 2 more"
         },
         {
+          "title": "Principal Software Engineers, Platform",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303339/?keyword=engineering+manager&location=United+States",
+          "text": "Principal Software Engineers, Platform Santa Clara, CA, United States"
+        },
+        {
           "title": "Software Principal Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/299386/?keyword=engineering+manager&location=United+States",
           "text": "Software Principal Engineer Round Rock, TX, United States and 1 more"
-        },
-        {
-          "title": "AI Engineer",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303396/?keyword=engineering+manager&location=United+States",
-          "text": "AI Engineer Round Rock, TX, United States"
         },
         {
           "title": "Mechanical Principal Engineer",
@@ -786,9 +774,9 @@
           "text": "Mechanical Principal Engineer Santa Clara, CA, United States"
         },
         {
-          "title": "Software Principal Engineers / Technical Staff, Networking",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303302/?keyword=engineering+manager&location=United+States",
-          "text": "Software Principal Engineers / Technical Staff, Networking Santa Clara, CA, United States"
+          "title": "AI Engineer",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303396/?keyword=engineering+manager&location=United+States",
+          "text": "AI Engineer Round Rock, TX, United States"
         },
         {
           "title": "Principal Electrical Engineer",
@@ -826,6 +814,16 @@
           "text": "Senior Principal Systems Development Engineer TX, United States"
         },
         {
+          "title": "Consultant, Strategic Business Development",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301904/?keyword=engineering+manager&location=United+States",
+          "text": "Consultant, Strategic Business Development TX, United States"
+        },
+        {
+          "title": "Software Principal Engineers / Technical Staff, Networking",
+          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/303302/?keyword=engineering+manager&location=United+States",
+          "text": "Software Principal Engineers / Technical Staff, Networking Santa Clara, CA, United States"
+        },
+        {
           "title": "Customer Interface - Senior Principal Hardware Engineer",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301609/?keyword=engineering+manager&location=United+States",
           "text": "Customer Interface - Senior Principal Hardware Engineer Austin, TX, United States"
@@ -834,19 +832,14 @@
           "title": "Technical Marketing Engineer – Rack-Scale Infrastructure & Customer Demonstrations",
           "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301366/?keyword=engineering+manager&location=United+States",
           "text": "Technical Marketing Engineer – Rack-Scale Infrastructure & Customer Demonstrations Round Rock, TX, United States"
-        },
-        {
-          "title": "Customer Engineer - Principal Hardware Engineer",
-          "url": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/en/sites/careers/job/301662/?keyword=engineering+manager&location=United+States",
-          "text": "Customer Engineer - Principal Hardware Engineer Austin, TX, United States"
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 21,
-        "newThisRun": 0,
-        "new30d": 30,
-        "lastNewAt": "2026-12-23",
+        "runs": 22,
+        "listedRuns": 22,
+        "newThisRun": 1,
+        "new30d": 31,
+        "lastNewAt": "2026-12-29",
         "resting": false
       }
     },
@@ -854,7 +847,7 @@
       "id": "board-dtcc-sre",
       "company": "DTCC",
       "url": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
-      "checkedAt": "2026-12-28T10:03:50.880Z",
+      "checkedAt": "2026-12-29T09:50:49.643Z",
       "finalUrl": "https://ebxr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs?keyword=site%20reliability&location=United%20States",
       "httpStatus": 200,
       "pageTitle": "Search Jobs - DTCC Candidate Experience Site Careers",
@@ -949,8 +942,8 @@
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 21,
+        "runs": 22,
+        "listedRuns": 22,
         "newThisRun": 0,
         "new30d": 4,
         "lastNewAt": "2026-12-23",
@@ -961,13 +954,13 @@
       "id": "board-archer",
       "company": "Archer (GRC software, formerly RSA Archer)",
       "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
-      "checkedAt": "2026-12-28T10:03:58.615Z",
+      "checkedAt": "2026-12-29T09:50:57.700Z",
       "finalUrl": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/?q=&o=postedDateDesc",
       "httpStatus": 200,
       "pageTitle": "My Job Search",
       "outcome": "listed",
-      "evidence": "12 job links listed (see \"jobs\")",
-      "count": 12,
+      "evidence": "11 job links listed (see \"jobs\")",
+      "count": 11,
       "jobs": [
         {
           "title": "IT Business Application Analyst",
@@ -1015,11 +1008,6 @@
           "titleFrom": "page JSON"
         },
         {
-          "title": "Sales Development Representative",
-          "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=caa9fcf6-7bcc-4338-ab55-0c52c601a6f3",
-          "titleFrom": "page JSON"
-        },
-        {
           "title": "Channel Partner Manager",
           "url": "https://gusea1p01.rec.pro.ukg.net/ARC1037ARCHT/JobBoard/7b869dcd-0d1e-4fe4-be7d-df83dc5a593a/OpportunityDetail?opportunityId=d84f4231-ace7-45bc-b381-5d5aabc95b9c",
           "titleFrom": "page JSON"
@@ -1031,8 +1019,8 @@
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 18,
+        "runs": 22,
+        "listedRuns": 19,
         "newThisRun": 0,
         "new30d": 2,
         "lastNewAt": "2026-12-23",
@@ -1043,404 +1031,385 @@
       "id": "board-abnormal",
       "company": "Abnormal AI (formerly Abnormal Security)",
       "url": "https://abnormal.ai/careers/open-roles",
-      "checkedAt": "2026-12-28T10:04:06.032Z",
+      "checkedAt": "2026-12-29T09:51:06.015Z",
       "finalUrl": "https://abnormal.ai/careers/open-roles",
       "httpStatus": 200,
       "pageTitle": "Open Roles | Abnormal AI",
       "outcome": "listed",
-      "evidence": "75 job links listed (see \"jobs\")",
-      "count": 75,
+      "evidence": "79 job links listed (see \"jobs\")",
+      "count": 79,
       "jobs": [
         {
-          "title": "Customer Success Manager, Enterprise - Northeast",
-          "url": "https://abnormal.ai/careers/jobs/9a8dfd49-0122-4a60-b21b-07092bdae4e5",
-          "text": "Customer Success Manager, Enterprise - Northeast CUSTOMER SUCCESS USA REMOTE →"
+          "title": "Customer Success Manager, Enterprise (Florida)Customer SuccessUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/09ebf898-5ec4-4d22-9bff-1531b75ac481"
         },
         {
-          "title": "Customer Success Manager, Enterprise (Florida)",
-          "url": "https://abnormal.ai/careers/jobs/09ebf898-5ec4-4d22-9bff-1531b75ac481",
-          "text": "Customer Success Manager, Enterprise (Florida) CUSTOMER SUCCESS USA REMOTE →"
+          "title": "Customer Success Manager, Enterprise (Missouri Valley)Customer SuccessUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/afa35a6c-1d6e-4dc2-87bc-432a7f89f475"
         },
         {
-          "title": "Customer Success Manager, Enterprise (Missouri Valley)",
-          "url": "https://abnormal.ai/careers/jobs/afa35a6c-1d6e-4dc2-87bc-432a7f89f475",
-          "text": "Customer Success Manager, Enterprise (Missouri Valley) CUSTOMER SUCCESS USA REMOTE →"
+          "title": "Customer Success Manager, Enterprise (Northwest)Customer SuccessUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/9a8dfd49-0122-4a60-b21b-07092bdae4e5"
         },
         {
-          "title": "Director, Customer Success, Public Sector",
-          "url": "https://abnormal.ai/careers/jobs/298ceda0-9cc4-4fd9-871e-0994e298f32b",
-          "text": "Director, Customer Success, Public Sector CUSTOMER SUCCESS USA REMOTE →"
+          "title": "Director, Customer Success, Public SectorCustomer SuccessUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/298ceda0-9cc4-4fd9-871e-0994e298f32b"
         },
         {
-          "title": "Renewals Manager",
-          "url": "https://abnormal.ai/careers/jobs/a1cad227-ad6e-4cd4-b993-50f6f32b27bf",
-          "text": "Renewals Manager CUSTOMER SUCCESS USA REMOTE →"
+          "title": "Renewals ManagerCustomer SuccessUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/a1cad227-ad6e-4cd4-b993-50f6f32b27bf"
         },
         {
-          "title": "Renewals Manager, Public Sector",
-          "url": "https://abnormal.ai/careers/jobs/ed8ab392-5280-4c03-956e-65c92b232722",
-          "text": "Renewals Manager, Public Sector CUSTOMER SUCCESS USA REMOTE →"
+          "title": "Renewals Manager, Public SectorCustomer SuccessUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/ed8ab392-5280-4c03-956e-65c92b232722"
         },
         {
-          "title": "Sr. Customer Success Manager",
-          "url": "https://abnormal.ai/careers/jobs/3003449c-a02f-4eb6-890e-5129474469ad",
-          "text": "Sr. Customer Success Manager CUSTOMER SUCCESS USA REMOTE →"
+          "title": "Sr. Customer Success ManagerCustomer SuccessUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/3003449c-a02f-4eb6-890e-5129474469ad"
         },
         {
-          "title": "L1 Technical Support Engineer, (Spanish Speaking)",
-          "url": "https://abnormal.ai/careers/jobs/003f9587-43b8-44c8-945d-d21f2bdc5a6a",
-          "text": "L1 Technical Support Engineer, (Spanish Speaking) CUSTOMER SUPPORT USA REMOTE →"
+          "title": "L1 Technical Support Engineer, (Spanish Speaking)Customer SupportUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/003f9587-43b8-44c8-945d-d21f2bdc5a6a"
         },
         {
-          "title": "Technical Support Engineer",
-          "url": "https://abnormal.ai/careers/jobs/1aa7ebb3-61de-4709-b45f-3ba104e4c6c3",
-          "text": "Technical Support Engineer CUSTOMER SUPPORT INDIA REMOTE →"
+          "title": "Technical Support EngineerCustomer SupportIndiaRemote→",
+          "url": "https://abnormal.ai/careers/jobs/1aa7ebb3-61de-4709-b45f-3ba104e4c6c3"
         },
         {
-          "title": "Analytics Engineer II",
-          "url": "https://abnormal.ai/careers/jobs/b92350ad-8d79-498e-ac75-733b35e9b1b6",
-          "text": "Analytics Engineer II ENGINEERING INDIA HYBRID →"
+          "title": "Analytics Engineer IIEngineeringIndiaHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/b92350ad-8d79-498e-ac75-733b35e9b1b6"
         },
         {
-          "title": "Director, Enterprise Sales",
-          "url": "https://abnormal.ai/careers/jobs/c77ad66a-0dbb-4737-ace4-d858ad251bd6",
-          "text": "Director, Enterprise Sales ENGINEERING SWEDEN REMOTE →"
+          "title": "Director, Enterprise SalesEngineeringSwedenRemote→",
+          "url": "https://abnormal.ai/careers/jobs/c77ad66a-0dbb-4737-ace4-d858ad251bd6"
         },
         {
-          "title": "Senior Software Engineer - Backend (Inbound Email Security)",
-          "url": "https://abnormal.ai/careers/jobs/f12aa0c1-d02c-4c23-bac2-738f27562e28",
-          "text": "Senior Software Engineer - Backend (Inbound Email Security) ENGINEERING BENGALURU, INDIA - HYBRID HYBRID →"
+          "title": "Senior Software Engineer - Backend (Inbound Email Security)EngineeringBengaluru, India - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/f12aa0c1-d02c-4c23-bac2-738f27562e28"
         },
         {
-          "title": "Senior Software Engineer - Backend (ISPM)",
-          "url": "https://abnormal.ai/careers/jobs/7cde31c3-bd21-4cdb-82c3-d39fc8e8ef9a",
-          "text": "Senior Software Engineer - Backend (ISPM) ENGINEERING BENGALURU, INDIA - HYBRID HYBRID →"
+          "title": "Senior Software Engineer - Backend (ISPM)EngineeringBengaluru, India - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/7cde31c3-bd21-4cdb-82c3-d39fc8e8ef9a"
         },
         {
-          "title": "Senior Software Engineer - Behavioral Security Products",
-          "url": "https://abnormal.ai/careers/jobs/a398abc9-0072-4080-812f-db9c2092ad32",
-          "text": "Senior Software Engineer - Behavioral Security Products ENGINEERING UNITED KINGDOM REMOTE →"
+          "title": "Senior Software Engineer - Behavioral Security ProductsEngineeringUnited KingdomRemote→",
+          "url": "https://abnormal.ai/careers/jobs/a398abc9-0072-4080-812f-db9c2092ad32"
         },
         {
-          "title": "Senior Software Engineer - Full Stack - Portal Platform",
-          "url": "https://abnormal.ai/careers/jobs/90821c61-131f-4767-9345-11b7847953e1",
-          "text": "Senior Software Engineer - Full Stack - Portal Platform ENGINEERING UNITED KINGDOM REMOTE →"
+          "title": "Senior Software Engineer - Full Stack - Portal PlatformEngineeringUnited KingdomRemote→",
+          "url": "https://abnormal.ai/careers/jobs/90821c61-131f-4767-9345-11b7847953e1"
         },
         {
-          "title": "Senior Software Engineer - Insider Risk",
-          "url": "https://abnormal.ai/careers/jobs/002e4274-6e91-44bf-bc59-afe22a17b971",
-          "text": "Senior Software Engineer - Insider Risk ENGINEERING BAY AREA, CA - HYBRID HYBRID →"
+          "title": "Senior Software Engineer - Insider RiskEngineeringBay Area, CA - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/002e4274-6e91-44bf-bc59-afe22a17b971"
         },
         {
-          "title": "Senior Software Engineer - Multi-Product Platform",
-          "url": "https://abnormal.ai/careers/jobs/b7d4b024-df4b-4a9d-9e0b-d2ed458b8cbb",
-          "text": "Senior Software Engineer - Multi-Product Platform ENGINEERING BENGALURU, INDIA - HYBRID HYBRID →"
+          "title": "Senior Software Engineer - Multi-Product PlatformEngineeringBengaluru, India - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/b7d4b024-df4b-4a9d-9e0b-d2ed458b8cbb"
         },
         {
-          "title": "Software Engineer - Backend - Behavioral Security Products",
-          "url": "https://abnormal.ai/careers/jobs/a412844b-f0c5-4ef9-98bc-8e8414da99c2",
-          "text": "Software Engineer - Backend - Behavioral Security Products ENGINEERING UNITED KINGDOM REMOTE →"
+          "title": "Software Engineer - Backend - Behavioral Security ProductsEngineeringUnited KingdomRemote→",
+          "url": "https://abnormal.ai/careers/jobs/a412844b-f0c5-4ef9-98bc-8e8414da99c2"
         },
         {
-          "title": "Software Engineer 1",
-          "url": "https://abnormal.ai/careers/jobs/85e6838f-44a9-4cce-b55f-9728eab51469",
-          "text": "Software Engineer 1 ENGINEERING BENGALURU, INDIA - HYBRID HYBRID →"
+          "title": "Software Engineer 1EngineeringBengaluru, India - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/85e6838f-44a9-4cce-b55f-9728eab51469"
         },
         {
-          "title": "Software Engineer 2 - Development Infrastructure",
-          "url": "https://abnormal.ai/careers/jobs/3028f557-6064-4796-9964-c93be403d2d4",
-          "text": "Software Engineer 2 - Development Infrastructure ENGINEERING USA REMOTE →"
+          "title": "Software Engineer 2 - Development Infrastructure EngineeringUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/3028f557-6064-4796-9964-c93be403d2d4"
         },
         {
-          "title": "Software Engineer II - Product Data Gateway",
-          "url": "https://abnormal.ai/careers/jobs/a536859e-26f9-4284-9967-1b58497ea543",
-          "text": "Software Engineer II - Product Data Gateway ENGINEERING BENGALURU, INDIA - HYBRID HYBRID →"
+          "title": "Software Engineer I - BackendEngineeringSingaporeRemote→",
+          "url": "https://abnormal.ai/careers/jobs/cc2d1216-dd9f-418b-83a7-1233b35c6d37"
         },
         {
-          "title": "Software Engineer II, Attack Detection",
-          "url": "https://abnormal.ai/careers/jobs/8338ecba-e2ed-4929-bafd-a5b425960be0",
-          "text": "Software Engineer II, Attack Detection ENGINEERING USA REMOTE →"
+          "title": "Software Engineer II - Product Data GatewayEngineeringBengaluru, India - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/a536859e-26f9-4284-9967-1b58497ea543"
         },
         {
-          "title": "Staff Software Engineer - MPP Growth",
-          "url": "https://abnormal.ai/careers/jobs/452ba815-57b6-4221-853a-f12909684075",
-          "text": "Staff Software Engineer - MPP Growth ENGINEERING BENGALURU, INDIA - HYBRID HYBRID →"
+          "title": "Software Engineer II, Attack DetectionEngineeringUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/8338ecba-e2ed-4929-bafd-a5b425960be0"
         },
         {
-          "title": "Tech Lead Manager - Product Engineering (Identity Security)",
-          "url": "https://abnormal.ai/careers/jobs/09b14914-cd3a-48f0-9ad5-1d82f381a2d6",
-          "text": "Tech Lead Manager - Product Engineering (Identity Security) ENGINEERING BAY AREA, CA - HYBRID HYBRID →"
+          "title": "Staff Software Engineer - MPP GrowthEngineeringBengaluru, India - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/452ba815-57b6-4221-853a-f12909684075"
         },
         {
-          "title": "Sr. Financial Analyst, Pigment",
-          "url": "https://abnormal.ai/careers/jobs/d0a039db-c919-4e53-9dad-c2bd9d5ed7d7",
-          "text": "Sr. Financial Analyst, Pigment FINANCE USA REMOTE →"
+          "title": "Tech Lead Manager - Product Engineering (Identity Security)EngineeringBay Area, CA - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/09b14914-cd3a-48f0-9ad5-1d82f381a2d6"
         },
         {
-          "title": "Sr. Manager, Sales Compensation & Commissions",
-          "url": "https://abnormal.ai/careers/jobs/9ac60b48-7394-4477-b27e-9d79dc2bbc53",
-          "text": "Sr. Manager, Sales Compensation & Commissions FINANCE USA REMOTE →"
+          "title": "Sr. Financial Analyst, PigmentFinanceUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/d0a039db-c919-4e53-9dad-c2bd9d5ed7d7"
         },
         {
-          "title": "Channel Enablement Manager",
-          "url": "https://abnormal.ai/careers/jobs/87d7b6cc-5bfb-4b8b-be92-08dc29be0d06",
-          "text": "Channel Enablement Manager GTM OPERATIONS USA REMOTE →"
+          "title": "Sr. Manager, Sales Compensation & CommissionsFinanceUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/9ac60b48-7394-4477-b27e-9d79dc2bbc53"
         },
         {
-          "title": "Senior Director, Global Enablement",
-          "url": "https://abnormal.ai/careers/jobs/36e75a18-1d73-495a-a2a6-0f8a33448bf6",
-          "text": "Senior Director, Global Enablement GTM OPERATIONS USA REMOTE →"
+          "title": "Channel Enablement ManagerGTM OperationsUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/87d7b6cc-5bfb-4b8b-be92-08dc29be0d06"
         },
         {
-          "title": "Creative Director",
-          "url": "https://abnormal.ai/careers/jobs/4d4c4f9e-0810-455b-946e-be79b301d686",
-          "text": "Creative Director MARKETING USA REMOTE →"
+          "title": "Senior Director, Global EnablementGTM OperationsUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/36e75a18-1d73-495a-a2a6-0f8a33448bf6"
         },
         {
-          "title": "Integrated Marketing Manager, Global Programs",
-          "url": "https://abnormal.ai/careers/jobs/424f64f9-62c4-4195-8c1a-cf8267062b3f",
-          "text": "Integrated Marketing Manager, Global Programs MARKETING USA REMOTE →"
+          "title": "Creative DirectorMarketingUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/4d4c4f9e-0810-455b-946e-be79b301d686"
         },
         {
-          "title": "Revenue Marketing Manager - TOLA/Missouri Valley",
-          "url": "https://abnormal.ai/careers/jobs/91ebf245-e4d1-450a-af73-0baf16920220",
-          "text": "Revenue Marketing Manager - TOLA/Missouri Valley MARKETING USA REMOTE →"
+          "title": "Integrated Marketing Manager, Global ProgramsMarketingUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/424f64f9-62c4-4195-8c1a-cf8267062b3f"
         },
         {
-          "title": "Senior Manager, Revenue Marketing (PubSec)",
-          "url": "https://abnormal.ai/careers/jobs/77f06ac4-823e-48b6-b03c-9fede995e05c",
-          "text": "Senior Manager, Revenue Marketing (PubSec) MARKETING USA REMOTE →"
+          "title": "Revenue Marketing Manager - TOLA/Missouri Valley MarketingUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/91ebf245-e4d1-450a-af73-0baf16920220"
         },
         {
-          "title": "Senior Product Marketing Manager - AI Security",
-          "url": "https://abnormal.ai/careers/jobs/3b0f4a77-7275-4165-a36d-6a9639ce2455",
-          "text": "Senior Product Marketing Manager - AI Security MARKETING USA REMOTE →"
+          "title": "Senior Product Marketing Manager - AI SecurityMarketingUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/3b0f4a77-7275-4165-a36d-6a9639ce2455"
         },
         {
-          "title": "Senior Technical Marketing Manager",
-          "url": "https://abnormal.ai/careers/jobs/a40decbc-dfff-4a89-8fd4-cbdab22de134",
-          "text": "Senior Technical Marketing Manager MARKETING USA REMOTE →"
+          "title": "Senior Technical Marketing ManagerMarketingUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/a40decbc-dfff-4a89-8fd4-cbdab22de134"
         },
         {
-          "title": "Sr. Product Marketing Manager - AI Detection and Response",
-          "url": "https://abnormal.ai/careers/jobs/026bc796-fad5-40e2-9986-b8ec43d8d2ed",
-          "text": "Sr. Product Marketing Manager - AI Detection and Response MARKETING USA REMOTE →"
+          "title": "Sr. Product Marketing Manager - AI Detection and ResponseMarketingUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/026bc796-fad5-40e2-9986-b8ec43d8d2ed"
         },
         {
-          "title": "People Program Manager",
-          "url": "https://abnormal.ai/careers/jobs/ac5b9b01-431c-43d8-8b8d-16c8720a3261",
-          "text": "People Program Manager PEOPLE USA REMOTE →"
+          "title": "People Program ManagerPeopleUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/ac5b9b01-431c-43d8-8b8d-16c8720a3261"
         },
         {
-          "title": "Talent Acquisition Partner",
-          "url": "https://abnormal.ai/careers/jobs/ba8f6324-5655-4bb0-a7af-15ee839806c3",
-          "text": "Talent Acquisition Partner PEOPLE UNITED KINGDOM REMOTE →"
+          "title": "Talent Acquisition PartnerPeopleUnited KingdomRemote→",
+          "url": "https://abnormal.ai/careers/jobs/ba8f6324-5655-4bb0-a7af-15ee839806c3"
         },
         {
-          "title": "Product Manager I - AI Security",
-          "url": "https://abnormal.ai/careers/jobs/3ecc29ef-083a-4ccf-b897-c39471d9b1e1",
-          "text": "Product Manager I - AI Security PRODUCT & DESIGN BAY AREA, CA - HYBRID REMOTE →"
+          "title": "Product Manager I - AI SecurityProduct & DesignBay Area, CA - HybridHybrid→",
+          "url": "https://abnormal.ai/careers/jobs/3ecc29ef-083a-4ccf-b897-c39471d9b1e1"
         },
         {
-          "title": "Senior Product Manager - Cloud Email Security",
-          "url": "https://abnormal.ai/careers/jobs/365e5443-80f1-4261-8dd5-eaab8f6a1370",
-          "text": "Senior Product Manager - Cloud Email Security PRODUCT & DESIGN USA REMOTE →"
+          "title": "Senior Product Manager - Cloud Email SecurityProduct & DesignUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/365e5443-80f1-4261-8dd5-eaab8f6a1370"
         },
         {
-          "title": "Staff Product Manager, AI Governance & Control",
-          "url": "https://abnormal.ai/careers/jobs/a70dd7ec-f70c-4d11-975b-4f80cda47ca5",
-          "text": "Staff Product Manager, AI Governance & Control PRODUCT & DESIGN USA REMOTE →"
+          "title": "Staff Product Manager, AI Governance & ControlProduct & DesignUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/a70dd7ec-f70c-4d11-975b-4f80cda47ca5"
         },
         {
-          "title": "Director, Professional Services",
-          "url": "https://abnormal.ai/careers/jobs/3a6581a1-a7e7-4851-8ed6-91e8d7997841",
-          "text": "Director, Professional Services PROFESSIONAL SERVICES & DEPLOYMENT USA REMOTE →"
+          "title": "Director, Professional ServicesProfessional Services & DeploymentUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/3a6581a1-a7e7-4851-8ed6-91e8d7997841"
         },
         {
-          "title": "Professional Services Consultant",
-          "url": "https://abnormal.ai/careers/jobs/e8b7ff90-d33f-4d35-b281-e8ca80dfbf29",
-          "text": "Professional Services Consultant PROFESSIONAL SERVICES & DEPLOYMENT USA REMOTE →"
+          "title": "Professional Services ConsultantProfessional Services & DeploymentUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/e8b7ff90-d33f-4d35-b281-e8ca80dfbf29"
         },
         {
-          "title": "AI Security Sales Executive",
-          "url": "https://abnormal.ai/careers/jobs/671947f0-4ce8-473a-b2fd-a5e63d9aed70",
-          "text": "AI Security Sales Executive SALES AUSTRALIA REMOTE →"
+          "title": "AI Security Sales ExecutiveSalesAustraliaRemote→",
+          "url": "https://abnormal.ai/careers/jobs/671947f0-4ce8-473a-b2fd-a5e63d9aed70"
         },
         {
-          "title": "AI Security Sales Executive",
-          "url": "https://abnormal.ai/careers/jobs/6e1b5ea5-2e14-4c3f-aa15-8f511965ff65",
-          "text": "AI Security Sales Executive SALES UNITED KINGDOM REMOTE →"
+          "title": "AI Security Sales ExecutiveSalesUnited KingdomRemote→",
+          "url": "https://abnormal.ai/careers/jobs/6e1b5ea5-2e14-4c3f-aa15-8f511965ff65"
         },
         {
-          "title": "AI Security Sales Executive, North Central",
-          "url": "https://abnormal.ai/careers/jobs/4bece25f-3078-407b-b803-9a4db7a378e2",
-          "text": "AI Security Sales Executive, North Central SALES USA REMOTE →"
+          "title": "AI Security Sales Executive, North CentralSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/4bece25f-3078-407b-b803-9a4db7a378e2"
         },
         {
-          "title": "AI Security Sales Executive, Northeast",
-          "url": "https://abnormal.ai/careers/jobs/1c06ebe3-6146-458e-95f8-56f54e4204f6",
-          "text": "AI Security Sales Executive, Northeast SALES USA REMOTE →"
+          "title": "AI Security Sales Executive, NortheastSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/1c06ebe3-6146-458e-95f8-56f54e4204f6"
         },
         {
-          "title": "AI Security Sales Executive, Public Sector",
-          "url": "https://abnormal.ai/careers/jobs/94723e93-aafa-48de-971e-cac04902acd4",
-          "text": "AI Security Sales Executive, Public Sector SALES USA REMOTE →"
+          "title": "AI Security Sales Executive, Public SectorSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/94723e93-aafa-48de-971e-cac04902acd4"
         },
         {
-          "title": "AI Security Sales Executive, Southeast",
-          "url": "https://abnormal.ai/careers/jobs/bfd4c803-9e1d-480b-934d-691abe588fdf",
-          "text": "AI Security Sales Executive, Southeast SALES USA REMOTE →"
+          "title": "AI Security Sales Executive, SoutheastSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/bfd4c803-9e1d-480b-934d-691abe588fdf"
         },
         {
-          "title": "AI Security Sales Executive, TOLA",
-          "url": "https://abnormal.ai/careers/jobs/4c5988a4-ecc5-46bb-85eb-5cf7a1d9682a",
-          "text": "AI Security Sales Executive, TOLA SALES USA REMOTE →"
+          "title": "AI Security Sales Executive, TOLASalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/4c5988a4-ecc5-46bb-85eb-5cf7a1d9682a"
         },
         {
-          "title": "Area Vice President, South Central",
-          "url": "https://abnormal.ai/careers/jobs/70321294-dde1-401c-bd3f-c14648a70dae",
-          "text": "Area Vice President, South Central SALES USA REMOTE →"
+          "title": "Area Vice President, South CentralSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/70321294-dde1-401c-bd3f-c14648a70dae"
         },
         {
-          "title": "AVP, AI Security Sales",
-          "url": "https://abnormal.ai/careers/jobs/0a886b54-455a-44bc-af44-a7ab8221fdfa",
-          "text": "AVP, AI Security Sales SALES USA REMOTE →"
+          "title": "AVP, AI Security SalesSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/0a886b54-455a-44bc-af44-a7ab8221fdfa"
         },
         {
-          "title": "Channel Account Manager, Southeast",
-          "url": "https://abnormal.ai/careers/jobs/724188c0-3c32-43ac-9d46-9e5b6a5e24b9",
-          "text": "Channel Account Manager, Southeast SALES USA REMOTE →"
+          "title": "Channel Account Manager, SoutheastSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/724188c0-3c32-43ac-9d46-9e5b6a5e24b9"
         },
         {
-          "title": "Enterprise Account Executive",
-          "url": "https://abnormal.ai/careers/jobs/eb7cb52a-aa9d-46b4-a900-759f72223427",
-          "text": "Enterprise Account Executive SALES NETHERLANDS REMOTE →"
+          "title": "Enterprise Account ExecutiveSalesNetherlandsRemote→",
+          "url": "https://abnormal.ai/careers/jobs/eb7cb52a-aa9d-46b4-a900-759f72223427"
         },
         {
-          "title": "Enterprise Account Executive",
-          "url": "https://abnormal.ai/careers/jobs/9e78304e-2f23-4f2e-a5b4-a20902127987",
-          "text": "Enterprise Account Executive SALES JAPAN REMOTE →"
+          "title": "Enterprise Account ExecutiveSalesJapanRemote→",
+          "url": "https://abnormal.ai/careers/jobs/9e78304e-2f23-4f2e-a5b4-a20902127987"
         },
         {
-          "title": "Enterprise Account Executive",
-          "url": "https://abnormal.ai/careers/jobs/c44f077d-d520-4d45-b4e9-355871ff94af",
-          "text": "Enterprise Account Executive SALES SWEDEN REMOTE →"
+          "title": "Enterprise Account ExecutiveSalesSwedenRemote→",
+          "url": "https://abnormal.ai/careers/jobs/c44f077d-d520-4d45-b4e9-355871ff94af"
         },
         {
-          "title": "Enterprise Account Executive",
-          "url": "https://abnormal.ai/careers/jobs/750e8514-df7d-4045-bab4-3a6f43930fb9",
-          "text": "Enterprise Account Executive SALES UNITED KINGDOM REMOTE →"
+          "title": "Enterprise Account ExecutiveSalesUnited KingdomRemote→",
+          "url": "https://abnormal.ai/careers/jobs/750e8514-df7d-4045-bab4-3a6f43930fb9"
         },
         {
-          "title": "Enterprise Account Executive, Chicago",
-          "url": "https://abnormal.ai/careers/jobs/a5a063af-771c-4214-a87d-c9f99c34d477",
-          "text": "Enterprise Account Executive, Chicago SALES USA REMOTE →"
+          "title": "Enterprise Account Executive, ChicagoSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/a5a063af-771c-4214-a87d-c9f99c34d477"
         },
         {
-          "title": "Enterprise Account Executive, New England",
-          "url": "https://abnormal.ai/careers/jobs/0ebe594a-f1ea-48bc-adba-31239f1ec8ad",
-          "text": "Enterprise Account Executive, New England SALES LAS VEGAS - NEVADA REMOTE →"
+          "title": "Enterprise Account Executive, New EnglandSalesLas Vegas - NevadaRemote→",
+          "url": "https://abnormal.ai/careers/jobs/0ebe594a-f1ea-48bc-adba-31239f1ec8ad"
         },
         {
-          "title": "Major Account Executive, NYC",
-          "url": "https://abnormal.ai/careers/jobs/283817e4-7422-4b71-8182-0882d393b3e2",
-          "text": "Major Account Executive, NYC SALES USA REMOTE →"
+          "title": "Enterprise Account Executive, SLED TexasSalesTexasRemote→",
+          "url": "https://abnormal.ai/careers/jobs/b01cb113-4276-4ec8-a0aa-ad1f25604a92"
         },
         {
-          "title": "Mid-Market Account Executive, Tampa",
-          "url": "https://abnormal.ai/careers/jobs/6f124c87-4db5-4f20-b779-bd510c98782c",
-          "text": "Mid-Market Account Executive, Tampa SALES LAS VEGAS - NEVADA REMOTE →"
+          "title": "Major Account Executive, NYCSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/283817e4-7422-4b71-8182-0882d393b3e2"
         },
         {
-          "title": "Mid-Market Sales Manager, France & Benelux",
-          "url": "https://abnormal.ai/careers/jobs/932d2366-0651-4d96-895a-e20cb0a771c5",
-          "text": "Mid-Market Sales Manager, France & Benelux SALES FRANCE REMOTE →"
+          "title": "Major Account Executive, SLED Mid AtlanticSalesPennsylvaniaRemote→",
+          "url": "https://abnormal.ai/careers/jobs/f616f493-43a0-4f6b-b646-686e66210e4b"
         },
         {
-          "title": "MidMarket Sales Engineer - Ohio Valley",
-          "url": "https://abnormal.ai/careers/jobs/da241193-980e-4622-a301-22c8185f6ed1",
-          "text": "MidMarket Sales Engineer - Ohio Valley SALES USA REMOTE →"
+          "title": "Mid-Market Account Executive, Bay AreaSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/40731289-c864-465a-befb-0891ef8a95cf"
         },
         {
-          "title": "Regional Sales Director, Northwest",
-          "url": "https://abnormal.ai/careers/jobs/d3d3825b-25f0-4144-9d97-5de4d4ad92f8",
-          "text": "Regional Sales Director, Northwest SALES LAS VEGAS - NEVADA REMOTE →"
+          "title": "Mid-Market Account Executive, DallasSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/40ba7696-e393-4a85-be0e-da377098ef5b"
         },
         {
-          "title": "Sales Development Representative",
-          "url": "https://abnormal.ai/careers/jobs/777555df-8acb-4157-beae-5fe21991b21d",
-          "text": "Sales Development Representative SALES USA REMOTE →"
+          "title": "Mid-Market Account Executive, SoCalSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/be3328f2-7e7e-494b-924d-73d2d73f5c3f"
         },
         {
-          "title": "Sales Engineer",
-          "url": "https://abnormal.ai/careers/jobs/26241f62-44d9-4ef3-880c-73887f95ea0f",
-          "text": "Sales Engineer SALES JAPAN REMOTE →"
+          "title": "Mid-Market Account Executive, TampaSalesLas Vegas - NevadaRemote→",
+          "url": "https://abnormal.ai/careers/jobs/6f124c87-4db5-4f20-b779-bd510c98782c"
         },
         {
-          "title": "Sales Engineering Manager, MidMarket",
-          "url": "https://abnormal.ai/careers/jobs/3460a3aa-d72d-4776-b31c-8582cb75afeb",
-          "text": "Sales Engineering Manager, MidMarket SALES USA REMOTE →"
+          "title": "Mid-Market Sales Manager, France & BeneluxSalesFranceRemote→",
+          "url": "https://abnormal.ai/careers/jobs/932d2366-0651-4d96-895a-e20cb0a771c5"
         },
         {
-          "title": "Strategic Alliances Manager",
-          "url": "https://abnormal.ai/careers/jobs/53f1fa22-5ad4-420c-bdaa-014da6caf6f4",
-          "text": "Strategic Alliances Manager SALES USA REMOTE →"
+          "title": "MidMarket Sales Engineer - Ohio ValleySalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/da241193-980e-4622-a301-22c8185f6ed1"
         },
         {
-          "title": "Vice President of WW Channel Sales",
-          "url": "https://abnormal.ai/careers/jobs/9f5c21fe-4281-44f2-9991-19b8176b2490",
-          "text": "Vice President of WW Channel Sales SALES USA REMOTE →"
+          "title": "Regional Sales Director, NorthwestSalesLas Vegas - NevadaRemote→",
+          "url": "https://abnormal.ai/careers/jobs/d3d3825b-25f0-4144-9d97-5de4d4ad92f8"
         },
         {
-          "title": "Application Security Engineer II",
-          "url": "https://abnormal.ai/careers/jobs/50f17f12-6249-4282-b544-5ac9ee1461a6",
-          "text": "Application Security Engineer II SECURITY & IT USA REMOTE →"
+          "title": "Sales Development Representative SalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/777555df-8acb-4157-beae-5fe21991b21d"
         },
         {
-          "title": "Compliance Trust Analyst",
-          "url": "https://abnormal.ai/careers/jobs/941188aa-5651-4ea3-8014-64cac757fdc6",
-          "text": "Compliance Trust Analyst SECURITY & IT USA REMOTE →"
+          "title": "Sales EngineerSalesJapanRemote→",
+          "url": "https://abnormal.ai/careers/jobs/26241f62-44d9-4ef3-880c-73887f95ea0f"
         },
         {
-          "title": "Director of Security Engineering",
-          "url": "https://abnormal.ai/careers/jobs/15f55363-9e1f-46fd-b6f5-0ef07bee01ba",
-          "text": "Director of Security Engineering SECURITY & IT USA REMOTE →"
+          "title": "Sales Engineering Manager, MidMarketSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/3460a3aa-d72d-4776-b31c-8582cb75afeb"
         },
         {
-          "title": "Enterprise Platform Engineer, EMEA",
-          "url": "https://abnormal.ai/careers/jobs/f3e66c67-06bc-4e5f-96aa-61bd849f6935",
-          "text": "Enterprise Platform Engineer, EMEA SECURITY & IT UNITED KINGDOM REMOTE →"
+          "title": "Strategic Alliances ManagerSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/53f1fa22-5ad4-420c-bdaa-014da6caf6f4"
         },
         {
-          "title": "Enterprise Platform Engineer, EMEA",
-          "url": "https://abnormal.ai/careers/jobs/2aef8955-5c65-4cb5-b6d7-9c985fa98924",
-          "text": "Enterprise Platform Engineer, EMEA SECURITY & IT IRELAND REMOTE →"
+          "title": "Vice President of WW Channel SalesSalesUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/9f5c21fe-4281-44f2-9991-19b8176b2490"
         },
         {
-          "title": "Senior Customer Trust Analyst, EMEA",
-          "url": "https://abnormal.ai/careers/jobs/ad78ced1-61e0-4f70-87fe-0d116427c4d5",
-          "text": "Senior Customer Trust Analyst, EMEA SECURITY & IT UNITED KINGDOM REMOTE →"
+          "title": "Compliance Trust AnalystSecurity & ITUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/941188aa-5651-4ea3-8014-64cac757fdc6"
         },
         {
-          "title": "Senior Customer Trust Analyst, EMEA",
-          "url": "https://abnormal.ai/careers/jobs/d883552b-5895-4b67-884a-ac1233c1d313",
-          "text": "Senior Customer Trust Analyst, EMEA SECURITY & IT IRELAND REMOTE →"
+          "title": "Director of Security EngineeringSecurity & ITUSARemote→",
+          "url": "https://abnormal.ai/careers/jobs/15f55363-9e1f-46fd-b6f5-0ef07bee01ba"
+        },
+        {
+          "title": "Enterprise Platform Engineer, EMEASecurity & ITUnited KingdomRemote→",
+          "url": "https://abnormal.ai/careers/jobs/f3e66c67-06bc-4e5f-96aa-61bd849f6935"
+        },
+        {
+          "title": "Enterprise Platform Engineer, EMEASecurity & ITIrelandRemote→",
+          "url": "https://abnormal.ai/careers/jobs/2aef8955-5c65-4cb5-b6d7-9c985fa98924"
+        },
+        {
+          "title": "Senior Customer Trust Analyst, EMEASecurity & ITUnited KingdomRemote→",
+          "url": "https://abnormal.ai/careers/jobs/ad78ced1-61e0-4f70-87fe-0d116427c4d5"
+        },
+        {
+          "title": "Senior Customer Trust Analyst, EMEASecurity & ITIrelandRemote→",
+          "url": "https://abnormal.ai/careers/jobs/d883552b-5895-4b67-884a-ac1233c1d313"
         }
       ],
       "stats": {
-        "runs": 21,
-        "listedRuns": 21,
-        "newThisRun": 0,
-        "new30d": 20,
-        "lastNewAt": "2026-12-24",
+        "runs": 22,
+        "listedRuns": 22,
+        "newThisRun": 5,
+        "new30d": 25,
+        "lastNewAt": "2026-12-29",
         "resting": false
+      }
+    },
+    {
+      "id": "board-kctechcouncil",
+      "company": "KC Tech Council job board (many KC employers)",
+      "url": "https://business.kctechcouncil.com/jobs",
+      "checkedAt": "2026-12-29T09:51:11.038Z",
+      "finalUrl": "https://business.kctechcouncil.com/jobs",
+      "httpStatus": 403,
+      "pageTitle": "Just a moment...",
+      "outcome": "blocked",
+      "evidence": "HTTP 403 Just a moment... business.kctechcouncil.com Performing security verification This website uses a security service to protect against mal",
+      "jobs": [],
+      "stats": {
+        "runs": 8,
+        "listedRuns": 0,
+        "newThisRun": 0,
+        "new30d": 0,
+        "lastNewAt": null,
+        "resting": true
+      }
+    },
+    {
+      "id": "board-visa",
+      "company": "Visa",
+      "url": "https://corporate.visa.com/en/jobs/",
+      "checkedAt": "2026-12-29T09:51:30.310Z",
+      "finalUrl": "https://visa.wd5.myworkdayjobs.com/Visa",
+      "httpStatus": 429,
+      "pageTitle": "Just a moment...",
+      "outcome": "blocked",
+      "evidence": "HTTP 429 Just a moment... Security Check Support ID: a717e8182df0d63d – Client IP: 20.161.45.113",
+      "jobs": [],
+      "stats": {
+        "runs": 8,
+        "listedRuns": 0,
+        "newThisRun": 0,
+        "new30d": 0,
+        "lastNewAt": null,
+        "resting": true
       }
     },
     {
       "id": "board-ibm-confluent",
       "company": "Confluent",
       "url": "https://www.ibm.com/careers/search?q=confluent&sort=dcdate_desc",
-      "checkedAt": "2026-12-28T10:04:10.780Z",
+      "checkedAt": "2026-12-29T09:51:49.665Z",
       "finalUrl": "https://www.ibm.com/careers/search?q=confluent&sort=dcdate_desc",
       "httpStatus": 200,
       "pageTitle": "Search jobs | IBM Careers",
@@ -1448,6 +1417,26 @@
       "evidence": "30 job links listed (see \"jobs\")",
       "count": 30,
       "jobs": [
+        {
+          "title": "Account Executive - Confluent",
+          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149742&source=WEB_Search_NA",
+          "text": "Sales Account Executive - Confluent Professional NO City, BR"
+        },
+        {
+          "title": "Solution Engineer - Confluent",
+          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137793&source=WEB_Search_NA",
+          "text": "Sales Solution Engineer - Confluent Professional Multiple Cities"
+        },
+        {
+          "title": "Strategic Account Executive - Finance - Confluent",
+          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=151408&source=WEB_Search_NA",
+          "text": "Sales Strategic Account Executive - Finance - Confluent Professional No City, US"
+        },
+        {
+          "title": "Staff Solution Sales Engineer - Confluent",
+          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147866&source=WEB_Search_NA",
+          "text": "Sales Staff Solution Sales Engineer - Confluent Professional No City, BR"
+        },
         {
           "title": "Account Executive - Confluent",
           "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=151032&source=WEB_Search_NA",
@@ -1577,46 +1566,16 @@
           "title": "Account Executive - Confluent",
           "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149316&source=WEB_Search_NA",
           "text": "Sales Account Executive - Confluent Professional Multiple Cities"
-        },
-        {
-          "title": "Regional Sales Director - Confluent",
-          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149308&source=WEB_Search_NA",
-          "text": "Sales Regional Sales Director - Confluent Professional Multiple Cities"
-        },
-        {
-          "title": "Confluent Solutions Engineer",
-          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149294&source=WEB_Search_NA",
-          "text": "Sales Confluent Solutions Engineer Professional London, GB"
-        },
-        {
-          "title": "Confluent Solutions Engineer",
-          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=149295&source=WEB_Search_NA",
-          "text": "Sales Confluent Solutions Engineer Professional London, GB"
-        },
-        {
-          "title": "Confluent - Principal Engineer",
-          "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137974&source=WEB_Search_NA",
-          "text": "Software Engineering Confluent - Principal Engineer Professional Multiple Cities"
         }
       ],
       "stats": {
-        "runs": 2,
-        "listedRuns": 2,
-        "newThisRun": 0,
-        "new30d": 0,
-        "lastNewAt": null,
+        "runs": 3,
+        "listedRuns": 3,
+        "newThisRun": 4,
+        "new30d": 4,
+        "lastNewAt": "2026-12-29",
         "resting": false
       }
-    }
-  ],
-  "boardsSkipped": [
-    {
-      "id": "board-kctechcouncil",
-      "reason": "resting since 2026-12-22: 7 runs in a row without a job list"
-    },
-    {
-      "id": "board-visa",
-      "reason": "resting since 2026-12-22: 7 runs in a row without a job list"
     }
   ],
   "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/140.0.7339.16 Safari/537.36",
@@ -2531,8 +2490,9 @@
   "counts": {
     "gone": 1,
     "closed_text": 1,
-    "live": 9,
-    "blocked": 3
+    "live": 7,
+    "unclear": 1,
+    "blocked": 4
   },
-  "seconds": 247
+  "seconds": 330
 }
