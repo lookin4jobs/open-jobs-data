@@ -11,8 +11,8 @@
       "lastReadAt": "2026-12-28T09:58:57.193Z"
     },
     "Adobe": {
-      "lastTriedAt": "2026-12-17T15:53:27.224Z",
-      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+      "lastTriedAt": "2026-12-30T09:33:53.312Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
     },
     "Alteryx": {
       "lastTriedAt": "2026-12-18T15:51:11.756Z",
@@ -450,11 +450,26 @@
       ],
       "ok": 0,
       "first429": "CrowdStrike"
+    },
+    {
+      "at": "2026-12-30T09:33:53.312Z",
+      "plan": "daily: one tenant a run, alternating a due priority tenant (every 21 days, 3 after a refusal) and the rest (never tried first, open shards 45, other wd1 and wd5 180)",
+      "perRun": 1,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "Adobe",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        }
+      ],
+      "ok": 0,
+      "first429": "Adobe"
     }
   ],
   "strict": {
-    "turns": 6,
-    "refused": 1,
+    "turns": 7,
+    "refused": 2,
     "restUntil": null,
     "resetNote": "12/26/2026: rest cleared by Claude chat (Kevin approved). The three refusals were all second requests of a run, not a fair test of wd1 and wd5."
   }
