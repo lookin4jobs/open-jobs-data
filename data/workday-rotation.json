@@ -50,8 +50,8 @@
       "lastOutcome": "error: sitemap: HTTP 429"
     },
     "CareSource": {
-      "lastTriedAt": "2026-12-20T15:19:29.672Z",
-      "lastOutcome": "error: HTTP 429 (skipped: Workday rate limit breaker open)"
+      "lastTriedAt": "2026-12-31T09:36:58.684Z",
+      "lastOutcome": "error: sitemap: HTTP 429"
     },
     "CDW": {
       "lastTriedAt": "2026-12-21T13:21:37.129Z",
@@ -465,12 +465,27 @@
       ],
       "ok": 0,
       "first429": "Adobe"
+    },
+    {
+      "at": "2026-12-31T09:36:58.684Z",
+      "plan": "daily: one tenant a run, alternating a due priority tenant (every 21 days, 3 after a refusal) and the rest (never tried first, open shards 45, other wd1 and wd5 180)",
+      "perRun": 1,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "CareSource",
+          "status": "error: sitemap: HTTP 429",
+          "jobs": 0
+        }
+      ],
+      "ok": 0,
+      "first429": "CareSource"
     }
   ],
   "strict": {
-    "turns": 7,
-    "refused": 2,
-    "restUntil": null,
+    "turns": 8,
+    "refused": 0,
+    "restUntil": "2027-01-07T09:36:58.684Z",
     "resetNote": "12/26/2026: rest cleared by Claude chat (Kevin approved). The three refusals were all second requests of a run, not a fair test of wd1 and wd5."
   }
 }
