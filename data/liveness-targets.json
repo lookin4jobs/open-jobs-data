@@ -1,6 +1,6 @@
 {
   "about": "Employer job postings for the nightly browser liveness check (scripts/liveness.mjs). Maintained from the repo owner's job tracker: postings whose employer page cannot be read without a browser. Targets whose id starts with calib- are known-closed controls: if one ever reads live, that night's live results are not trustworthy. Boards are employer careers pages that only list their jobs in a browser; the check records the job links they show, for discovery only. TRIM 12/27/2026 (Kevin: only necessary entries use the nightly slots): a target is kept only for an open Tier 1 or Tier 2 role whose posting the feed cannot read (Workday, ADP, Oracle, Zoho, Trakstar, own sites). Tier 3 roles, roles a browser board already lists (Oracle boards, Abnormal) and the two calibration controls (never read: robots fetch failed and Cloudflare block) were dropped. Tier 3 and pre-application checks now happen in a chat with the cloud browser. 12/27 retro: the two calibration controls (known-closed iCIMS and Rippling reqs that must read gone) were put back, because the nightly-results rule depends on them. 14 targets. 12/27 joint retro: the restored iCIMS and Rippling controls had not loaded since 12/18 (robots_unavailable and a Rippling 403) and no target uses those routes, so they were replaced by closed Trakstar and Oracle reqs on routes still in use. A control that reads live voids that night's live results. A control that cannot load is reported, not a reason to void the night.",
-  "updated": "2026-12-27",
+  "updated": "2027-01-01",
   "targets": [
     {
       "id": "calib-trakstar-tango-fk0zzk6",
@@ -105,6 +105,30 @@
       "title": "Senior Site Reliability Engineer",
       "url": "https://careers.oracle.com/en/sites/jobsearch/job/350874/",
       "why": "2026-12-21: Tier 3 ic, needs_check, asked for by the 12/21 daily check",
+      "captureText": true
+    },
+    {
+      "id": "wd-cvs-health-r1131778",
+      "company": "CVS Health",
+      "title": "Engineering Manager (Devops & Developer Experience)",
+      "url": "https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/TX---Work-from-home/Engineering-Manager---Devops---Developer-Experience-_R1131778",
+      "why": "2027-01-01: MGMT Tier 1 #1, Workday tenant read only on its rotation turn, closes 01/23/2027",
+      "captureText": true
+    },
+    {
+      "id": "wd-caresource-r13985",
+      "company": "CareSource",
+      "title": "Technical Delivery Lead EES - Release & Environment Management (RM/EM)",
+      "url": "https://caresource.wd1.myworkdayjobs.com/en-US/caresource/job/Remote/Technical-Delivery-Lead-EES_R13985",
+      "why": "2027-01-01: MGMT Tier 2, Workday tenant read only on its rotation turn",
+      "captureText": true
+    },
+    {
+      "id": "wd-nvidia-jr2032294",
+      "company": "Nvidia",
+      "title": "Engineering Manager - EDA Infrastructure",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-WA-Remote/Engineering-Manager---EDA-Infrastructure_JR2032294",
+      "why": "2027-01-01: MGMT Tier 2, Workday, US Remote confirmed in the chat browser",
       "captureText": true
     }
   ],
