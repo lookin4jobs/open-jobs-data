@@ -128,6 +128,11 @@
     "Novartis": {
       "lastTriedAt": "2026-12-26T08:49:36.171Z",
       "lastOutcome": "error: sitemap: HTTP 429"
+    },
+    "Salesforce": {
+      "lastTriedAt": "2027-01-01T09:56:18.131Z",
+      "lastOutcome": "ok",
+      "lastReadAt": "2027-01-01T09:56:18.131Z"
     }
   },
   "runs": [
@@ -480,6 +485,21 @@
       ],
       "ok": 0,
       "first429": "CareSource"
+    },
+    {
+      "at": "2027-01-01T09:56:18.131Z",
+      "plan": "daily: one tenant a run, alternating a due priority tenant (every 21 days, 3 after a refusal) and the rest (never tried first, open shards 45, other wd1 and wd5 180)",
+      "perRun": 1,
+      "gapMs": 30000,
+      "tried": [
+        {
+          "company": "Salesforce",
+          "status": "ok",
+          "jobs": 4
+        }
+      ],
+      "ok": 1,
+      "first429": null
     }
   ],
   "strict": {
